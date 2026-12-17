@@ -1,10 +1,11 @@
 # 知意输入法官网
 
-<https://dd1000001000.github.io/> 的源文件：纯静态页面，没有构建步骤，GitHub Pages 直接发布 `main` 分支。
+<https://dd1000001000.github.io/zhiyi/> 的源文件：纯静态页面，没有构建步骤，GitHub Pages 直接发布 `main` 分支。
+每个项目一个子文件夹，文件夹名就是网址后缀；根目录的 `index.html` 现在只是跳转到 `/zhiyi/`。
 
-- `index.html`：页面和中文文案
-- `js/site.js`：英文文案、语言切换、一次翻一屏、首页打字演示
-- `css/site.css`：样式（毛玻璃配色取自输入法 1.8 的设置窗口和候选框）
+- `zhiyi/index.html`：页面和中文文案
+- `zhiyi/js/site.js`：英文文案、语言切换、一次翻一屏、首页打字演示
+- `zhiyi/css/site.css`：样式（毛玻璃配色取自输入法 1.8 的设置窗口和候选框）
 
 本地预览：
 
@@ -12,11 +13,11 @@
 python -m http.server 8765 --bind 127.0.0.1
 ```
 
-然后打开 http://127.0.0.1:8765/ 。加 `?lang=en` 或 `?lang=zh` 可以指定语言。
+然后打开 http://127.0.0.1:8765/zhiyi/ 。加 `?lang=en` 或 `?lang=zh` 可以指定语言。
 
 ## 发新版本时
 
-下载按钮直接指向安装包，文件名带版本号。发版后把 `index.html` 和 `js/site.js` 里的旧版本号（例如 `1.8.3`）
+下载按钮直接指向安装包，文件名带版本号。发版后把 `zhiyi/index.html` 和 `zhiyi/js/site.js` 里的旧版本号（例如 `1.8.3`）
 全部换成新的，并核对安装包大小（“约 122 MB”这类文字）：
 
 - Windows：`https://github.com/dd1000001000/zhiyi_ime/releases/download/v<版本>/zhiyi-v<版本>-setup.exe`

@@ -182,6 +182,9 @@
   screens.forEach(function (s) { seen.observe(s); });
 
   updatePaging();
+  // Opened with #download etc. (also through the root's redirect): start on that screen.
+  var linked = location.hash && document.getElementById(location.hash.slice(1));
+  if (linked) linked.scrollIntoView({ behavior: 'instant' });
   window.addEventListener('resize', updatePaging);
   reduceMotion.addEventListener('change', updatePaging);
 
