@@ -1,4 +1,4 @@
-// Zhiyi IME website: language switch, one screen per scroll, typing demo.
+// Zhiyi IME website: language switch, one screen per scroll, typing demo, feature bubbles.
 // Plain script, no build step. The Chinese text is the page itself; English is below.
 (function () {
   'use strict';
@@ -41,6 +41,7 @@
       'you get <strong>now</strong> instead of “现在”.',
     featEyebrow: 'Features',
     featTitle: 'Everything daily typing needs',
+    featHint: 'Hover over a card (tap on a phone) to see it at work',
     f1t: 'Pinyin · Shuangpin · Wubi',
     f1d: 'Six shuangpin layouts sharing one dictionary and learning history; Ctrl+Space cycles through them.',
     f2t: 'Fuzzy pinyin by region',
@@ -108,6 +109,7 @@
     document.querySelectorAll('.lang button').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
     });
+    closePop();
     try { localStorage.setItem('zhiyi-lang', lang); } catch (e) { /* private mode */ }
   }
 
@@ -253,4 +255,204 @@
   }
   reduceMotion.addEventListener('change', startDemo);
   startDemo();
+
+  /* ---------- feature bubbles ---------- */
+  // Hovering a feature card (tapping it on a phone, or focusing it) opens a bubble showing the feature at work.
+  // The candidates are real laya_smoke output of 1.8.3 (2026-12-18); the date is today's, in the IME's formats.
+
+  function win(code, words, o) {
+    o = o || {};
+    var rows = words.map(function (w, i) {
+      var cls = i === 0 ? (o.star ? ' rec' : ' sel') : '';
+      return '<div class="cand-row' + cls + '"><span class="n">' + (o.letters ? 'abcdefg'[i] : i + 1) + '.</span>' +
+        escapeHtml(w) + (i === 0 && o.star ? STAR : '') + '</div>';
+    });
+    return '<div class="cand' + (o.skin ? ' skin-' + o.skin : '') + '" data-code="' + escapeHtml(code) + '">' +
+      '<div class="cand-code"></div>' + rows.join('') + '</div>';
+  }
+  function col(label, inner) { return '<div class="pop-col"><p class="pop-label">' + label + '</p>' + inner + '</div>'; }
+  function cap(html) { return '<p class="pop-cap">' + html + '</p>'; }
+  function note(html) { return '<p class="pop-note">' + html + '</p>'; }
+  function today() {
+    var d = new Date(), y = d.getFullYear(), m = d.getMonth() + 1, day = d.getDate();
+    var mm = (m < 10 ? '0' : '') + m, dd = (day < 10 ? '0' : '') + day;
+    return [y + '年' + m + '月' + day + '日', y + '-' + mm + '-' + dd, y + '/' + mm + '/' + dd];
+  }
+
+  // One per feature card, in page order; en says which language to write in.
+  var DEMOS = [
+    function (en) {  // shuangpin
+      return cap(en ? 'Xiaohe shuangpin: <b>jb tm tm qi</b> is jin tian tian qi, two keys per syllable.'
+                    : '小鹤双拼：<b>jb tm tm qi</b> 就是 jin tian tian qi，一个字两个键。') +
+        win('jbtmtmqi', ['今天天气', '今天天气好', '今天天气不好', '今天天气不错'], { star: true }) +
+        note(en ? 'Every layout shares one dictionary and learning history.' : '各种方案共用一份词库和学习记录。');
+    },
+    function (en) {  // fuzzy pinyin by region
+      var regions = en ? ['Sichuan', 'Hunan–Hubei', 'Jiangnan', 'Fujian–Taiwan', 'Guangdong']
+                       : ['川渝', '两湖', '江浙沪', '闽台', '广东'];
+      return '<div class="mini-chips">' + regions.map(function (r, i) {
+          return '<span' + (i === 0 ? ' class="on"' : '') + '>' + r + '</span>';
+        }).join('') + '</div>' +
+        cap(en ? 'In a Sichuan accent n and l sound alike, so <b>liunai</b> still gives 牛奶 (milk).'
+               : '川渝口音 n、l 不分：打 <b>liunai</b> 也能出「牛奶」。') +
+        '<div class="pop-row">' +
+        col(en ? 'Fuzzy pinyin off' : '不开模糊音', win('liunai', ['刘奈', '流奶', '流奈'], { star: true })) +
+        col(en ? 'Sichuan preset' : '选了「川渝」', win('liunai', ['牛奶', '流来', '牛奶杯'], { star: true })) +
+        '</div>';
+    },
+    function (en) {  // Chinese and English mixed
+      return cap(en ? 'Still in Chinese mode, type <b>beautiful</b>: no switching to English.'
+                    : '不用切英文，中文模式下直接打 <b>beautiful</b>。') +
+        '<div class="pop-row">' +
+        col(en ? 'An English word' : '英文单词', win('beautiful', ['beautiful'])) +
+        col(en ? 'Reads both ways? You get both' : '拼音英文都说得通，两个都给', win('fuji', ['福建', 'Fuji', '腹肌'], { star: true })) +
+        '</div>';
+    },
+    function (en) {  // skins
+      var w = ['今天', '今天是', '今天在'];
+      return cap(en ? 'Light and dark come built in. Make your own: colors, spacing, a background picture.'
+                    : '自带浅色、深色两套；也能自己做：颜色、间距、背景图都能换。') +
+        '<div class="pop-row">' +
+        col(en ? 'Light' : '浅色', win('jintian', w, { star: true })) +
+        col(en ? 'Dark' : '深色', win('jintian', w, { star: true, skin: 'dark' })) +
+        col(en ? 'Your own (sample)' : '自己做的（示意）', win('jintian', w, { star: true, skin: 'own' })) +
+        '</div>';
+    },
+    function (en) {  // quick phrases
+      return cap(en ? 'Type <b>riqi</b> (date) for today’s date; <b>shijian</b> (time) gives the time.'
+                    : '打 <b>riqi</b> 出今天的日期，打 <b>shijian</b> 出现在的时间。') +
+        win('riqi', ['日期'].concat(today()), { star: true }) +
+        note(en ? 'Your own phrases work the same way, e.g. <b>dh</b> → your phone number (added in Settings).'
+                : '自己加的短语也一样，比如 <b>dh</b> → 你的手机号（在设置里添加）。');
+    },
+    function (en) {  // U mode, V mode
+      return cap(en ? 'Start with <b>v</b> to turn numbers into Chinese; start with <b>u</b> to type a character by its strokes.'
+                    : '<b>v</b> 开头把数字变成中文，<b>u</b> 开头按笔画打不认识的字。') +
+        '<div class="pop-row">' +
+        col(en ? 'V mode: pick with a b c' : 'V 模式：用 a b c 选', win('v123', ['一百二十三', '壹佰贰拾叁', '一二三', '壹贰叁'], { letters: true })) +
+        col(en ? 'U mode: strokes' : 'U 模式：笔画', win('uspnp', ['少', '省', '雀', '劣'])) +
+        '</div>' +
+        note(en ? 'Strokes: h horizontal · s vertical · p left-falling · n dot · z turning'
+                : '笔画：h 横 · s 竖 · p 撇 · n 点 · z 折');
+    },
+    function (en) {  // learning
+      return cap(en ? 'Words you pick move up. Press Backspace right after committing to undo that lesson.'
+                    : '你常选的词会排到前面。刚上屏就按退格，可以撤销这次学习。') +
+        '<div class="pop-row">' +
+        col(en ? 'At first' : '一开始', win('shiyan', ['实验', '试验', '饰演'])) +
+        col(en ? 'After picking 试验 twice' : '选过两次「试验」', win('shiyan', ['试验', '实验', '饰演'], { star: true })) +
+        '</div>';
+    },
+    function (en) {  // offline
+      var items = en ? ['Word choice, next words and translation run on your computer',
+                        'Your learning history is stored only on your computer',
+                        'The experience program is off by default; its records stay on your computer']
+                     : ['选词、联想、翻译都在本机计算', '学习记录只存在你的电脑上', '体验改进计划默认关闭，记录只在本机'];
+      return cap(en ? 'What you type stays on your computer.' : '你打的字不离开你的电脑。') +
+        '<ul class="pop-list">' + items.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>';
+    }
+  ];
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.feat'));
+  var pop = document.createElement('div');
+  pop.className = 'pop';
+  pop.id = 'feat-pop';
+  pop.setAttribute('role', 'tooltip');
+  pop.innerHTML = '<div class="pop-body"></div><span class="pop-tail" aria-hidden="true"></span>';
+  document.body.appendChild(pop);
+  var popBody = pop.firstChild;
+  var openCard = null;
+  var showTimer = 0, hideTimer = 0, typeTimer = 0;
+  var lastPointer = 'mouse';
+
+  function place(card) {
+    var r = card.getBoundingClientRect();
+    var bar = document.querySelector('.topbar').getBoundingClientRect();
+    var w = pop.offsetWidth, h = pop.offsetHeight, gap = 14;
+    var above = r.top - bar.bottom - 8, below = window.innerHeight - r.bottom - 8;
+    var down = above < h + gap && below > above;
+    var left = Math.max(12, Math.min(window.innerWidth - w - 12, r.left + r.width / 2 - w / 2));
+    var tail = Math.max(24, Math.min(w - 24, r.left + r.width / 2 - left));
+    pop.classList.toggle('below', down);
+    pop.style.left = left + 'px';
+    pop.style.top = (down ? r.bottom + gap : r.top - gap - h) + 'px';
+    pop.style.setProperty('--tail-x', tail + 'px');
+  }
+
+  // Types each window's code a letter at a time, then shows its candidates; one window after another.
+  function play() {
+    var wins = Array.prototype.slice.call(popBody.querySelectorAll('.cand[data-code]'));
+    if (reduceMotion.matches) {
+      wins.forEach(function (w) { w.firstChild.textContent = w.dataset.code; w.classList.add('done'); });
+      return;
+    }
+    var wi = 0, ci = 0;
+    function step() {
+      var w = wins[wi];
+      if (!w) return;
+      var code = w.dataset.code;
+      w.classList.add('typing');
+      ci += 1;
+      w.firstChild.textContent = code.slice(0, ci);
+      if (ci < code.length) { typeTimer = setTimeout(step, 75); return; }
+      w.classList.remove('typing');
+      w.classList.add('done');
+      wi += 1; ci = 0;
+      typeTimer = setTimeout(step, 380);
+    }
+    typeTimer = setTimeout(step, 160);
+  }
+
+  function open(card) {
+    clearTimeout(hideTimer);
+    if (openCard === card) return;
+    closePop();
+    openCard = card;
+    popBody.innerHTML = DEMOS[cards.indexOf(card)](document.documentElement.lang === 'en');
+    place(card);
+    card.classList.add('popped');
+    card.setAttribute('aria-describedby', 'feat-pop');
+    pop.classList.add('on');
+    play();
+  }
+  function closePop() {
+    if (!pop) return;  // setLanguage runs before the bubble exists
+    clearTimeout(showTimer);
+    clearTimeout(typeTimer);
+    pop.classList.remove('on');
+    if (openCard) {
+      openCard.classList.remove('popped');
+      openCard.removeAttribute('aria-describedby');
+    }
+    openCard = null;
+  }
+
+  cards.forEach(function (card) {
+    card.tabIndex = 0;
+    card.addEventListener('pointerdown', function (e) { lastPointer = e.pointerType; });
+    card.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(hideTimer);
+      clearTimeout(showTimer);
+      showTimer = setTimeout(function () { open(card); }, openCard ? 0 : 120);
+    });
+    card.addEventListener('pointerleave', function (e) {
+      if (e.pointerType !== 'mouse') return;
+      clearTimeout(showTimer);
+      hideTimer = setTimeout(closePop, 140);
+    });
+    card.addEventListener('click', function () {  // a tap on a phone or tablet
+      if (lastPointer === 'mouse') return;
+      if (openCard === card) closePop(); else open(card);
+    });
+    // Keyboard focus only: a tap also focuses the card, and its click toggles the bubble.
+    card.addEventListener('focus', function () { if (card.matches(':focus-visible')) open(card); });
+    card.addEventListener('blur', function () { if (openCard === card && !card.matches(':hover')) closePop(); });
+  });
+  document.addEventListener('pointerdown', function (e) {
+    if (openCard && !openCard.contains(e.target)) closePop();
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePop(); });
+  window.addEventListener('scroll', closePop, { passive: true });
+  window.addEventListener('resize', closePop);
 })();
