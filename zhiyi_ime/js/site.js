@@ -13,24 +13,24 @@
     navLabel: 'Sections', dotsLabel: 'Pages',
     navHome: 'Home', navContext: 'Context', navLearn: 'Learning mode', navFeatures: 'Features',
     navModels: 'Models', navDownload: 'Download', navThanks: 'Thanks',
-    heroPill: 'New in 1.8 · Glass design',
+    heroPill: 'New in 1.9 · Traditional Chinese · Profile page',
     heroTitle: 'Typing that<br>reads context',
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
       'It works offline: what you type never leaves your computer.',
     heroWin: 'Download for Windows', heroMac: 'Download for macOS',
-    heroFine: '1.8.3 · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
+    heroFine: 'Windows 1.9.0 · macOS 1.8.3 · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
       ' · GitHub blocked? <a href="#download">Use the mirror</a>',
     demoLabel: 'Typing demo: pinyin goes in, the candidate window updates, Space commits',
-    demoCaption: 'Candidates are the real output of the 1.8.3 model',
+    demoCaption: 'Candidates are the real output of the 1.9.0 model',
     demoKey: 'Key',
     ctxEyebrow: 'Reads context',
     ctxTitle: 'Type quanli three times, get three different words',
-    ctxSub: 'Real results from the model that ships with 1.8.3. The star marks the model’s pick; it comes first, ' +
+    ctxSub: 'Real results from the model that ships with 1.9.0. The star marks the model’s pick; it comes first, ' +
       'so Space commits it.',
     ctxGloss1: '“Every citizen should defend their lawful …” → rights',
     ctxGloss2: '“For his dream, he gave it …” → all his strength',
     ctxGloss3: '“This department’s …” → power',
-    ctxFine: 'Model zhen-feather-1206 · runs on the CPU · offline',
+    ctxFine: 'Model zhen-feather-1212 · runs on the CPU · offline',
     learnEyebrow: 'Learning mode',
     learnTitle: 'Pick up a language while you type',
     learnSub: 'Each candidate shows its meaning and part of speech in another language. Chinese candidates go to ' +
@@ -42,8 +42,11 @@
     featEyebrow: 'Features',
     featTitle: 'Everything daily typing needs',
     featHint: 'Hover over a card (tap on a phone) to see it at work',
-    f1t: 'Pinyin · Shuangpin · Wubi',
-    f1d: 'Six shuangpin layouts sharing one dictionary and learning history; Ctrl+Space cycles through them.',
+    newTag: 'New in 1.9',
+    f0t: 'Traditional Chinese',
+    f0d: 'A native Traditional dictionary; type it with pinyin, Zhuyin, Jyutping, Cangjie, Quick or Array. Tap Shift: Chinese → English → Traditional.',
+    f1t: 'Pinyin · Shuangpin · Shape codes',
+    f1d: 'Six shuangpin layouts; Wubi, or import tables such as Huma and Xiaohe Yinxing; Ctrl+Space switches.',
     f2t: 'Fuzzy pinyin by region',
     f2d: 'Presets for Sichuan, Hunan–Hubei, Jiangnan, Fujian–Taiwan and Guangdong, or save your own.',
     f3t: 'Chinese and English mixed',
@@ -56,13 +59,15 @@
     f6d: 'Type unknown characters by strokes; start with v for Chinese numerals, capital amounts and lunar dates.',
     f7t: 'Learns as you type',
     f7d: 'Words you use move up; press Backspace right after committing to undo that lesson.',
+    f9t: 'Profile page',
+    f9d: 'A year of typing as a heat map, and how often each model got your word right. Only daily counts, kept on your computer.',
     f8t: 'Offline, nothing uploaded',
     f8d: 'Models run on your computer; the experience program is off by default and stays on your computer.',
     modEyebrow: 'Models',
     modTitle: 'Our own models, open weights',
     modSub: 'Word choice, next words and offline translation are trained by Zhiyi; the weights are on Hugging Face ' +
       'under Apache-2.0.',
-    modInUse: 'In the IME', modShips: 'Ships with 1.8.3',
+    modInUse: 'In the IME', modShips: 'Ships with 1.9.0',
     modFeatDesc: 'Chinese–English word choice, next words and sentence composition. It ranks candidates by the ' +
       'text before the caret, on the CPU, offline.',
     modView: 'View on Hugging Face',
@@ -72,7 +77,7 @@
     dlTitle: 'Try it now',
     dlSub: 'The buttons download the installer directly. If GitHub is slow or blocked, the ModelScope mirror has ' +
       'the same files.',
-    dlWinMeta: '1.8.3 · Windows 10 / 11 · 64-bit · about 122 MB',
+    dlWinMeta: '1.9.0 · Windows 10 / 11 · 64-bit · about 193 MB',
     dlMacMeta: '1.8.3 · .pkg · about 154 MB',
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
     dlReleases: 'All releases and notes', dlOffline: 'Offline packages (ModelScope)',
@@ -208,7 +213,7 @@
   reduceMotion.addEventListener('change', updatePaging);
 
   /* ---------- typing demo ---------- */
-  // Every step is the real output of laya_smoke --text with the 1.8.3 model (zhen-feather-1206), top 4.
+  // Every step is the real output of laya_smoke --text with the model 1.8.2-1.9.0 ship (zhen-feather-1212), top 4.
 
   var PHRASES = [
     { punct: '，', steps: [["j",["就","级","集","家"]],["ji",["记","级","集","几"]],["jin",["今","进","金","紧"]],["jint",["今天","津贴","尽头","紧贴"]],["jinti",["今天","浸提","近体","津贴"]],["jintia",["今天","金条","禁条","今天是"]],["jintian",["今天","今天是","今天在","今天晚上"]],["jintiant",["今天天","今天听","进天堂","今天天气"]],["jintianti",["今天天气好","今天听","今天天气","今天体检"]],["jintiantia",["今天天气","今天提啊","浸提安提阿","近体安提阿"]],["jintiantian",["今天天","今天提案","进天天","金天天"]],["jintiantianq",["今天天气","今天天气好","今天天气不好","今天天桥"]],["jintiantianqi",["今天天气","今天天气好","今天天气不好","今天天气不错"]],["jintiantianqiz",["今天天气真","今天天气在","今天天气这"]],["jintiantianqizh",["今天天气真","今天天气这","今天天气中"]],["jintiantianqizhe",["今天天气这","今天天气着","今天天气者","今天天气折"]],["jintiantianqizhen",["今天天气真","今天天气阵","今天天气震","今天天气镇"]],["jintiantianqizhenb",["今天天气真棒","今天天气真把","今天天气珍宝","今天天气甄别"]],["jintiantianqizhenbu",["今天天气真不","今天天气针布","今天天气真部","今天天气真步"]],["jintiantianqizhenbuc",["今天天气真不错"]],["jintiantianqizhenbucu",["今天天气真不错","今天天气真不粗","今天天气真不促","今天天气阵不粗"]],["jintiantianqizhenbucuo",["今天天气真不错","今天天气阵不错","今天天气震不错","今天天气镇不错"]]] },
@@ -275,7 +280,7 @@
 
   /* ---------- feature bubbles ---------- */
   // Hovering a feature card (tapping it on a phone, or focusing it) opens a bubble showing the feature at work.
-  // The candidates are real laya_smoke output of 1.8.3 (2026-12-18); the date is today's, in the IME's formats.
+  // The candidates are real laya_smoke output of the 1.9.0 engine and model (2026-12-18/19); the date is today's, in the IME's formats.
 
   function win(code, words, o) {
     o = o || {};
@@ -298,6 +303,20 @@
 
   // One per feature card, in page order; en says which language to write in.
   var DEMOS = [
+    function (en) {  // Traditional Chinese (laya_smoke --hant on 1.9.0's data)
+      var langs = en ? ['Chinese', 'English', 'Traditional'] : ['中', '英', '繁'];
+      return '<div class="mini-chips cycle">' + langs.map(function (l, i) {
+          return '<span' + (i === 2 ? ' class="on"' : '') + '>' + l + '</span>';
+        }).join('<i aria-hidden="true">→</i>') + '</div>' +
+        cap(en ? 'Tap Shift to cycle through the languages you ticked. Two of the Traditional input methods:'
+               : '轻按 Shift 在勾选的语言之间轮换。繁體的两种打法：') +
+        '<div class="pop-row">' +
+        col(en ? 'Zhuyin: initials only' : '注音：只打声母', win('ㄐㄊ', ['今天', '集團', '家庭', '交通'], { star: true })) +
+        col(en ? 'Jyutping: no tones' : '粵拼：不打声调', win('gamjat', ['今日', '金日', '錦一', '今日份'], { star: true })) +
+        '</div>' +
+        note(en ? 'Also Cangjie, Quick, Array 30 and Wubi 86 (Traditional). Glyphs follow Taiwan, Hong Kong or a common standard.'
+                : '还有倉頡、速成、行列 30、五笔 86（繁體）。字形可选台灣、香港、通用。');
+    },
     function (en) {  // shuangpin
       return cap(en ? 'Xiaohe shuangpin: <b>jb tm tm qi</b> is jin tian tian qi, two keys per syllable.'
                     : '小鹤双拼：<b>jb tm tm qi</b> 就是 jin tian tian qi，一个字两个键。') +
@@ -360,6 +379,26 @@
         col(en ? 'After picking 试验 twice' : '选过两次「试验」', win('shiyan', ['试验', '实验', '饰演'], { star: true })) +
         '</div>';
     },
+    function (en) {  // profile page: a sketch, not anyone's data
+      var cells = '';
+      for (var i = 0; i < 26 * 7; i++) {
+        var v = (Math.sin(i * 12.9898) * 43758.5453) % 1;
+        v = v < 0 ? -v : v;
+        var level = i % 7 === 0 ? 0 : (v < 0.2 ? 0 : v < 0.45 ? 1 : v < 0.7 ? 2 : v < 0.9 ? 3 : 4);
+        cells += '<span class="l' + level + '"></span>';
+      }
+      var tiles = en ? [['Characters typed', 'per day, week, all time'], ['Model helped', 'it put your word first'],
+                        ['Longest streak', 'days in a row']]
+                     : [['打字数', '每天、每周、累计'], ['模型帮到', '它把你要的词提到第一'], ['最长连续', '连着打字的天数']];
+      return cap(en ? 'Settings › Profile: a heat map of your typing, and a card for every model you use.'
+                    : '设置里的“个人主页”：打字热力图，每个用过的模型一张卡片。') +
+        '<div class="heat" aria-hidden="true">' + cells + '</div>' +
+        '<div class="stat-tiles">' + tiles.map(function (t) {
+          return '<div><b>' + t[0] + '</b><span>' + t[1] + '</span></div>';
+        }).join('') + '</div>' +
+        note(en ? 'Sketch, not real data. Only daily counts are kept, on your computer: never what you typed, never uploaded.'
+                : '示意图，不是真实数据。只按天记数字，存在本机；不记打了什么字，不上传。');
+    },
     function (en) {  // offline
       var items = en ? ['Word choice, next words and translation run on your computer',
                         'Your learning history is stored only on your computer',
@@ -392,7 +431,10 @@
     var tail = Math.max(24, Math.min(w - 24, r.left + r.width / 2 - left));
     pop.classList.toggle('below', down);
     pop.style.left = left + 'px';
-    pop.style.top = (down ? r.bottom + gap : r.top - gap - h) + 'px';
+    // When neither side has room, keep the whole bubble in the window (it may then overlap the card's edge).
+    var top = down ? r.bottom + gap : r.top - gap - h;
+    top = Math.max(bar.bottom + 8, Math.min(window.innerHeight - h - 8, top));
+    pop.style.top = top + 'px';
     pop.style.setProperty('--tail-x', tail + 'px');
   }
 
