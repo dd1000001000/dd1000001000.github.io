@@ -27,6 +27,13 @@ python -m http.server 8765 --bind 127.0.0.1
 首页打字演示和“懂上文”一屏里的候选，都是对应版本自带模型的真实输出（`laya_smoke --text`）。
 换模型后要重新跑一遍再更新。
 
+## 皮肤
+
+“皮肤”一屏的 zip 是本仓库 Release `skins` 的附件
+（`https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/<文件名>.zip`），
+新皮肤也加到这个 Release。预览图 `zhiyi_ime/img/skins/*.png` 是 `zhiyi-skin preview` 渲染的真实候选框。
+皮肤本身按 CC BY 4.0 发布。
+
 ## 许可
 
 页面文字和代码按 GPL-3.0 发布，与输入法相同。图标是知意输入法的图标。
