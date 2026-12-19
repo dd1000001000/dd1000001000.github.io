@@ -22,6 +22,7 @@
     <a class="navlink" href="#learn" data-i18n="navLearn">学习模式</a>
     <a class="navlink" href="#features" data-i18n="navFeatures">功能</a>
     <a class="navlink" href="#models" data-i18n="navModels">模型</a>
+    <a class="navlink" href="#thanks" data-i18n="navThanks">致谢</a>
     <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
     <span class="lang" role="group" aria-label="语言 / Language">
       <button type="button" data-lang="zh" aria-pressed="true">中</button>
@@ -38,6 +39,7 @@
   <a href="#features" aria-label="功能" data-i18n-aria="navFeatures"><span></span></a>
   <a href="#models" aria-label="模型" data-i18n-aria="navModels"><span></span></a>
   <a href="#download" aria-label="下载" data-i18n-aria="navDownload"><span></span></a>
+  <a href="#thanks" aria-label="致谢" data-i18n-aria="navThanks"><span></span></a>
 </nav>
 
 <main>
@@ -225,9 +227,58 @@
       <a class="chip" href="https://github.com/dd1000001000/zhiyi_ime_SDKs">SDK</a>
     </p>
   </div>
+</section>
+
+<!-- 7. Thanks -->
+<section id="thanks" class="screen bg-thanks">
+  <div class="wrap thanks">
+    <p class="eyebrow" data-i18n="thEyebrow">致谢</p>
+    <h2 data-i18n="thTitle">站在这些项目和朋友的肩膀上</h2>
+    <p class="sub" data-i18n="thSub">知意基于 CxxIME 修改而来，词库、模型、语料都离不开下面这些开源项目。完整的许可声明见仓库里的 <a href="https://github.com/dd1000001000/zhiyi_ime/blob/main/NOTICE">NOTICE</a> 和 <a href="https://github.com/dd1000001000/zhiyi_ime/blob/main/THIRD_PARTY_NOTICES.txt">THIRD_PARTY_NOTICES</a>。</p>
+    <div class="thanks-grid">
+      <div class="card glass">
+        <h3 data-i18n="thA">输入法本身</h3>
+        <ul class="credits">
+        <li><a href="https://github.com/deanxyuan/cxx-ime">CxxIME</a><span data-i18n="thA1">输入法框架、拼音引擎、候选窗和设置程序</span></li>
+        <li><a href="https://github.com/iDvel/rime-ice">雾凇拼音 rime-ice</a><span data-i18n="thA2">拼音词库和英文词表</span></li>
+        <li><a href="https://github.com/Sraw/youmo-ime">幽默输入法 · libime</a><span data-i18n="thA3">词语 n-gram 的底座和工具</span></li>
+        <li><a href="https://github.com/rime/rime-stroke">rime-stroke · 汉语拆字字典 · pinyin-data</a><span data-i18n="thA4">U 模式的笔画、拆字和读音</span></li>
+        <li><a href="https://github.com/rspeer/wordfreq">wordfreq</a><span data-i18n="thA5">英文词频</span></li>
+        </ul>
+      </div>
+      <div class="card glass">
+        <h3 data-i18n="thB">模型与运行库</h3>
+        <ul class="credits">
+        <li><a href="https://huggingface.co/convaiinnovations/laya">Laya</a> · <a href="https://huggingface.co/jhu-clsp/mmBERT-small">mmBERT</a><span data-i18n="thB1">上文推荐模型的结构、编码器和老师模型</span></li>
+        <li><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5（通义千问）</a><span data-i18n="thB3">选词模型蒸馏用的老师模型</span></li>
+        <li><a href="https://huggingface.co/NiuTrans/LMT-60-0.6B">LMT-60（NiuTrans）</a><span data-i18n="thB4">离线翻译模型的底座</span></li>
+        <li><a href="https://huggingface.co/tencent/Hy-MT2-7B">Hy-MT2（腾讯混元）</a><span data-i18n="thB5">翻译第 1 版和蒸馏用的老师模型</span></li>
+        <li><a href="https://github.com/microsoft/onnxruntime">ONNX Runtime</a> · <a href="https://github.com/microsoft/DirectML">DirectML</a> · <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a><span data-i18n="thB6">模型推理和离线翻译的运行库</span></li>
+        <li><a href="https://github.com/FunAudioLLM/SenseVoice">SenseVoice · Qwen3-ASR · Silero VAD</a><span data-i18n="thB8">语音输入</span></li>
+        </ul>
+      </div>
+      <div class="card glass">
+        <h3 data-i18n="thC">训练用的文本</h3>
+        <p class="credit-tags">
+          <a href="https://huggingface.co/datasets/Skywork/SkyPile-150B">SkyPile-150B（天工 Skywork）</a>
+          <a href="https://huggingface.co/datasets/HuggingFaceFW/fineweb">FineWeb</a>
+          <a href="https://huggingface.co/datasets/HuggingFaceFW/fineweb-2">FineWeb-2</a>
+          <a href="https://commoncrawl.org">Common Crawl</a>
+          <a href="https://huggingface.co/datasets/allenai/c4">C4</a>
+          <a href="https://github.com/thu-coai/CDial-GPT">LCCC</a>
+          <a href="https://tatoeba.org">Tatoeba</a>
+          <a href="https://huggingface.co/datasets/allenai/soda">SODA</a>
+          <a href="https://github.com/ydli-ai/CSL">CSL</a>
+          <a href="https://zh-yue.wikipedia.org">粤语维基百科</a>
+        </p>
+        <p class="muted credit-note" data-i18n="thCNote">各数据集的用途和许可见 README 的致谢一节。</p>
+      </div>
+    </div>
+    <p class="thanks-last" data-i18n="thLast">也谢谢每一位提 issue、发反馈、帮忙测试的朋友。</p>
+  </div>
   <footer class="footer">
     <span data-i18n="footLicense">知意输入法 · 代码 GPL-3.0 · 模型权重 Apache-2.0</span>
-    <span data-i18n="footThanks">基于 <a href="https://github.com/deanxyuan/cxx-ime">CxxIME</a> 修改 · 感谢雾凇拼音等开源项目</span>
+    <span data-i18n="footThanks">基于 <a href="https://github.com/deanxyuan/cxx-ime">CxxIME</a> 修改</span>
   </footer>
 </section>
 

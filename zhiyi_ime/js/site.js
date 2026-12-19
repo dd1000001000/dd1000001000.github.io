@@ -12,7 +12,7 @@
     brand: 'Zhiyi IME',
     navLabel: 'Sections', dotsLabel: 'Pages',
     navHome: 'Home', navContext: 'Context', navLearn: 'Learning mode', navFeatures: 'Features',
-    navModels: 'Models', navDownload: 'Download',
+    navModels: 'Models', navDownload: 'Download', navThanks: 'Thanks',
     heroPill: 'New in 1.8 · Glass design',
     heroTitle: 'Typing that<br>reads context',
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
@@ -77,8 +77,25 @@
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
     dlReleases: 'All releases and notes', dlOffline: 'Offline packages (ModelScope)',
     footLicense: 'Zhiyi IME · code GPL-3.0 · model weights Apache-2.0',
-    footThanks: 'Built on <a href="https://github.com/deanxyuan/cxx-ime">CxxIME</a> · thanks to rime-ice and other ' +
-      'open-source projects',
+    footThanks: 'Built on <a href="https://github.com/deanxyuan/cxx-ime">CxxIME</a>',
+    thEyebrow: 'Thanks',
+    thTitle: 'Standing on the shoulders of these projects and friends',
+    thSub: 'Zhiyi started from CxxIME, and its dictionaries, models and training text all come from the open-source ' +
+      'projects below. Full license notices are in the repository’s ' +
+      '<a href="https://github.com/dd1000001000/zhiyi_ime/blob/main/NOTICE">NOTICE</a> and ' +
+      '<a href="https://github.com/dd1000001000/zhiyi_ime/blob/main/THIRD_PARTY_NOTICES.txt">THIRD_PARTY_NOTICES</a>.',
+    thA: 'The IME itself',
+    thA1: 'IME framework, pinyin engine, candidate window and settings', thA2: 'Pinyin dictionary and English word list',
+    thA3: 'Base and tools for the word n-gram', thA4: 'Strokes, parts and readings for U mode',
+    thA5: 'English word frequencies',
+    thB: 'Models and runtimes',
+    thB1: 'Architecture, encoder and teacher of the context model',
+    thB3: 'Teacher for distilling the word-choice models', thB4: 'Base of the offline translator',
+    thB5: 'The first translator and the distillation teacher', thB6: 'Runtimes for the models and offline translation',
+    thB8: 'Voice input',
+    thC: 'Training text',
+    thCNote: 'What each dataset is used for, and its license, is in the README’s acknowledgements.',
+    thLast: 'And thanks to everyone who filed an issue, sent feedback or helped test.',
     title: 'Zhiyi IME · the input method that reads context',
     description: 'Zhiyi IME: a free, open-source Chinese and English input method. A small model on your computer ' +
       'reads the text before the caret and puts the word you mean first, offline. For Windows and macOS.'
