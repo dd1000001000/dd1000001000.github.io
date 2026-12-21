@@ -24,8 +24,9 @@ python -m http.server 8765 --bind 127.0.0.1
 - macOS：`https://github.com/dd1000001000/zhiyi_ime_mac/releases/download/mac-v<版本>/ZhiyiIME-v<版本>.pkg`
 - 魔搭镜像：`https://www.modelscope.cn/models/dd1000001000/zhiyi_packages/resolve/master/installers/{windows,mac}/<同名文件>`
 
-首页打字演示和“懂上文”一屏里的候选，都是对应版本自带模型的真实输出（`laya_smoke --text`）。
-换模型后要重新跑一遍再更新。
+首页打字演示和“懂上文”一屏里的候选，都是对应版本自带模型的真实输出。打字演示用
+`laya_smoke --keys <配置> <拼音>`（和输入法一样按键排第一页；配置要打开 `laya.rank`/`compose` 并给对模型目录，
+`LAYA_SMOKE_CONTEXT` 给上文），“懂上文”用 `laya_smoke --text <上文> quanli`。换模型或改了候选排法（如 1.9.1 的 #89）后要重新跑一遍再更新。
 
 ## 皮肤
 
