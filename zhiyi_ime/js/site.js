@@ -19,14 +19,14 @@
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
       'It works offline: what you type never leaves your computer.',
     heroWin: 'Download for Windows', heroMac: 'Download for macOS',
-    heroFine: 'Windows 1.9.1 · macOS 1.8.3 · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
+    heroFine: 'Windows 1.9.2 · macOS 1.9.2 · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
       ' · GitHub blocked? <a href="#download">Use the mirror</a>',
     demoLabel: 'Typing demo: pinyin goes in, the candidate window updates, Space commits',
-    demoCaption: 'Candidates are the real output of the 1.9.1 model',
+    demoCaption: 'Candidates are the real output of the 1.9.2 model',
     demoKey: 'Key',
     ctxEyebrow: 'Reads context',
     ctxTitle: 'Type quanli three times, get three different words',
-    ctxSub: 'Real results from the model that ships with 1.9.1. The star marks the model’s pick; it comes first, ' +
+    ctxSub: 'Real results from the model that ships with 1.9.2. The star marks the model’s pick; it comes first, ' +
       'so Space commits it.',
     ctxGloss1: '“Every citizen should defend their lawful …” → rights',
     ctxGloss2: '“For his dream, he gave it …” → all his strength',
@@ -68,7 +68,7 @@
     modTitle: 'Our own models, open weights',
     modSub: 'Word choice, next words and offline translation are trained by Zhiyi; the weights are on Hugging Face ' +
       'under Apache-2.0.',
-    modInUse: 'In the IME', modShips: 'Ships with 1.9.1',
+    modInUse: 'In the IME', modShips: 'Ships with 1.9.2',
     modFeatDesc: 'Chinese–English word choice, next words and sentence composition. It ranks candidates by the ' +
       'text before the caret, on the CPU, offline.',
     modView: 'View on Hugging Face',
@@ -88,8 +88,8 @@
     dlTitle: 'Try it now',
     dlSub: 'The buttons download the installer directly. If GitHub is slow or blocked, the ModelScope mirror has ' +
       'the same files.',
-    dlWinMeta: '1.9.1 · Windows 10 / 11 · 64-bit · about 193 MB',
-    dlMacMeta: '1.8.3 · .pkg · about 154 MB',
+    dlWinMeta: '1.9.2 · Windows 10 / 11 · 64-bit · about 193 MB',
+    dlMacMeta: '1.9.2 · macOS 14 or later · Apple silicon · about 262 MB',
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
     dlReleases: 'All releases and notes', dlOffline: 'Offline packages (ModelScope)',
     footLicense: 'Zhiyi IME · code GPL-3.0 · model weights Apache-2.0',
@@ -224,7 +224,7 @@
   reduceMotion.addEventListener('change', updatePaging);
 
   /* ---------- typing demo ---------- */
-  // Every step is the real first page of laya_smoke --keys (as the IME pages it, 1.9.1 with #89) with the model 1.8.2-1.9.1 ship (zhen-feather-1212), context "。" / the first sentence, top 4.
+  // Every step is the real first page of laya_smoke --keys (as the IME pages it, 1.9.1 with #89, same in 1.9.2) with the model 1.8.2-1.9.2 ship (zhen-feather-1212), context "。" / the first sentence, top 4.
 
   var PHRASES = [
     { punct: '，', steps: [["j",["就","级","集","家"]],["ji",["记","级","集","几"]],["jin",["今","进","金","紧"]],["jint",["今天","津贴","尽头","紧贴"]],["jinti",["今天","浸提","近体","津贴"]],["jintia",["今天","金条","禁条","今天是"]],["jintian",["今天","今天是","今天在","今天晚上"]],["jintiant",["今天天","今天听","进天堂","今天天气"]],["jintianti",["今天天气好","今天听","今天天气","今天体检"]],["jintiantia",["今天天气","今天提啊","今天天气好","今天"]],["jintiantian",["今天天","今天提案","进天天","金天天"]],["jintiantianq",["今天天气","今天天气好","今天天气不好","今天天桥"]],["jintiantianqi",["今天天气","今天天气好","今天天气不好","今天天气不错"]],["jintiantianqiz",["今天天气真","今天天气在","今天天气","今天"]],["jintiantianqizh",["今天天气真","今天天气这","今天天气","今天"]],["jintiantianqizhe",["今天天气这","今天天气","今天","浸提"]],["jintiantianqizhen",["今天天气真","今天天气阵","今天天气","今天"]],["jintiantianqizhenb",["今天天气真棒","今天天气真","今天天气","今天"]],["jintiantianqizhenbu",["今天天气真不","今天天气针布","今天天气","今天"]],["jintiantianqizhenbuc",["今天天气真不错","今天天气真不","今天天气","今天"]],["jintiantianqizhenbucu",["今天天气真不错","今天天气真不粗","今天天气","今天"]],["jintiantianqizhenbucuo",["今天天气真不错","今天天气","今天","浸提"]]] },
