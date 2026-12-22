@@ -289,10 +289,10 @@ html[lang="en"] h1 { font-size: 58px; }
 
 /* ---------- skins ---------- */
 .bg-skins { background: radial-gradient(circle at 12% 20%, rgba(124,77,255,.22), transparent 42%), radial-gradient(circle at 88% 82%, rgba(184,52,31,.16), transparent 42%), #f1f0f6; }
-.skins { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
-.skin { padding: 18px 18px 22px; border-radius: 22px; }
-.skin-stage { display: flex; align-items: center; justify-content: center; height: 220px; padding: 0 24px; border-radius: 14px; overflow: hidden; }
-.skin-stage img { display: block; width: 100%; max-width: 480px; height: auto; }
+.skins { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.skin { padding: 14px 14px 16px; border-radius: 22px; }
+.skin-stage { display: flex; align-items: center; justify-content: center; height: 132px; padding: 0 24px; border-radius: 14px; overflow: hidden; }
+.skin-stage img { display: block; width: 100%; max-width: 440px; height: auto; }
 .stage-prism { background:
   linear-gradient(100deg, transparent 8%, rgba(255,120,80,.22) 14%, transparent 22%, transparent 34%, rgba(80,120,255,.26) 42%, transparent 52%, transparent 62%, rgba(80,220,140,.18) 70%, transparent 78%, rgba(190,90,255,.24) 88%, transparent 96%),
   radial-gradient(circle at 50% 120%, rgba(124,77,255,.35), transparent 60%), #0d0f17; }
@@ -301,11 +301,21 @@ html[lang="en"] h1 { font-size: 58px; }
   radial-gradient(ellipse 42% 40% at 78% 64%, rgba(20,19,18,.45), transparent 70%),
   radial-gradient(ellipse 30% 30% at 60% 18%, rgba(20,19,18,.30), transparent 70%),
   radial-gradient(circle at 70% 70%, rgba(184,52,31,.18), transparent 30%), #c9c4ba; }
-.skin h3 { display: flex; align-items: baseline; gap: 10px; margin: 18px 4px 8px; font-size: 22px; }
+.skin-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 26px; align-items: center; padding: 14px; }
+.skin-wide .skin-stage { height: 154px; }
+.skin-wide .skin-stage img { max-width: 520px; }
+.skin-wide h3 { margin-top: 0; }
+.stage-xmas { background:
+  radial-gradient(circle 2px at 8% 22%, #fff, transparent), radial-gradient(circle 3px at 17% 68%, rgba(255,255,255,.8), transparent),
+  radial-gradient(circle 2px at 31% 12%, rgba(255,255,255,.9), transparent), radial-gradient(circle 2px at 46% 90%, #fff, transparent),
+  radial-gradient(circle 3px at 58% 9%, rgba(255,255,255,.75), transparent), radial-gradient(circle 2px at 73% 88%, rgba(255,255,255,.9), transparent),
+  radial-gradient(circle 2px at 88% 14%, #fff, transparent), radial-gradient(circle 3px at 95% 62%, rgba(255,255,255,.75), transparent),
+  radial-gradient(circle at 82% 60%, rgba(255,196,96,.28), transparent 34%), linear-gradient(#16294a, #40628c); }
+.skin h3 { display: flex; align-items: baseline; gap: 10px; margin: 14px 4px 6px; font-size: 22px; }
 .skin .ver { font-size: 14px; font-weight: 600; color: var(--accent-text); }
 .skin p { margin: 0 4px; color: var(--text-2); line-height: 1.65; }
-.skin-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 18px 4px 0; }
-.skin-more { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 22px; font-size: 15px; }
+.skin-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 12px 4px 0; }
+.skin-more { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 14px; font-size: 15px; }
 .skin-more a { font-weight: 600; text-decoration: none; }
 
 /* ---------- narrow screens: no paging, stacked layout ---------- */
@@ -319,8 +329,8 @@ html[lang="en"] h1 { font-size: 58px; }
   .demo-paper { height: 300px; padding: 22px; font-size: 21px; }
   .cand { font-size: 15px; }
   .grid3 { grid-template-columns: 1fr; }
-  .skins { grid-template-columns: 1fr; }
-  .skin-stage { height: auto; padding: 28px 16px; }
+  .skins, .skin-wide { grid-template-columns: 1fr; }
+  .skin-stage, .skin-wide .skin-stage { height: auto; padding: 28px 16px; }
   .feat:hover, .feat.popped { transform: none; }
 }
 
