@@ -74,7 +74,7 @@
     modView: 'View on Hugging Face',
     mMini: 'A smaller Chinese–English model', mFlash: 'Multilingual word choice',
     mPumpkin: 'Multilingual word choice, the larger size', mTrans: 'Offline translation for learning mode',
-    modAll: 'All models →', modEval: 'Training and evaluation →',
+    modAll: 'All models →',
     skEyebrow: 'Skins',
     skTitle: 'Two releases, two milestone skins',
     skSub: 'Colors and motifs from the 1.8.0 and 1.9.0 promo films. Download the zip, then in Settings › Skins choose Import… and Use.',
