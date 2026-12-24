@@ -95,6 +95,8 @@
     dlMacMeta: '1.9.2 · macOS 14 or later · Apple silicon · about 262 MB',
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
     dlReleases: 'All releases and notes', dlOffline: 'Offline packages (ModelScope)',
+    qqLabel: 'QQ group (in Chinese): ', qqCopy: 'Copy number', qqHint: 'Scan with QQ, or search for the number',
+    qqOpen: 'Open the QQ group link',
     footLicense: 'Zhiyi IME · code GPL-3.0 · model weights Apache-2.0',
     footThanks: 'Built on <a href="https://github.com/deanxyuan/cxx-ime">CxxIME</a>',
     thEyebrow: 'Thanks',
@@ -162,6 +164,40 @@
   document.querySelectorAll('.lang button').forEach(function (b) {
     b.addEventListener('click', function () { setLanguage(b.dataset.lang); });
   });
+  // ---------- copy the group number ----------
+  function copyOldWay(text) {  // for browsers inside other apps, which often block navigator.clipboard
+    var box = document.createElement('textarea');
+    box.value = text;
+    box.readOnly = true;
+    box.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+    document.body.appendChild(box);
+    box.select();
+    var ok = document.execCommand('copy');
+    box.remove();
+    if (!ok) throw new Error('copy failed');
+  }
+  function copyText(text) {
+    var first = navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject();
+    return first.catch(function () { copyOldWay(text); });
+  }
+
+  document.querySelectorAll('.copy').forEach(function (b) {
+    var timer;
+    function say(zh, en) {
+      var isEn = document.documentElement.lang === 'en';
+      b.textContent = isEn ? en : zh;
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        b.innerHTML = document.documentElement.lang === 'en' ? EN.qqCopy : ZH.qqCopy;
+      }, 1800);
+    }
+    b.addEventListener('click', function () {
+      copyText(b.dataset.copy).then(
+        function () { say('已复制', 'Copied'); },
+        function () { say('没复制成，请手动选中', 'Copy failed, select it'); });
+    });
+  });
+
   var firstLang = initialLanguage();
   if (firstLang === 'en') setLanguage('en');
 

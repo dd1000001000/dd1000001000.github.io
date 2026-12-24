@@ -264,6 +264,13 @@ html[lang="en"] h1 { font-size: 58px; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 32px; }
 .chip { padding: 10px 16px; border-radius: 999px; background: rgba(255,255,255,.6); border: 1px solid rgba(255,255,255,.85); color: var(--text); text-decoration: none; font-size: 15px; }
 .chip:hover { background: #fff; color: var(--text); }
+.group { display: flex; gap: 18px; align-items: center; align-self: center; margin-top: 28px; padding: 12px 24px 12px 12px; border-radius: 22px; font-size: 17px; }
+.group .muted { margin: 4px 0 12px; }
+.group-qr { flex: none; border-radius: 14px; }
+.group-qr img { display: block; width: 200px; height: auto; border-radius: 14px; }
+.copy { padding: 4px 12px; border-radius: 999px; border: 1px solid rgba(0, 0, 0, 0.1); background: rgba(255, 255, 255, 0.75); color: var(--accent-text); font: 600 13.5px/1.5 var(--font); cursor: pointer; }
+.copy:hover { background: #fff; }
+.footer .copy { padding: 0 10px; margin-left: 4px; font-size: 13px; }
 .footer {
   width: 100%; max-width: 1160px; margin: 40px auto 0; padding: 22px 0 28px; border-top: 1px solid rgba(0, 0, 0, 0.08);
   display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px; color: var(--text-3);
@@ -322,6 +329,7 @@ html[lang="en"] h1 { font-size: 58px; }
 @media (max-width: 900px) {
   .screen { min-height: 0; padding: 96px 20px 56px; }
   .bg-thanks { padding-bottom: 0; }
+  .group-qr img { width: 132px; }
   .dots, .navlink { display: none; }
   .topbar { top: 8px; width: calc(100% - 16px); }
   h1, html[lang="en"] h1 { font-size: 44px; }
