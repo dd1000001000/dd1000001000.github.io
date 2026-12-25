@@ -27,6 +27,7 @@ python -m http.server 8765 --bind 127.0.0.1
 首页打字演示和“懂上文”一屏里的候选，都是对应版本自带模型的真实输出。打字演示用
 `laya_smoke --keys <配置> <拼音>`（和输入法一样按键排第一页；配置要打开 `laya.rank`/`compose` 并给对模型目录，
 `LAYA_SMOKE_CONTEXT` 给上文），“懂上文”用 `laya_smoke --text <上文> quanli`。换模型或改了候选排法（如 1.9.1 的 #89）后要重新跑一遍再更新。
+“高级模型”一屏的三句结果用 `mixed_smoke <词库目录> <沙箱用户目录> cpu rows <输入> <输出>` 跑出（模型放在沙箱的 `local\uni\`）。
 
 ## 皮肤
 
