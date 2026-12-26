@@ -34,7 +34,7 @@
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
       'It works offline: what you type never leaves your computer.',
     heroWin: 'Download for Windows', heroMac: 'Download for macOS',
-    heroFine: 'Windows 1.9.3 · macOS 1.9.2 · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
+    heroFine: 'Windows 1.9.3 · macOS 1.9.2 (updates paused until Jan 1) · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
       ' · GitHub blocked? <a href="#download">Use the mirror</a>',
     demoLabel: 'Typing demo: pinyin goes in, the candidate window updates, Space commits',
     demoCaption: 'Candidates are the real output of the 1.9.3 model',
@@ -108,6 +108,7 @@
       'the same files.',
     dlWinMeta: '1.9.3 · Windows 10 / 11 · 64-bit · about 196 MB',
     dlMacMeta: '1.9.2 · macOS 14 or later · Apple silicon · about 262 MB',
+    macPause: 'Mac updates paused until Jan 1, 2027: GitHub build machine issues.',
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
     dlReleases: 'All releases and notes', dlOffline: 'Offline packages (ModelScope)',
     qqLabel: 'QQ group (in Chinese): ', qqCopy: 'Copy number', qqHint: 'Scan with QQ, or search for the number',
