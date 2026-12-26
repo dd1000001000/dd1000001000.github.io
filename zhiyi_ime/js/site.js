@@ -9,27 +9,27 @@
 
   var EN = {
     navAdv: 'Advanced',
-    advEyebrow: 'Playground · 1.9.4: bring your own model',
+    advEyebrow: 'New in 1.9.3 · Playground',
     advTitle: 'Pinyin, English and numbers in one line; Tab makes it a sentence',
-    advSub: 'The advanced model is off by default; turn it on on the Playground page in Settings. The built-in one is a ' +
-      '0.5B language model that runs on your computer (CPU or discrete GPU), downloaded when first needed (about 710 MB). ' +
-      'Switch to “Mixed” with the language key. Windows only for now.',
+    advSub: 'The advanced model is a 0.5B language model that runs on your computer, so what you type stays there. ' +
+      'Off by default: download it on the Playground page in Settings (about 710 MB); it runs on the CPU or a ' +
+      'discrete GPU. Then switch to “Mixed” with the language key. Windows only for now.',
     adv1: 'Chinese with English and numbers', adv2: 'Formulas and code too', adv3: 'A long run of pinyin, in one go',
-    advFine: 'Real output of the built-in model on the CPU (<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">weights</a>). It also does these, and each can use your own model plugin instead (DeepSeek, Ollama…; it gets your text):',
+    advFine: 'Real output of the 1.9.4 advanced model on the CPU (<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">weights</a>). It also does these, each with its own switch:',
     advF1: 'Correct text', advD1: 'Select text and press <kbd>Ctrl+Alt+G</kbd>: every change is marked, Enter replaces.',
     advF2: 'Advanced word choice', advD2: 'Orders candidates with the built-in model, by the text around the caret.',
     advF3: 'Advanced next words', advD3: 'Suggestions after a word also read the text after the caret.',
     advF4: 'Memory', advD4: 'Write down names, your work and the like for the functions above to use.',
-    advMore: 'Also in 1.9.4: press <kbd>↑</kbd> to change just one word of a sentence · voice text in the input box as you speak (off by default) · ' +
-      'recordings up to 2 minutes · keys for the 2nd and 3rd candidate (off by default). ' +
-      '<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.4">Release notes →</a>',
+    advMore: 'Also in 1.9.3: aux codes on any character of a sentence · Tab locks what is already right · ' +
+      'Traditional Quick ranked by context · let an AI app change settings (MCP, off by default). ' +
+      '<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.3">Release notes →</a>',
     skip: 'Skip to downloads',
     brand: 'Zhiyi IME',
     navLabel: 'Sections', dotsLabel: 'Pages',
     navHome: 'Home', navContext: 'Context', navLearn: 'Learning mode', navFeatures: 'Features',
     navModels: 'Models', navDownload: 'Download', navThanks: 'Thanks',
     navSkins: 'Skins',
-    heroPill: 'New in 1.9.4 · Change one word · Model plugins',
+    heroPill: 'New in 1.9.3 · Mixed typing · Advanced model',
     heroTitle: 'Typing that<br>reads context',
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
       'It works offline: what you type never leaves your computer.',
