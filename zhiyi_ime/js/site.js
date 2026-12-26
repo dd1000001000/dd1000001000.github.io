@@ -15,7 +15,7 @@
       'Off by default: download it on the Playground page in Settings (about 710 MB); it runs on the CPU or a ' +
       'discrete GPU. Then switch to “Mixed” with the language key. Windows only for now.',
     adv1: 'Chinese with English and numbers', adv2: 'Formulas and code too', adv3: 'A long run of pinyin, in one go',
-    advFine: 'Real output of the 1.9.3 advanced model on the CPU. The same model also does these, each with its own switch:',
+    advFine: 'Real output of the 1.9.3 advanced model on the CPU (<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">weights</a>). It also does these, each with its own switch:',
     advF1: 'Correct text', advD1: 'Select text and press <kbd>Ctrl+Alt+G</kbd>: every change is marked, Enter replaces.',
     advF2: 'Advanced word choice', advD2: 'Orders candidates with the built-in model, by the text around the caret.',
     advF3: 'Advanced next words', advD3: 'Suggestions after a word also read the text after the caret.',
@@ -89,6 +89,7 @@
     modView: 'View on Hugging Face',
     mMini: 'A smaller Chinese–English model', mFlash: 'Multilingual word choice',
     mPumpkin: 'Multilingual word choice, the larger size', mTrans: 'Offline translation for learning mode',
+    mUni: 'The 0.5B model of the advanced model, fine-tuned from Qwen2.5-0.5B',
     modAll: 'All models →',
     skEyebrow: 'Skins',
     skTitle: 'A Christmas skin and two milestones',
