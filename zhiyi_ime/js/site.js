@@ -9,39 +9,39 @@
 
   var EN = {
     navAdv: 'Advanced',
-    advEyebrow: 'New in 1.9.3 · Playground',
+    advEyebrow: 'Playground · 1.9.4: bring your own model',
     advTitle: 'Pinyin, English and numbers in one line; Tab makes it a sentence',
-    advSub: 'The advanced model is a 0.5B language model that runs on your computer, so what you type stays there. ' +
-      'Off by default: download it on the Playground page in Settings (about 710 MB); it runs on the CPU or a ' +
-      'discrete GPU. Then switch to “Mixed” with the language key. Windows only for now.',
+    advSub: 'The advanced model is off by default; turn it on on the Playground page in Settings. The built-in one is a ' +
+      '0.5B language model that runs on your computer (CPU or discrete GPU), downloaded when first needed (about 710 MB). ' +
+      'Switch to “Mixed” with the language key. Windows only for now.',
     adv1: 'Chinese with English and numbers', adv2: 'Formulas and code too', adv3: 'A long run of pinyin, in one go',
-    advFine: 'Real output of the 1.9.3 advanced model on the CPU (<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">weights</a>). It also does these, each with its own switch:',
+    advFine: 'Real output of the built-in model on the CPU (<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">weights</a>). It also does these, and each can use your own model plugin instead (DeepSeek, Ollama…; it gets your text):',
     advF1: 'Correct text', advD1: 'Select text and press <kbd>Ctrl+Alt+G</kbd>: every change is marked, Enter replaces.',
     advF2: 'Advanced word choice', advD2: 'Orders candidates with the built-in model, by the text around the caret.',
     advF3: 'Advanced next words', advD3: 'Suggestions after a word also read the text after the caret.',
     advF4: 'Memory', advD4: 'Write down names, your work and the like for the functions above to use.',
-    advMore: 'Also in 1.9.3: aux codes on any character of a sentence · Tab locks what is already right · ' +
-      'Traditional Quick ranked by context · let an AI app change settings (MCP, off by default). ' +
-      '<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.3">Release notes →</a>',
+    advMore: 'Also in 1.9.4: press <kbd>↑</kbd> to change just one word of a sentence · voice text in the input box as you speak (off by default) · ' +
+      'recordings up to 2 minutes · keys for the 2nd and 3rd candidate (off by default). ' +
+      '<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.4">Release notes →</a>',
     skip: 'Skip to downloads',
     brand: 'Zhiyi IME',
     navLabel: 'Sections', dotsLabel: 'Pages',
     navHome: 'Home', navContext: 'Context', navLearn: 'Learning mode', navFeatures: 'Features',
     navModels: 'Models', navDownload: 'Download', navThanks: 'Thanks',
     navSkins: 'Skins',
-    heroPill: 'New in 1.9.3 · Mixed typing · Advanced model',
+    heroPill: 'New in 1.9.4 · Change one word · Model plugins',
     heroTitle: 'Typing that<br>reads context',
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
       'It works offline: what you type never leaves your computer.',
     heroWin: 'Download for Windows', heroMac: 'Download for macOS',
-    heroFine: 'Windows 1.9.3 · macOS 1.9.2 (updates paused until Jan 1) · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
+    heroFine: 'Windows 1.9.4 · macOS 1.9.2 (updates paused until Jan 1) · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
       ' · GitHub blocked? <a href="#download">Use the mirror</a>',
     demoLabel: 'Typing demo: pinyin goes in, the candidate window updates, Space commits',
-    demoCaption: 'Candidates are the real output of the 1.9.3 model',
+    demoCaption: 'Candidates are the real output of the 1.9.4 model',
     demoKey: 'Key',
     ctxEyebrow: 'Reads context',
     ctxTitle: 'Type quanli three times, get three different words',
-    ctxSub: 'Real results from the model that ships with 1.9.3. The star marks the model’s pick; it comes first, ' +
+    ctxSub: 'Real results from the model that ships with 1.9.4. The star marks the model’s pick; it comes first, ' +
       'so Space commits it.',
     ctxGloss1: '“Every citizen should defend their lawful …” → rights',
     ctxGloss2: '“For his dream, he gave it …” → all his strength',
@@ -83,7 +83,7 @@
     modTitle: 'Our own models, open weights',
     modSub: 'Word choice, next words and offline translation are trained by Zhiyi; the weights are on Hugging Face ' +
       'under Apache-2.0.',
-    modInUse: 'In the IME', modShips: 'Ships with Windows 1.9.3',
+    modInUse: 'In the IME', modShips: 'Ships with Windows 1.9.4',
     modFeatDesc: 'Chinese–English word choice, next words and sentence composition. It ranks candidates by the ' +
       'text before the caret, on the CPU, offline.',
     modView: 'View on Hugging Face',
@@ -107,7 +107,7 @@
     dlTitle: 'Try it now',
     dlSub: 'The buttons download the installer directly. If GitHub is slow or blocked, the ModelScope mirror has ' +
       'the same files.',
-    dlWinMeta: '1.9.3 · Windows 10 / 11 · 64-bit · about 196 MB',
+    dlWinMeta: '1.9.4 · Windows 10 / 11 · 64-bit · about 196 MB',
     dlMacMeta: '1.9.2 · macOS 14 or later · Apple silicon · about 262 MB',
     macPause: 'Mac updates paused until Jan 1, 2027: GitHub build machine issues.',
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
@@ -280,7 +280,7 @@
   reduceMotion.addEventListener('change', updatePaging);
 
   /* ---------- typing demo ---------- */
-  // Every step is the real first page of laya_smoke --keys (as the IME pages it) on 1.9.3 with its model (zhen-feather-1222), context "。" / the first sentence, top 4.
+  // Every step is the real first page of laya_smoke --keys (as the IME pages it) on 1.9.4 with its model (zhen-feather-1222), context "。" / the first sentence, top 4.
 
   var PHRASES = [
     { punct: '，', steps: [["j",["就","级","集","家"]],["ji",["既","级","集","几"]],["jin",["今","进","金","紧"]],["jint",["今天","津贴","尽头","紧贴"]],["jinti",["今天","浸提","近体","津贴"]],["jintia",["今天","金条","禁条","今天是"]],["jintian",["今天","今天是","今天在","今天晚上"]],["jintiant",["今天天","今天听","进天堂","今天天气"]],["jintianti",["今天天气好","今天听","今天天气","今天体检"]],["jintiantia",["今天天气","今天提啊","今天天气好","今天"]],["jintiantian",["今天天","今天提案","进天天","金天天"]],["jintiantianq",["今天天气","今天天气好","今天天气不好","今天天桥"]],["jintiantianqi",["今天天气","今天天气好","今天天气不好","今天天气不错"]],["jintiantianqiz",["今天天气真","今天天气在","今天天气","今天"]],["jintiantianqizh",["今天天气真","今天天气这","今天天气","今天"]],["jintiantianqizhe",["今天天气这","今天天气","今天","浸提"]],["jintiantianqizhen",["今天天气真","今天天气阵","今天天气","今天"]],["jintiantianqizhenb",["今天天气真棒","今天天气真","今天天气","今天"]],["jintiantianqizhenbu",["今天天气真不","今天天气针布","今天天气","今天"]],["jintiantianqizhenbuc",["今天天气真不错","今天天气真不","今天天气","今天"]],["jintiantianqizhenbucu",["今天天气真不错","今天天气真不粗","今天天气","今天"]],["jintiantianqizhenbucuo",["今天天气真不错","今天天气","今天","浸提"]]] },
@@ -347,7 +347,7 @@
 
   /* ---------- feature bubbles ---------- */
   // Hovering a feature card (tapping it on a phone, or focusing it) opens a bubble showing the feature at work.
-  // The candidates are real laya_smoke output, rechecked on the 1.9.3 engine and model (2026-12-25); the date is today's, in the IME's formats.
+  // The candidates are real laya_smoke output, rechecked on the 1.9.4 engine and model (2026-12-26); the date is today's, in the IME's formats.
 
   function win(code, words, o) {
     o = o || {};
@@ -370,7 +370,7 @@
 
   // One per feature card, in page order; en says which language to write in.
   var DEMOS = [
-    function (en) {  // Traditional Chinese (laya_smoke --hant on 1.9.3's data)
+    function (en) {  // Traditional Chinese (laya_smoke --hant on 1.9.4's data)
       var langs = en ? ['Chinese', 'English', 'Traditional'] : ['中', '英', '繁'];
       return '<div class="mini-chips cycle">' + langs.map(function (l, i) {
           return '<span' + (i === 2 ? ' class="on"' : '') + '>' + l + '</span>';

@@ -52,14 +52,14 @@
 <section id="home" class="screen bg-home">
   <div class="wrap hero">
     <div class="hero-text">
-      <p class="pill" data-i18n="heroPill">1.9.3 新增 · 混输 · 高级模型</p>
+      <p class="pill" data-i18n="heroPill">1.9.4 新增 · 只改一个词 · 自带模型插件</p>
       <h1 data-i18n="heroTitle">懂上文的<br>输入法</h1>
       <p class="lead" data-i18n="heroLead">本机的小模型读光标前的文字，把你要的词放在第一位。不联网，打的字不离开电脑。</p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/dd1000001000/zhiyi_ime/releases/download/v1.9.3/zhiyi-v1.9.3-setup.exe" data-i18n="heroWin">下载 Windows 版</a>
+        <a class="btn btn-primary" href="https://github.com/dd1000001000/zhiyi_ime/releases/download/v1.9.4/zhiyi-v1.9.4-setup.exe" data-i18n="heroWin">下载 Windows 版</a>
         <a class="btn btn-glass" href="https://github.com/dd1000001000/zhiyi_ime_mac/releases/download/mac-v1.9.2/ZhiyiIME-v1.9.2.pkg" data-i18n="heroMac">下载 macOS 版</a>
       </div>
-      <p class="fine" data-i18n="heroFine">Windows 1.9.3 · macOS 1.9.2（暂停更新到 1 月 1 日）· 免费开源 · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a> · GitHub 打不开？<a href="#download">用国内镜像</a></p>
+      <p class="fine" data-i18n="heroFine">Windows 1.9.4 · macOS 1.9.2（暂停更新到 1 月 1 日）· 免费开源 · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a> · GitHub 打不开？<a href="#download">用国内镜像</a></p>
     </div>
 
     <figure class="demo glass" aria-label="打字演示：打拼音，候选框跟着变，按空格上屏" data-i18n-aria="demoLabel">
@@ -67,7 +67,7 @@
         <span id="demo-text"></span><span class="pre-anchor"><span id="demo-pre" class="preedit"></span><span id="demo-cands" class="cand" hidden></span></span><span class="caret"></span>
       </div>
       <figcaption class="demo-foot">
-        <span data-i18n="demoCaption">候选来自 1.9.3 自带模型的真实输出</span>
+        <span data-i18n="demoCaption">候选来自 1.9.4 自带模型的真实输出</span>
         <span class="keyline"><span data-i18n="demoKey">按键</span> <kbd id="demo-key">·</kbd></span>
       </figcaption>
     </figure>
@@ -79,7 +79,7 @@
   <div class="wrap">
     <p class="eyebrow" data-i18n="ctxEyebrow">懂上文</p>
     <h2 data-i18n="ctxTitle">同样打 quanli，前文不同，第一位就不同</h2>
-    <p class="sub" data-i18n="ctxSub">下面是 1.9.3 自带模型的真实结果。星标就是模型的选择，排在第一位，按空格直接上屏。</p>
+    <p class="sub" data-i18n="ctxSub">下面是 1.9.4 自带模型的真实结果。星标就是模型的选择，排在第一位，按空格直接上屏。</p>
     <div class="grid3">
       <div class="card glass">
         <p class="ctx">每个公民都应当依法维护自己的合法<span class="preedit">quanli</span></p>
@@ -119,9 +119,9 @@
 <!-- Advanced model -->
 <section id="advanced" class="screen bg-advanced">
   <div class="wrap">
-    <p class="eyebrow" data-i18n="advEyebrow">1.9.3 新增 · 实验室</p>
+    <p class="eyebrow" data-i18n="advEyebrow">实验室 · 1.9.4 可换成自己的模型</p>
     <h2 data-i18n="advTitle">拼音、英文、数字打一行，按 Tab 转成整句</h2>
-    <p class="sub" data-i18n="advSub">“高级模型”是一个在本机运行的 0.5B 语言模型，打的字不离开电脑。默认关闭，在设置的“实验室”页下载（约 710 MB），用 CPU 或独立显卡；打开后用切换语言的键换到“混输”。目前只有 Windows 版。</p>
+    <p class="sub" data-i18n="advSub">“高级模型”默认关闭，在设置的“实验室”页打开。内置的是一个 0.5B 语言模型，在本机运行（CPU 或独立显卡），第一次用到时下载（约 710 MB）。混输用切换语言的键换过去。目前只有 Windows 版。</p>
     <div class="grid3">
       <div class="card glass mix">
         <p class="label" data-i18n="adv1">中文里夹英文和数字</p>
@@ -142,14 +142,14 @@
         <p class="mix-out">今天天气真不错，我们去公园走走吧</p>
       </div>
     </div>
-    <p class="fine" data-i18n="advFine">以上是 1.9.3 高级模型在 CPU 上的真实输出（<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">模型权重</a>）。它还能做这些，每项单独开关：</p>
+    <p class="fine" data-i18n="advFine">以上是内置高级模型在 CPU 上的真实输出（<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">模型权重</a>）。它还能做这些；每项都能换成你自己的模型插件（如 DeepSeek、Ollama，打的字会交给插件）：</p>
     <div class="grid4 funcs">
       <div class="card glass func"><h3 data-i18n="advF1">改错</h3><p data-i18n="advD1">选中文字按 <kbd>Ctrl+Alt+G</kbd>，逐处标出改动，回车替换。</p></div>
       <div class="card glass func"><h3 data-i18n="advF2">高级选词</h3><p data-i18n="advD2">和内置模型一起，按光标前后的文字给候选排序。</p></div>
       <div class="card glass func"><h3 data-i18n="advF3">高级联想</h3><p data-i18n="advD3">打完一个词给联想时，光标后面的字也看。</p></div>
       <div class="card glass func"><h3 data-i18n="advF4">记忆</h3><p data-i18n="advD4">写下名字、工作这类内容，上面几项会参考。</p></div>
     </div>
-    <p class="tipbar glass-lite" data-i18n="advMore">1.9.3 还有：句子里每个字都能打辅助码 · Tab 锁定前面的字 · 繁體速成按上文选字 · 让 AI 帮你调设置（MCP，默认关）。<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.3">完整更新说明 →</a></p>
+    <p class="tipbar glass-lite" data-i18n="advMore">1.9.4 还有：打完一句按 <kbd>↑</kbd> 只改其中一个词 · 说话时文字直接显示在输入框里（默认关）· 录音最长 2 分钟 · 第二、三候选键（默认关）。<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.4">完整更新说明 →</a></p>
   </div>
 </section>
 
@@ -253,7 +253,7 @@
     <p class="sub" data-i18n="modSub">选词、联想、离线翻译都由知意自己训练，权重按 Apache-2.0 发布在 Hugging Face。</p>
     <div class="models">
       <div class="card glass featured">
-        <p class="tags"><span class="tag-grad" data-i18n="modInUse">输入法在用</span><span class="muted" data-i18n="modShips">Windows 1.9.3 自带</span></p>
+        <p class="tags"><span class="tag-grad" data-i18n="modInUse">输入法在用</span><span class="muted" data-i18n="modShips">Windows 1.9.4 自带</span></p>
         <h3 class="mono">zhiyi-zhen-feather-E25M</h3>
         <p data-i18n="modFeatDesc">中英文选词、联想和组句。读光标前的文字给候选排序，在 CPU 上运行，不联网。</p>
         <p class="example">他拼尽 <span class="mono accent">quanli</span> → 全力　·　这个部门的 <span class="mono accent">quanli</span> → 权力</p>
@@ -279,10 +279,10 @@
     <div class="platforms">
       <div class="card glass platform">
         <h3>Windows</h3>
-        <p class="muted" data-i18n="dlWinMeta">1.9.3 · Windows 10 / 11 · 64 位 · 约 196 MB</p>
+        <p class="muted" data-i18n="dlWinMeta">1.9.4 · Windows 10 / 11 · 64 位 · 约 196 MB</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://github.com/dd1000001000/zhiyi_ime/releases/download/v1.9.3/zhiyi-v1.9.3-setup.exe" data-i18n="dlGithub">GitHub 直接下载</a>
-          <a class="btn btn-glass" href="https://www.modelscope.cn/models/dd1000001000/zhiyi_packages/resolve/master/installers/windows/zhiyi-v1.9.3-setup.exe" data-i18n="dlMirror">国内镜像（魔搭）</a>
+          <a class="btn btn-primary" href="https://github.com/dd1000001000/zhiyi_ime/releases/download/v1.9.4/zhiyi-v1.9.4-setup.exe" data-i18n="dlGithub">GitHub 直接下载</a>
+          <a class="btn btn-glass" href="https://www.modelscope.cn/models/dd1000001000/zhiyi_packages/resolve/master/installers/windows/zhiyi-v1.9.4-setup.exe" data-i18n="dlMirror">国内镜像（魔搭）</a>
         </div>
       </div>
       <div class="card glass platform">
