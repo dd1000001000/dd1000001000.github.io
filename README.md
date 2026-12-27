@@ -34,7 +34,9 @@ python -m http.server 8765 --bind 127.0.0.1
 “皮肤”一屏的 zip 是本仓库 Release `skins` 的附件
 （`https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/<文件名>.zip`），
 新皮肤也加到这个 Release。预览图 `zhiyi_ime/img/skins/*.png` 是 `zhiyi-skin preview` 渲染的真实候选框。
-皮肤本身按 CC BY 4.0 发布。
+两款里程碑和圣诞皮肤按 CC BY 4.0 发布。
+“AI 娘皮肤”一屏的 14 套按 CC BY-NC-SA 4.0 发布（非官方同人，署名在包内）；生成脚本在主仓库本地的
+`dev/ai_skins/`（`make_ai_skins.py` 出皮肤，`site_assets.py` 出本站的预览图和头像 `img/skins/ai/`）。
 
 ## 许可
 

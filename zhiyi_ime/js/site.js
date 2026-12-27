@@ -103,6 +103,11 @@
     sk2d: 'Rice paper and a kai typeface, a cinnabar brush stroke for the highlight, an ink wash behind the box and a red seal beside it.',
     skDownload: 'Download skin',
     sk1Meta: 'zip · 36 KB · needs 1.8.0 or later', sk2Meta: 'zip · 57 KB · needs 1.8.0 or later',
+    aiEyebrow: 'Skins · fan series',
+    aiTitle: 'Fourteen AI-girl skins',
+    aiSub: 'Pick a face, download the zip and use “Import…” in Settings › Skins. Unofficial fan art, not affiliated with these companies.',
+    aiPick: 'Choose a skin', navAi: 'AI-girl skins', skAi: 'AI-girl series ↓',
+    aiFine: 'Art drawn with GPT; the first ten after <a href="https://github.com/lokicorvus/crosspet">CrossPet</a> (lokicorvus) art, while Yuanbao, Wenxin, Llama and Mistral are original characters. Released under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>; credits are in each zip.',
     skAll: 'All skins →', skMake: 'Make your own skin →',
     dlTitle: 'Try it now',
     dlSub: 'The buttons download the installer directly. If GitHub is slow or blocked, the ModelScope mirror has ' +
@@ -581,4 +586,52 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePop(); });
   window.addEventListener('scroll', closePop, { passive: true });
   window.addEventListener('resize', closePop);
+
+  // ---------- the AI-girl skin gallery ----------
+  // key: Chinese name, English name, credit, zip size in KB, English and Chinese button labels
+  var AI = {
+    claude: ['Claude 娘', 'Claude-chan', 'c', 190, 'Claude', 'Claude'],
+    deepseek: ['大肥鱼（DeepSeek 娘）', 'DeepSeek-chan', 'd', 177, 'DeepSeek', '大肥鱼'],
+    gpt: ['GPT 娘', 'GPT-chan', 'z', 206, 'GPT', 'GPT'],
+    gemini: ['Gemini 娘', 'Gemini-chan', 'c', 186, 'Gemini', 'Gemini'],
+    grok: ['Grok 娘', 'Grok-chan', 'z', 219, 'Grok', 'Grok'],
+    kimi: ['Kimi 娘', 'Kimi-chan', 'z', 178, 'Kimi', 'Kimi'],
+    qwen: ['千问娘', 'Qwen-chan', 'z', 203, 'Qwen', '千问'],
+    glm: ['GLM 娘', 'GLM-chan', 'z', 189, 'GLM', 'GLM'],
+    doubao: ['豆包娘', 'Doubao-chan', 'z', 176, 'Doubao', '豆包'],
+    minimax: ['MiniMax 娘', 'MiniMax-chan', 'm', 147, 'MiniMax', 'MiniMax'],
+    yuanbao: ['元宝娘', 'Yuanbao-chan', 'o', 164, 'Yuanbao', '元宝'],
+    wenxin: ['文心娘', 'Wenxin-chan', 'o', 163, 'Wenxin', '文心'],
+    llama: ['Llama 娘', 'Llama-chan', 'o', 157, 'Llama', 'Llama'],
+    mistral: ['Mistral 娘', 'Mistral-chan', 'o', 157, 'Mistral', 'Mistral'],
+  };
+  var AI_CREDIT = {
+    c: ['社区流行设定 · 参照 CrossPet 立绘重画', 'Community design · redrawn from CrossPet art'],
+    d: ['原型「溟月」上善无形 · 大肥鱼 ZipZipPipe · 参照 CrossPet 立绘重画', 'Original “Mingyue” by 上善无形, maid whale by ZipZipPipe · redrawn from CrossPet art'],
+    z: ['角色设定 ZipZipPipe · 参照 CrossPet 立绘重画', 'Design by ZipZipPipe · redrawn from CrossPet art'],
+    m: ['设定稿 ZipZipPipe，Q 版造型 CrossPet · 参照重画', 'Design sheet by ZipZipPipe, chibi form by CrossPet · redrawn'],
+    o: ['原创角色 · GPT 绘制', 'Original character · drawn with GPT']
+  };
+  var aiPicked = 'claude';
+  function showSkin() {
+    var en = document.documentElement.lang === 'en', s = AI[aiPicked], name = s[en ? 1 : 0];
+    var img = document.getElementById('aiImg');
+    img.src = 'img/skins/ai/' + aiPicked + '.webp';
+    img.alt = name;
+    document.getElementById('aiName').textContent = name;
+    document.getElementById('aiCredit').textContent = AI_CREDIT[s[2]][en ? 1 : 0];
+    document.getElementById('aiSize').textContent = 'zip · ' + s[3] + ' KB';
+    document.getElementById('aiGet').href = 'https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-' + aiPicked + '.zip';
+    document.querySelectorAll('.ai-pick button').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.skin === aiPicked));
+      b.lastElementChild.textContent = AI[b.dataset.skin][en ? 4 : 5];
+    });
+  }
+  document.querySelectorAll('.ai-pick button').forEach(function (b) {
+    b.addEventListener('click', function () { aiPicked = b.dataset.skin; showSkin(); });
+  });
+  showSkin();
+  document.querySelectorAll('.lang button').forEach(function (b) {
+    b.addEventListener('click', showSkin);
+  });
 })();

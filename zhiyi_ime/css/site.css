@@ -341,6 +341,21 @@ html[lang="en"] h1 { font-size: 58px; }
 .skin-more { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 14px; font-size: 15px; }
 .skin-more a { font-weight: 600; text-decoration: none; }
 
+/* ---------- the AI-girl skin gallery ---------- */
+.bg-aiskins { background: radial-gradient(circle at 14% 80%, rgba(19,99,216,.18), transparent 44%), radial-gradient(circle at 86% 18%, rgba(236,72,153,.18), transparent 44%), #f1f1f8; }
+.ai-view { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 26px; align-items: center; padding: 14px; border-radius: 22px; }
+.ai-stage { display: flex; align-items: center; justify-content: center; height: 236px; padding: 0 24px; border-radius: 14px; background: linear-gradient(135deg, #ffffff, #e9edf7); }
+.ai-stage img { display: block; width: 100%; max-width: 660px; height: auto; }
+.ai-info h3 { margin: 0 0 8px; font-size: 24px; }
+.ai-info p { margin: 0 0 16px; font-size: 14px; line-height: 1.6; }
+.ai-info .btn { margin-right: 12px; }
+.ai-pick { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.ai-pick button { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 9px 4px 7px; border: 1px solid rgba(255,255,255,.9); border-radius: 14px; background: rgba(255,255,255,.55); color: var(--text); font: inherit; font-size: 13px; cursor: pointer; }
+.ai-pick button:hover { background: #fff; }
+.ai-pick button[aria-pressed="true"] { border-color: var(--accent); background: #fff; box-shadow: 0 0 0 2px var(--accent); }
+.ai-pick img { width: 56px; height: 56px; border-radius: 50%; background: #eef1f8; }
+.bg-aiskins .fine { margin-top: 16px; }
+
 /* the English top bar fits on one line between the narrow layout and a wide window */
 @media (min-width: 901px) and (max-width: 1100px) {
   .topbar .navlink { padding-left: 6px; padding-right: 6px; font-size: 13px; }
@@ -360,6 +375,9 @@ html[lang="en"] h1 { font-size: 58px; }
   .grid3 { grid-template-columns: 1fr; }
   .skins, .skin-wide { grid-template-columns: 1fr; }
   .skin-stage, .skin-wide .skin-stage { height: auto; padding: 28px 16px; }
+  .ai-view { grid-template-columns: 1fr; }
+  .ai-stage { height: auto; min-height: 110px; padding: 24px 10px; }
+  .ai-pick { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .feat:hover, .feat.popped { transform: none; }
 }
 
