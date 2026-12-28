@@ -10,11 +10,14 @@
 <link rel="stylesheet" href="../css/site.css">
 <script src="../js/theme.js"></script>
 </head>
-<body class="bg-gallery">
+<body>
 <header class="topbar glass">
   <a class="brand" href="../"><img src="../img/logo-64.png" alt="" width="28" height="28"><span data-en="Zhiyi IME">知意输入法</span></a>
   <nav class="topnav">
     <a class="navlink" href="../" data-en="Home">主页</a>
+    <a class="navlink" href="#zhiyi" data-en="Zhiyi">知意系列</a>
+    <a class="navlink" href="#cn" data-en="China AI">国内 AI 娘</a>
+    <a class="navlink" href="#world" data-en="World AI">海外 AI 娘</a>
     <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime/blob/main/docs/skins.md" data-en="Make your own">自己做一个皮肤</a>
     <a class="navlink" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/tag/skins">GitHub</a>
     <span class="lang" role="group" aria-label="语言 / Language">
@@ -26,9 +29,17 @@
   </nav>
 </header>
 
+<nav class="dots glass" aria-label="系列" data-en-label="Series">
+  <a href="#zhiyi" aria-label="知意系列" data-en-label="Zhiyi's own" title="知意系列"><span></span></a>
+  <a href="#cn" aria-label="AI 娘 · 国内" data-en-label="AI girls · China" title="AI 娘 · 国内"><span></span></a>
+  <a href="#world" aria-label="AI 娘 · 海外" data-en-label="AI girls · elsewhere" title="AI 娘 · 海外"><span></span></a>
+</nav>
+
 <main class="gallery">
+<section class="series bg-home" id="zhiyi">
   <div class="wrap gallery-head">
-    <h1 data-en="Skin gallery">皮肤画廊</h1>
+    <h1 class="eyebrow" data-en="Skin gallery">皮肤画廊</h1>
+    <h2 data-en="Zhiyi's own">知意系列</h2>
     <p data-en="Download a zip, then in Settings › Skins choose Import… and Use. Needs 1.8.0 or later.">下载 zip，在设置 › 皮肤里点“导入…”，再点“使用”。需要 1.8.0 以上。</p>
     <span class="count" aria-live="polite"></span>
   </div>
@@ -61,15 +72,25 @@
           <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-1.9.0-ink.zip" data-en="Download skin">下载皮肤</a><span class="muted" data-en="zip · 57 KB · needs 1.8.0 or later">zip · 57 KB · 需要 1.8.0 以上</span></div>
         </div>
       </article>
-      <article class="slide" id="s-claude">
-        <div class="skin-stage stage-ai"><img src="../img/skins/ai/claude.webp" alt="Claude 娘" data-en-alt="Claude-chan"></div>
-        <div class="slide-body">
-          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
-          <h3 data-en="Claude-chan">Claude 娘</h3>
-          <p data-en="Community design · redrawn from CrossPet art">社区流行设定 · 参照 CrossPet 立绘重画</p>
-          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-claude.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 197 KB</span></div>
-        </div>
-      </article>
+    </div>
+    <button type="button" class="turn prev glass" aria-label="上一套" data-en-label="Previous">‹</button>
+    <button type="button" class="turn next glass" aria-label="下一套" data-en-label="Next">›</button>
+  </div>
+  <div class="thumbs">
+      <button type="button" aria-label="圣诞雪夜" title="圣诞雪夜"><img src="../img/skins/christmas-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="七彩棱镜" title="七彩棱镜"><img src="../img/skins/prism-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="墨与玻璃" title="墨与玻璃"><img src="../img/skins/ink-head.webp" width="112" height="112" alt=""></button>
+  </div>
+</section>
+<section class="series bg-context" id="cn">
+  <div class="wrap gallery-head">
+    <p class="eyebrow" data-en="Skin gallery">皮肤画廊</p>
+    <h2 data-en="AI girls · China">AI 娘 · 国内</h2>
+    <p data-en="Fan art, not affiliated with these companies.">同人作品，与各家公司无关。</p>
+    <span class="count" aria-live="polite"></span>
+  </div>
+  <div class="reel">
+    <div class="track" tabindex="0">
       <article class="slide" id="s-deepseek">
         <div class="skin-stage stage-ai"><img src="../img/skins/ai/deepseek.webp" alt="大肥鱼（DeepSeek 娘）" data-en-alt="DeepSeek-chan"></div>
         <div class="slide-body">
@@ -77,33 +98,6 @@
           <h3 data-en="DeepSeek-chan">大肥鱼（DeepSeek 娘）</h3>
           <p data-en="Original “Mingyue” by 上善无形, maid whale by ZipZipPipe · redrawn from CrossPet art">原型「溟月」上善无形 · 大肥鱼 ZipZipPipe · 参照 CrossPet 立绘重画</p>
           <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-deepseek.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 185 KB</span></div>
-        </div>
-      </article>
-      <article class="slide" id="s-gpt">
-        <div class="skin-stage stage-ai"><img src="../img/skins/ai/gpt.webp" alt="GPT 娘" data-en-alt="GPT-chan"></div>
-        <div class="slide-body">
-          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
-          <h3 data-en="GPT-chan">GPT 娘</h3>
-          <p data-en="Design by ZipZipPipe · redrawn from CrossPet art">角色设定 ZipZipPipe · 参照 CrossPet 立绘重画</p>
-          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-gpt.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 218 KB</span></div>
-        </div>
-      </article>
-      <article class="slide" id="s-gemini">
-        <div class="skin-stage stage-ai"><img src="../img/skins/ai/gemini.webp" alt="Gemini 娘" data-en-alt="Gemini-chan"></div>
-        <div class="slide-body">
-          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
-          <h3 data-en="Gemini-chan">Gemini 娘</h3>
-          <p data-en="Community design · redrawn from CrossPet art">社区流行设定 · 参照 CrossPet 立绘重画</p>
-          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-gemini.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 193 KB</span></div>
-        </div>
-      </article>
-      <article class="slide" id="s-grok">
-        <div class="skin-stage stage-ai"><img src="../img/skins/ai/grok.webp" alt="Grok 娘" data-en-alt="Grok-chan"></div>
-        <div class="slide-body">
-          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
-          <h3 data-en="Grok-chan">Grok 娘</h3>
-          <p data-en="Design by ZipZipPipe · redrawn from CrossPet art">角色设定 ZipZipPipe · 参照 CrossPet 立绘重画</p>
-          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-grok.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 228 KB</span></div>
         </div>
       </article>
       <article class="slide" id="s-kimi">
@@ -169,6 +163,66 @@
           <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-wenxin.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 199 KB</span></div>
         </div>
       </article>
+    </div>
+    <button type="button" class="turn prev glass" aria-label="上一套" data-en-label="Previous">‹</button>
+    <button type="button" class="turn next glass" aria-label="下一套" data-en-label="Next">›</button>
+  </div>
+  <div class="thumbs">
+      <button type="button" aria-label="大肥鱼（DeepSeek 娘）" title="大肥鱼（DeepSeek 娘）"><img src="../img/skins/ai/deepseek-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="Kimi 娘" title="Kimi 娘"><img src="../img/skins/ai/kimi-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="千问娘" title="千问娘"><img src="../img/skins/ai/qwen-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="GLM 娘" title="GLM 娘"><img src="../img/skins/ai/glm-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="豆包娘" title="豆包娘"><img src="../img/skins/ai/doubao-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="MiniMax 娘" title="MiniMax 娘"><img src="../img/skins/ai/minimax-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="元宝娘" title="元宝娘"><img src="../img/skins/ai/yuanbao-head.webp" width="112" height="112" alt=""></button>
+      <button type="button" aria-label="文心娘" title="文心娘"><img src="../img/skins/ai/wenxin-head.webp" width="112" height="112" alt=""></button>
+  </div>
+</section>
+<section class="series bg-models" id="world">
+  <div class="wrap gallery-head">
+    <p class="eyebrow" data-en="Skin gallery">皮肤画廊</p>
+    <h2 data-en="AI girls · elsewhere">AI 娘 · 海外</h2>
+    <p data-en="Fan art, not affiliated with these companies.">同人作品，与各家公司无关。</p>
+    <span class="count" aria-live="polite"></span>
+  </div>
+  <div class="reel">
+    <div class="track" tabindex="0">
+      <article class="slide" id="s-claude">
+        <div class="skin-stage stage-ai"><img src="../img/skins/ai/claude.webp" alt="Claude 娘" data-en-alt="Claude-chan"></div>
+        <div class="slide-body">
+          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
+          <h3 data-en="Claude-chan">Claude 娘</h3>
+          <p data-en="Community design · redrawn from CrossPet art">社区流行设定 · 参照 CrossPet 立绘重画</p>
+          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-claude.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 197 KB</span></div>
+        </div>
+      </article>
+      <article class="slide" id="s-gpt">
+        <div class="skin-stage stage-ai"><img src="../img/skins/ai/gpt.webp" alt="GPT 娘" data-en-alt="GPT-chan"></div>
+        <div class="slide-body">
+          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
+          <h3 data-en="GPT-chan">GPT 娘</h3>
+          <p data-en="Design by ZipZipPipe · redrawn from CrossPet art">角色设定 ZipZipPipe · 参照 CrossPet 立绘重画</p>
+          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-gpt.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 218 KB</span></div>
+        </div>
+      </article>
+      <article class="slide" id="s-gemini">
+        <div class="skin-stage stage-ai"><img src="../img/skins/ai/gemini.webp" alt="Gemini 娘" data-en-alt="Gemini-chan"></div>
+        <div class="slide-body">
+          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
+          <h3 data-en="Gemini-chan">Gemini 娘</h3>
+          <p data-en="Community design · redrawn from CrossPet art">社区流行设定 · 参照 CrossPet 立绘重画</p>
+          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-gemini.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 193 KB</span></div>
+        </div>
+      </article>
+      <article class="slide" id="s-grok">
+        <div class="skin-stage stage-ai"><img src="../img/skins/ai/grok.webp" alt="Grok 娘" data-en-alt="Grok-chan"></div>
+        <div class="slide-body">
+          <p class="eyebrow" data-en="AI-girl fan series · <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans&quot;>CC BY-NC-SA 4.0</a>">AI 娘同人系列 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a></p>
+          <h3 data-en="Grok-chan">Grok 娘</h3>
+          <p data-en="Design by ZipZipPipe · redrawn from CrossPet art">角色设定 ZipZipPipe · 参照 CrossPet 立绘重画</p>
+          <div class="skin-actions"><a class="btn btn-primary" href="https://github.com/dd1000001000/dd1000001000.github.io/releases/download/skins/zhiyi-ai-grok.zip" data-en="Download skin">下载皮肤</a><span class="muted">zip · 228 KB</span></div>
+        </div>
+      </article>
       <article class="slide" id="s-llama">
         <div class="skin-stage stage-ai"><img src="../img/skins/ai/llama.webp" alt="Llama 娘" data-en-alt="Llama-chan"></div>
         <div class="slide-body">
@@ -192,25 +246,15 @@
     <button type="button" class="turn next glass" aria-label="下一套" data-en-label="Next">›</button>
   </div>
   <div class="thumbs">
-      <button type="button" aria-label="圣诞雪夜" title="圣诞雪夜"><img src="../img/skins/christmas-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="七彩棱镜" title="七彩棱镜"><img src="../img/skins/prism-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="墨与玻璃" title="墨与玻璃"><img src="../img/skins/ink-head.webp" width="112" height="112" alt=""></button>
       <button type="button" aria-label="Claude 娘" title="Claude 娘"><img src="../img/skins/ai/claude-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="大肥鱼（DeepSeek 娘）" title="大肥鱼（DeepSeek 娘）"><img src="../img/skins/ai/deepseek-head.webp" width="112" height="112" alt=""></button>
       <button type="button" aria-label="GPT 娘" title="GPT 娘"><img src="../img/skins/ai/gpt-head.webp" width="112" height="112" alt=""></button>
       <button type="button" aria-label="Gemini 娘" title="Gemini 娘"><img src="../img/skins/ai/gemini-head.webp" width="112" height="112" alt=""></button>
       <button type="button" aria-label="Grok 娘" title="Grok 娘"><img src="../img/skins/ai/grok-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="Kimi 娘" title="Kimi 娘"><img src="../img/skins/ai/kimi-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="千问娘" title="千问娘"><img src="../img/skins/ai/qwen-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="GLM 娘" title="GLM 娘"><img src="../img/skins/ai/glm-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="豆包娘" title="豆包娘"><img src="../img/skins/ai/doubao-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="MiniMax 娘" title="MiniMax 娘"><img src="../img/skins/ai/minimax-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="元宝娘" title="元宝娘"><img src="../img/skins/ai/yuanbao-head.webp" width="112" height="112" alt=""></button>
-      <button type="button" aria-label="文心娘" title="文心娘"><img src="../img/skins/ai/wenxin-head.webp" width="112" height="112" alt=""></button>
       <button type="button" aria-label="Llama 娘" title="Llama 娘"><img src="../img/skins/ai/llama-head.webp" width="112" height="112" alt=""></button>
       <button type="button" aria-label="Mistral 娘" title="Mistral 娘"><img src="../img/skins/ai/mistral-head.webp" width="112" height="112" alt=""></button>
   </div>
   <p class="wrap fine" data-en="The first three are released under <a href=&quot;https://creativecommons.org/licenses/by/4.0/&quot;>CC BY 4.0</a>. The AI-girl series is unofficial fan art, not affiliated with these companies: drawn with GPT, the first ten after <a href=&quot;https://github.com/lokicorvus/crosspet&quot;>CrossPet</a> (lokicorvus) art, and Yuanbao, Wenxin, Llama and Mistral after community art published online; released under <a href=&quot;https://creativecommons.org/licenses/by-nc-sa/4.0/&quot;>CC BY-NC-SA 4.0</a>, with credits in each zip. Rights holders: <a href=&quot;https://github.com/dd1000001000/zhiyi_ime/issues&quot;>open an issue on GitHub</a> and we will take it down.">前三套按 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 发布。AI 娘系列是非官方同人作品，与各家公司无关：立绘用 GPT 绘制，前十套参照 <a href="https://github.com/lokicorvus/crosspet">CrossPet</a>（lokicorvus）的立绘，元宝、文心、Llama、Mistral 参照网上公开的社区立绘；按 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans">CC BY-NC-SA 4.0</a> 发布，各套的作者信息在包内。权利方如有异议，请<a href="https://github.com/dd1000001000/zhiyi_ime/issues">在 GitHub 提 Issue</a>，我们会下架。</p>
+</section>
 </main>
 <script src="../js/gallery.js"></script>
 </body>
