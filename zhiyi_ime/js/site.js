@@ -90,6 +90,7 @@
     mMini: 'A smaller Chinese–English model', mFlash: 'Multilingual word choice',
     mPumpkin: 'Multilingual word choice, the larger size', mTrans: 'Offline translation for learning mode',
     mUni: 'The 0.5B model of the advanced model, fine-tuned from Qwen2.5-0.5B',
+    mUniLarge: 'A 1.7B set for the same six tasks, fine-tuned from Qwen3-1.7B',
     modAll: 'All models →',
     skEyebrow: 'Skins',
     skTitle: 'A Christmas skin and two milestones',
