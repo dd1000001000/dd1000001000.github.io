@@ -181,7 +181,7 @@
   }
 
   document.querySelectorAll('.lang button').forEach(function (b) {
-    b.addEventListener('click', function () { setLanguage(b.dataset.lang); });
+    b.addEventListener('click', function () { window.zhiyiFade(function () { setLanguage(b.dataset.lang); }); });
   });
   // ---------- copy the group number ----------
   function copyOldWay(text) {  // for browsers inside other apps, which often block navigator.clipboard

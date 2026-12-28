@@ -15,19 +15,21 @@
 
   // The old page fades into the new one. Only a picture of the whole page can do that here: CSS cannot
   // blend the gradient backgrounds. Browsers without view transitions switch at once.
-  function fade() {
-    if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) apply();
-    else document.startViewTransition(apply);
+  // The language switch uses it too (site.js, gallery.js).
+  function fade(change) {
+    if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) change();
+    else document.startViewTransition(change);
   }
+  window.zhiyiFade = fade;
 
   apply();
-  system.addEventListener('change', fade);
+  system.addEventListener('change', function () { fade(apply); });
   document.addEventListener('DOMContentLoaded', function () {
     apply();
     document.querySelector('.theme').addEventListener('click', function () {
       saved = root.dataset.theme === 'dark' ? 'light' : 'dark';
       try { localStorage.setItem('zhiyi-theme', saved); } catch (e) { /* private mode */ }
-      fade();
+      fade(apply);
     });
   });
 })();

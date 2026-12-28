@@ -33,7 +33,7 @@
   }
 
   document.querySelectorAll('.lang button').forEach(function (b) {
-    b.addEventListener('click', function () { setLanguage(b.dataset.lang); });
+    b.addEventListener('click', function () { window.zhiyiFade(function () { setLanguage(b.dataset.lang); }); });
   });
   // ---------- left to right: one skin in the middle, its neighbours beside it ----------
   var track = document.querySelector('.track');

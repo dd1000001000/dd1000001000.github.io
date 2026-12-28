@@ -379,7 +379,7 @@ html[lang="en"] h1 { font-size: 58px; }
 .theme .sun, [data-theme="dark"] .theme .moon { display: none; }
 [data-theme="dark"] .theme .sun { display: block; }
 
-/* switching fades the whole page (theme.js) */
+/* switching the theme or the language fades the whole page (theme.js) */
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.4s; animation-timing-function: ease; }
 
 /* ---------- dark ---------- */
