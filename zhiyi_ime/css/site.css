@@ -370,10 +370,7 @@ html[lang="en"] h1 { font-size: 58px; }
 .thumbs { position: relative; display: flex; justify-content: safe center; gap: 8px; max-width: 100%; margin: 0 auto; padding: 4px 16px; overflow-x: auto; scrollbar-width: none; }
 .thumbs button { flex: none; width: 52px; height: 52px; padding: 3px; border: 0; border-radius: 50%; background: rgba(255,255,255,.7); cursor: pointer; }
 .thumbs button[aria-current="true"] { background: var(--accent); }
-.thumbs img, .thumbs i { display: block; width: 46px; height: 46px; border-radius: 50%; background-color: #eef1f8; }
-.thumbs i.stage-xmas { background: linear-gradient(#16294a 30%, #1d5a40 30% 70%, #b8341f 70%); }
-.thumbs i.stage-prism { background: conic-gradient(#ff7850, #ffd24d, #50dc8c, #5078ff, #be5aff, #ff7850); }
-.thumbs i.stage-ink { background: radial-gradient(circle at 62% 62%, #b8341f 0 22%, transparent 24%), radial-gradient(circle at 36% 38%, #2a2825, transparent 62%), #d8d3c8; }
+.thumbs img { display: block; width: 46px; height: 46px; border-radius: 50%; background-color: #eef1f8; }
 .gallery .fine { margin-top: 14px; padding: 0 24px; font-size: 13px; text-align: center; }
 
 /* the English top bar fits on one line between the narrow layout and a wide window */
