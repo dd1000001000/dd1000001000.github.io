@@ -13,14 +13,21 @@
     if (button) button.setAttribute('aria-pressed', String(dark));
   }
 
+  // The old page fades into the new one. Only a picture of the whole page can do that here: CSS cannot
+  // blend the gradient backgrounds. Browsers without view transitions switch at once.
+  function fade() {
+    if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) apply();
+    else document.startViewTransition(apply);
+  }
+
   apply();
-  system.addEventListener('change', apply);
+  system.addEventListener('change', fade);
   document.addEventListener('DOMContentLoaded', function () {
     apply();
     document.querySelector('.theme').addEventListener('click', function () {
       saved = root.dataset.theme === 'dark' ? 'light' : 'dark';
       try { localStorage.setItem('zhiyi-theme', saved); } catch (e) { /* private mode */ }
-      apply();
+      fade();
     });
   });
 })();
