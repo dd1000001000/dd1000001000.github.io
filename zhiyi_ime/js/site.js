@@ -105,7 +105,7 @@
     skDownload: 'Download skin',
     sk1Meta: 'zip · 36 KB · needs 1.8.0 or later', sk2Meta: 'zip · 57 KB · needs 1.8.0 or later',
     skFine: 'These three skins are released under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.',
-    skAll: 'Skin gallery: all 17 →', skMake: 'Make your own skin →',
+    skAll: 'Skin gallery: all 23 →', skMake: 'Make your own skin →',
     dlTitle: 'Try it now',
     dlSub: 'The buttons download the installer directly. If GitHub is slow or blocked, the ModelScope mirror has ' +
       'the same files.',

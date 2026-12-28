@@ -357,6 +357,7 @@ html[lang="en"] h1 { font-size: 58px; }
 .slide.on { opacity: 1; transform: none; cursor: auto; }
 .slide .skin-stage { height: min(300px, 34vh); min-height: 170px; border-radius: 16px; }
 .slide .skin-stage img { max-width: 600px; }
+.stage-midnight { background: radial-gradient(circle at 80% 30%, rgba(240,185,60,.22), transparent 40%), linear-gradient(#18224a, #2b3a6b); }
 .stage-ai { background: linear-gradient(135deg, #ffffff, #e9edf7); }
 .slide-body { padding: 14px 10px 4px; }
 .slide-body .eyebrow { margin: 0 0 4px; font-size: 13px; }

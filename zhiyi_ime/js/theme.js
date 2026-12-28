@@ -18,7 +18,7 @@
   // The language switch uses it too (site.js, gallery.js).
   function fade(change) {
     if (!document.startViewTransition || window.matchMedia('(prefers-reduced-motion: reduce)').matches) change();
-    else document.startViewTransition(change);
+    else document.startViewTransition(change).ready.catch(function () {});  // skipped by a second click
   }
   window.zhiyiFade = fade;
 
