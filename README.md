@@ -5,6 +5,7 @@
 
 - `zhiyi_ime/index.html`：页面和中文文案
 - `zhiyi_ime/js/site.js`：英文文案、语言切换、一次翻一屏、首页打字演示
+- `zhiyi_ime/js/theme.js`：深色/浅色切换（默认跟随系统，点过按钮后记住）；深色样式在 site.css 末尾
 - `zhiyi_ime/css/site.css`：样式（毛玻璃配色取自输入法 1.8 的设置窗口和候选框）
 
 本地预览：

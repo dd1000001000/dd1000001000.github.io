@@ -418,7 +418,7 @@
       return cap(en ? 'Light and dark come built in. Make your own: colors, spacing, a background picture.'
                     : '自带浅色、深色两套；也能自己做：颜色、间距、背景图都能换。') +
         '<div class="pop-row">' +
-        col(en ? 'Light' : '浅色', win('jintian', w, { star: true })) +
+        col(en ? 'Light' : '浅色', win('jintian', w, { star: true, skin: 'light' })) +
         col(en ? 'Dark' : '深色', win('jintian', w, { star: true, skin: 'dark' })) +
         col(en ? 'Your own (sample)' : '自己做的（示意）', win('jintian', w, { star: true, skin: 'own' })) +
         '</div>';
