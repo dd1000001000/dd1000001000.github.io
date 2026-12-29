@@ -34,7 +34,7 @@
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
       'It works offline: what you type never leaves your computer.',
     heroWin: 'Download for Windows', heroMac: 'Download for macOS',
-    heroFine: 'Windows 1.9.4 · macOS 1.9.2 (updates paused until Jan 1) · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
+    heroFine: 'Windows 1.9.5 · macOS 1.9.2 (updates paused until Jan 1) · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
       ' · GitHub blocked? <a href="#download">Use the mirror</a>',
     demoLabel: 'Typing demo: pinyin goes in, the candidate window updates, Space commits',
     demoCaption: 'Candidates are the real output of the 1.9.4 model',
@@ -83,7 +83,7 @@
     modTitle: 'Our own models, open weights',
     modSub: 'Word choice, next words and offline translation are trained by Zhiyi; the weights are on Hugging Face ' +
       'under Apache-2.0.',
-    modInUse: 'In the IME', modShips: 'Ships with Windows 1.9.4',
+    modInUse: 'In the IME', modShips: 'Ships with Windows 1.9.5',
     modFeatDesc: 'Chinese–English word choice, next words and sentence composition. It ranks candidates by the ' +
       'text before the caret, on the CPU, offline.',
     modView: 'View on Hugging Face',
@@ -109,7 +109,7 @@
     dlTitle: 'Try it now',
     dlSub: 'The buttons download the installer directly. If GitHub is slow or blocked, the ModelScope mirror has ' +
       'the same files.',
-    dlWinMeta: '1.9.4 · Windows 10 / 11 · 64-bit · about 196 MB',
+    dlWinMeta: '1.9.5 · Windows 10 / 11 · 64-bit · about 204 MB',
     dlMacMeta: '1.9.2 · macOS 14 or later · Apple silicon · about 262 MB',
     macPause: 'Mac updates paused until Jan 1, 2027: GitHub build machine issues.',
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
