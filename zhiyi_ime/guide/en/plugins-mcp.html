@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Model plugins and AI settings with MCP · Zhiyi IME</title>
+<meta name="description" content="Open Models to choose a plugin for word choice, translation or voice recognition. Open Advanced to let an AI app that supports the Model Context Proto">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/plugins-mcp.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/plugins-mcp.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../plugins-mcp.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="plugins-mcp.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html" aria-current="page"><span class="n">11</span>Model plugins and AI settings with MCP</a><ul><li><a href="#s1">Install and select a plugin</a></li><li><a href="#s2">Connect an AI app over MCP</a></li></ul></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Model plugins and AI settings with MCP</h1>
+
+<p>Open <strong>Models</strong> to choose a plugin for word choice, translation or voice recognition. Open <strong>Advanced</strong> to let an AI app that supports the Model Context Protocol (MCP) adjust settings such as font size or shortcuts.</p>
+<h2 id="s1">Install and select a plugin</h2>
+<p>Plugins run with your account’s permissions and may use the internet. A word-choice plugin can receive input codes, candidates and text before the cursor. A voice plugin receives audio recordings. Install only plugins you trust. In <strong>General</strong>, <strong>Use plugins in password boxes and incognito windows too</strong> is off by default.</p>
+<ol>
+<li>
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar and choose <strong>Settings…</strong>. Open <strong>Models</strong> and click <strong>Installed models</strong>.</p>
+</li>
+<li>
+<p>Click <strong>Import…</strong> and select the plugin ZIP. This installs the files. You still need to choose when to use the plugin.</p>
+<p><a class="shot" href="../img/en/11-plugins-mcp-1.webp"><img src="../img/en/11-plugins-mcp-1.webp" alt="The Installed models section lists the available models and has an Import button below the list" width="1248" height="422" loading="lazy"></a></p>
+</li>
+<li>
+<p>Return to <strong>Which model to use</strong>. Choose the plugin for <strong>Word choice</strong>, <strong>Sentences</strong>, <strong>Next words</strong>, <strong>Translation</strong> or <strong>Voice</strong>. A row with only one option shows its name.</p>
+</li>
+<li>
+<p>Read the command in the confirmation dialog. Approve it only after checking its source and purpose, then click <strong>Apply</strong>. Voice plugins require a separate confirmation. Where available, use <strong>Context</strong> to limit how many preceding characters are sent.</p>
+<p><a class="shot" href="../img/en/11-plugins-mcp-2.webp"><img src="../img/en/11-plugins-mcp-2.webp" alt="Word choice, Sentences and Next words can each use a different model" width="1241" height="504" loading="lazy"></a></p>
+</li>
+</ol>
+<p>Enable the feature as well. Word choice, sentence composition and next-word suggestions are in <strong>General</strong>. Translation is in <strong>Learning</strong>, and dictation is in <strong>Voice input</strong>. If a plugin fails, return to its row and choose the built-in model manually. There is no automatic fallback.</p>
+<h2 id="s2">Connect an AI app over MCP</h2>
+<p>The AI app can send settings it can see to its service provider. Decide which changes to allow before connecting.</p>
+<ol>
+<li>
+<p>Open <strong>Advanced</strong> and find <strong>Let AI change settings (MCP)</strong>. This switch is off by default. Turn it on, expand the card and keep only the permissions you need under <strong>Methods</strong>. Click <strong>Apply</strong>.</p>
+<p><a class="shot" href="../img/en/11-plugins-mcp-3.webp"><img src="../img/en/11-plugins-mcp-3.webp" alt="The MCP card in Advanced, with the switch off and the arrow for opening the permission list" width="1248" height="141" loading="lazy"></a></p>
+</li>
+<li>
+<p>Click <strong>Copy command</strong>. In the AI app, add an MCP server of type <code>stdio</code>. Paste the copied command into the command field and leave arguments empty. If the app accepts an <code>mcpServers</code> configuration, you can use <strong>Copy JSON</strong> instead.</p>
+</li>
+<li>
+<p>Once connected, ask the AI to check the current font size. If you allowed <strong>Change the look</strong>, try “Make the text a little larger and arrange the candidates horizontally.”</p>
+</li>
+</ol>
+<p>Changes take effect immediately. To undo a change, look up the old value in <strong>Recent changes</strong> and set it back. Reconnect if a newly granted permission is missing. This connection cannot change the options in <strong>Privacy</strong> or <strong>Playground</strong>, or approve a plugin on your behalf.</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="advanced-model.html"><span>Previous</span>The advanced model</a><a class="next" href="backup-faq.html"><span>Next</span>Backups, privacy and troubleshooting</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

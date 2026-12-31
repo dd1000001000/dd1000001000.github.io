@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use context and next-word suggestions · Zhiyi IME</title>
+<meta name="description" content="Does shouji mean 手机 (“mobile phone”) or 收集 (“collect”)? Zhiyi uses the text before the cursor to rank the choices. After you insert a word, it can sug">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/context.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/context.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../context.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="context.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html" aria-current="page"><span class="n">5</span>Use context and next-word suggestions</a><ul><li><a href="#s1">Turn on suggestions</a></li><li><a href="#s2">Try the same spelling twice</a></li><li><a href="#s3">Continue with Tab</a></li></ul></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Use context and next-word suggestions</h1>
+
+<p>Does <code>shouji</code> mean 手机 (“mobile phone”) or 收集 (“collect”)? Zhiyi uses the text before the cursor to rank the choices. After you insert a word, it can suggest what to type next.</p>
+<h2 id="s1">Turn on suggestions</h2>
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar and choose <strong>Settings…</strong>. In <strong>General</strong>, find <strong>Recommendations by context</strong>. Three options are on by default.</p>
+<ul>
+<li><strong>Pick words by context</strong> moves a likely word up the list.</li>
+<li><strong>Compose long input by context</strong> uses the preceding text to help form a sentence.</li>
+<li><strong>Show next words after a word</strong> offers ways to continue after you insert a word.</li>
+</ul>
+<p>The installer includes the local model for all three. Click <strong>Apply</strong> if you change any settings.</p>
+<p><a class="shot" href="../img/en/05-context-1.webp"><img src="../img/en/05-context-1.webp" alt="The three main recommendation switches are on in General" width="1248" height="644" loading="lazy"></a></p>
+<h2 id="s2">Try the same spelling twice</h2>
+<ol>
+<li>
+<p>In a blank document, enter 我新买了一部 (“I just bought a…”). Leave the cursor immediately after 部. Switch to Full pinyin and type <code>shouji</code>. Here, 手机 comes first.</p>
+<p><a class="shot" href="../img/en/05-context-2.webp"><img src="../img/en/05-context-2.webp" alt="After 我新买了一部, the first suggestion is 手机, meaning mobile phone" width="1040" height="181" loading="lazy"></a></p>
+</li>
+<li>
+<p>Press <code>Esc</code> to cancel the pending pinyin. On a new line, enter 请大家帮忙 (“Please help…”). Type <code>shouji</code> again. This time 收集 comes first.</p>
+<p><a class="shot" href="../img/en/05-context-3.webp"><img src="../img/en/05-context-3.webp" alt="After 请大家帮忙, the first suggestion changes to 收集, meaning collect" width="1040" height="181" loading="lazy"></a></p>
+</li>
+</ol>
+<p>A small star marks the recommendation. To keep the original first choice at the top, set <strong>Put the pick</strong> to <strong>Second</strong> and click <strong>Apply</strong>.</p>
+<p>For a whole sentence, type the pinyin continuously, pause briefly and check the result. Turn on <strong>Only fully typed words go first</strong> if you want to reserve the first position for words whose syllables you typed in full.</p>
+<h2 id="s3">Continue with Tab</h2>
+<p>Type <code>jintian</code> and choose 今天 (“today”). If you see the suggestions below and want 今天下午 (“this afternoon”), press <code>4</code> on the number row above the letters.</p>
+<p><a class="shot" href="../img/en/05-context-4.webp"><img src="../img/en/05-context-4.webp" alt="After 今天, suggestion 4 is 下午, meaning afternoon" width="793" height="181" loading="lazy"></a></p>
+<ul>
+<li>With nothing highlighted, <code>Tab</code> inserts the first suggestion. <code>Space</code> inserts a space.</li>
+<li>Press an arrow key to highlight the first suggestion. Move to the one you want, then press <code>Space</code> or <code>Tab</code>.</li>
+<li>If more suggestions appear, you can keep going with <code>Tab</code>. To dismiss them, press <code>Esc</code>.</li>
+</ul>
+<p>While you are still typing pinyin, <code>Tab</code> moves the highlight by default. Once you have inserted a word and the next-word list appears, <code>Tab</code> can insert a suggestion directly. The list stays hidden when you press <code>Enter</code> to insert the original letters, type punctuation or have no suitable suggestion.</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="fuzzy-aux.html"><span>Previous</span>Fuzzy pinyin, typos and auxiliary codes</a><a class="next" href="words-phrases.html"><span>Next</span>Personal words and quick phrases</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

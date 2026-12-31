@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose an input method · Zhiyi IME</title>
+<meta name="description" content="Full pinyin uses the spelling of a syllable. Shuangpin usually takes two keystrokes per syllable. Wubi uses the shapes of the characters. You can enab">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/input-methods.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/input-methods.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../input-methods.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="input-methods.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html" aria-current="page"><span class="n">3</span>Choose an input method</a><ul><li><a href="#s1">Choose the methods you use most</a></li><li><a href="#s2">Type 你好 with Xiaohe Shuangpin</a></li><li><a href="#s3">Type a whole sentence with Simplified Chinese Wubi</a></li><li><a href="#s4">Import a code table</a></li><li><a href="#s5">Enable Traditional Chinese</a></li></ul></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Choose an input method</h1>
+
+<p><strong>Full pinyin</strong> uses the spelling of a syllable. <strong>Shuangpin</strong> usually takes two keystrokes per syllable. <strong>Wubi</strong> uses the shapes of the characters. You can enable several methods and switch as you type.</p>
+<p>For a specific method, see <a href="input-methods-details.html">Languages and input methods in detail</a>. Its index links to the settings for all 14 methods.</p>
+<h2 id="s1">Choose the methods you use most</h2>
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar, choose <strong>Settings…</strong> and open <strong>Languages &amp; input</strong>. Under <strong>Simplified Chinese</strong>, check each method you want to use. Click the circle to select the current method. To change the order, drag a row by the dots on the left. Click <strong>Apply</strong>.</p>
+<p>By default, <code>Ctrl + Space</code> cycles through the checked methods. If you check only one, the shortcut goes to the app.</p>
+<p><a class="shot" href="../img/en/03-input-methods-1.webp"><img src="../img/en/03-input-methods-1.webp" alt="All three methods are checked, and the filled circle marks Full pinyin as the current method" width="1245" height="355" loading="lazy"></a></p>
+<p>With <strong>Full pinyin</strong>, type <code>nihao</code> to find 你好 (“hello”). Under <strong>English</strong>, choose <strong>Words</strong> for spelling suggestions and word completion. Choose <strong>Letters only</strong> to send each letter straight to the app.</p>
+<h2 id="s2">Type 你好 with Xiaohe Shuangpin</h2>
+<p>Click the <strong>Shuangpin</strong> row. The default <strong>Shuangpin scheme</strong> is <strong>Xiaohe</strong>. If you have a scheme package of your own, click <strong>Import…</strong>, select the package and click <strong>Apply</strong>.</p>
+<p>Look at the <code>C</code> key in the diagram. It stands for the final <code>ao</code>. Type <code>ni</code> for 你 and <code>hc</code> for 好. Together, <code>nihc</code> gives you 你好.</p>
+<p><a class="shot" href="../img/en/03-input-methods-2.webp"><img src="../img/en/03-input-methods-2.webp" alt="The Xiaohe keyboard shows ao below C" width="1245" height="635" loading="lazy"></a></p>
+<h2 id="s3">Type a whole sentence with Simplified Chinese Wubi</h2>
+<p>By default, <strong>Wubi 86</strong> inserts a character automatically if its full four-key code has only one match. To select several words together, open <strong>Wubi 86</strong>, turn on <strong>Sentence input</strong> and click <strong>Apply</strong>. This temporarily suspends <strong>Commit a lone full-code candidate</strong> and related settings. They resume when you turn <strong>Sentence input</strong> off.</p>
+<p><a class="shot" href="../img/en/03-input-methods-3.webp"><img src="../img/en/03-input-methods-3.webp" alt="Sentence input is on in the Code length and commit section" width="1248" height="651" loading="lazy"></a></p>
+<p>Switch to Wubi and type <code>yijgfhruwget</code> without spaces. Zhiyi splits the letters into groups of four. When you see 就是直接使用 (“just use it directly”), press <code>Space</code>. If you don’t know a character’s Wubi code, press the backtick key <code>`</code> to look it up with pinyin.</p>
+<p><a class="shot" href="../img/en/03-input-methods-4.webp"><img src="../img/en/03-input-methods-4.webp" alt="The twelve letters form three groups, with 就是直接使用 as the first candidate" width="690" height="181" loading="lazy"></a></p>
+<h2 id="s4">Import a code table</h2>
+<p>Click <strong>Import a table…</strong> below the input methods for the language you want. Select the file, check its preview and name, then click <strong>Import</strong>. For a Simplified Chinese table, switch to Simplified Chinese and press <code>Ctrl + Space</code> to cycle to the new table.</p>
+<h2 id="s5">Enable Traditional Chinese</h2>
+<p>Open <strong>Languages &amp; input</strong>. If the Traditional Chinese pack is missing, check the download size and click <strong>Download and install</strong>. Offline, click <strong>Import from file…</strong> and select the ZIP for your version.</p>
+<p>Check <strong>Traditional Chinese</strong> and select the methods you need, such as Pinyin, Shuangpin, Zhuyin, Jyutping, Wubi, Cangjie, Quick or Array. Click <strong>Apply</strong>. Open the <strong>Traditional Chinese</strong> row to choose character forms used in Taiwan or Hong Kong.</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="typing.html"><span>Previous</span>Typing basics</a><a class="next" href="input-methods-details.html"><span>Next</span>Languages and input methods in detail</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Languages and input methods in detail · Zhiyi IME</title>
+<meta name="description" content="Right-click the Zhiyi icon on the taskbar ( 中 , 英 or 繁 ). Choose Settings… and open Languages &amp; input . Check a box to include an option when you swit">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/input-methods-details.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/input-methods-details.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../input-methods-details.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="input-methods-details.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html" aria-current="page">Languages and input methods in detail</a><ul><li><a href="#s1">Checkboxes, circles and the orange message</a></li><li><a href="#s4">Simplified Chinese</a></li><li><a href="#s8">English</a></li><li><a href="#s11">Traditional Chinese</a></li><li><a href="#s23">Code table settings for Wubi, Cangjie, Quick, Array and imported tables</a></li><li><a href="#s27">Import a code table</a></li><li><a href="#s28">Copy settings or restore defaults</a></li><li><a href="#s29">Troubleshooting</a></li></ul></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Languages and input methods in detail</h1>
+<p><a id="ime-guide"></a></p>
+
+<p>Right-click the Zhiyi icon on the taskbar (<strong>中</strong>, <strong>英</strong> or <strong>繁</strong>). Choose <strong>Settings…</strong> and open <strong>Languages &amp; input</strong>. Check a box to include an option when you switch. Click a circle to choose a method. Click a name or the <strong>›</strong> on the right to change its settings.</p>
+<p><strong>Select a name to jump to its settings.</strong></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Language</th>
+<th>Input methods</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#ime-hans">Simplified Chinese</a></td>
+<td><a href="#ime-full">Full pinyin</a> · <a href="#ime-wubi">Wubi 86</a> · <a href="#ime-shuangpin">Shuangpin</a></td>
+</tr>
+<tr>
+<td><a href="#ime-en">English</a></td>
+<td><a href="#ime-words">Words</a> · <a href="#ime-letters">Letters only</a></td>
+</tr>
+<tr>
+<td><a href="#ime-hant">Traditional Chinese</a></td>
+<td><a href="#ime-tw-pinyin">Pinyin</a> · <a href="#ime-tw-double">Shuangpin</a><br><a href="#ime-zhuyin">Zhuyin</a> · <a href="#ime-jyutping">Jyutping</a></td>
+</tr>
+<tr>
+<td><a href="#ime-hant">Traditional Chinese</a></td>
+<td><a href="#ime-tw-wubi">Wubi 86 (Traditional)</a> · <a href="#ime-cj5">Cangjie 5</a><br><a href="#ime-cj3">Cangjie 3</a> · <a href="#ime-quick">Quick</a> · <a href="#ime-array">Array 30</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="#ime-switch">Switching and memory</a> · <a href="#ime-pinyin-settings">Pinyin options</a> · <a href="#ime-tables">Code tables</a></p>
+<p><a href="#ime-import">Import a table</a> · <a href="#ime-copy">Copy or reset settings</a> · <a href="#ime-help">Troubleshooting</a></p>
+<blockquote>
+<p>For Zhiyi IME 1.9.6 on Windows. Some options in the screenshots are on to show how they work. Your settings may differ.</p>
+</blockquote>
+<p><a id="ime-switch"></a></p>
+<h2 id="s1">Checkboxes, circles and the orange message</h2>
+<p>In the screenshot, tapping <code>Shift</code> switches between Simplified Chinese and English. Simplified Chinese has only <strong>Full pinyin</strong> enabled. English uses <strong>Letters only</strong>. The Traditional Chinese pack is installed, but <strong>Traditional Chinese</strong> is unchecked, so <code>Shift</code> skips it.</p>
+<p><a class="shot" href="../img/en/input-methods/overview.webp"><img src="../img/en/input-methods/overview.webp" alt="The three language groups show Full pinyin and Letters only selected. Traditional Chinese is installed and unchecked" width="1248" height="1556" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Box beside a language</td>
+<td>Includes the language in the <code>Shift</code> cycle. Keep at least one language checked.</td>
+</tr>
+<tr>
+<td>Box beside a method</td>
+<td>Includes it in the <code>Ctrl + Space</code> cycle for that language. Keep at least one method checked per language.</td>
+</tr>
+<tr>
+<td>Circle beside a method</td>
+<td>Chooses the method for that language. <strong>In use</strong> marks the current method. With per-app memory, the circle shows the <strong>Global default</strong>.</td>
+</tr>
+<tr>
+<td>A name or <strong>›</strong></td>
+<td>Opens the settings. Choose the language for punctuation and character forms, or the method for typing options. Opening the page leaves your current method unchanged.</td>
+</tr>
+<tr>
+<td>Dots at the start of a row</td>
+<td>Drag to change the order. With the handle focused, <code>Alt + ↑</code> and <code>Alt + ↓</code> also work.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why is there an orange message?</strong> With only one method checked, there’s nothing to cycle to. Zhiyi passes the shortcut to the current app so the app can use it. To replace the last checked method, check another one first.</p>
+<h3 id="s2">Switch between Full pinyin and Shuangpin only</h3>
+<ol>
+<li>Under <strong>Simplified Chinese</strong>, leave <strong>Full pinyin</strong> checked and check <strong>Shuangpin</strong>. Uncheck <strong>Wubi 86</strong> if needed.</li>
+<li>Click the circle to the left of <strong>Shuangpin</strong>, then <strong>Apply</strong> at the bottom of the window.</li>
+<li>Return to your document and switch to <strong>中</strong>. Press <code>Ctrl + Space</code> to alternate between the two methods. You can also right-click the taskbar icon and select Full pinyin directly.</li>
+</ol>
+<p><a class="shot" href="../img/en/input-methods/choose-double.webp"><img src="../img/en/input-methods/choose-double.webp" alt="Full pinyin and Shuangpin are checked, Shuangpin is in use and Wubi 86 is unchecked" width="1233" height="357" loading="lazy"></a></p>
+<p>To go back, click <strong>‹</strong> at the top left or press <code>Alt + ←</code>. When the cursor is outside a text box, <code>Esc</code> also returns to the list. <strong>Apply</strong> saves your changes and keeps the window open. <strong>OK</strong> saves and closes it. <strong>Cancel</strong> discards ordinary settings you haven’t applied.</p>
+<h3 id="s3">Switch keys and input state memory</h3>
+<p>The <strong>Switching</strong> card shows your current shortcuts. The defaults are <code>Shift</code> for the language and <code>Ctrl + Space</code> for the input method within that language. Click <strong>Change keys</strong> to assign different shortcuts. The advanced model’s mixed typing mode has a separate shortcut, <code>Ctrl + Alt + M</code> by default.</p>
+<p><a class="shot" href="../img/en/input-methods/switch.webp"><img src="../img/en/input-methods/switch.webp" alt="Switching shows the shortcuts, language order and Input state memory" width="1248" height="365" loading="lazy"></a></p>
+<ul>
+<li><strong>Shared</strong> is the default. If you switch to English in a browser, you’ll still be using English when you return to your editor.</li>
+<li><strong>Per app</strong> lets you use Chinese in your browser and English in your editor, for example. Choose it, click <strong>Apply</strong> and set the language once in each app. Zhiyi remembers each app’s language, input method, English mode, mixed typing language, punctuation and character width. Windows and tabs of the same app share the choice.</li>
+<li>A new app starts with the <strong>first checked and available language</strong> and its default input method. To start new apps in English, drag <strong>English</strong> to the top. Apps with a saved choice keep using it.</li>
+</ul>
+<p><a class="shot" href="../img/en/input-methods/per-app.webp"><img src="../img/en/input-methods/per-app.webp" alt="With Per app selected, the circle marks the Global default for each language" width="1248" height="809" loading="lazy"></a></p>
+<p>Switching back to <strong>Shared</strong> preserves saved choices. <strong>Clear saved app states</strong> erases the choices for every app on this computer once you confirm. If you just want to pause per-app memory, choose <strong>Shared</strong>.</p>
+<p><a href="#ime-guide">Back to the input method index</a></p>
+<p><a id="ime-hans"></a></p>
+<h2 id="s4">Simplified Chinese</h2>
+<p>Click <strong>Simplified Chinese</strong> to change the punctuation shared by all three methods. For example, to make the period key type an English period, choose <strong>Punctuation</strong> → <strong>Edit…</strong>. Find the <code>.</code> row, click its <strong>Half width</strong> cell, enter <code>.</code> and press <code>Enter</code>. Click <strong>OK</strong> in the punctuation editor, then <strong>Apply</strong> at the bottom of Settings.</p>
+<p><a class="shot" href="../img/en/input-methods/hans-lang.webp"><img src="../img/en/input-methods/hans-lang.webp" alt="The Simplified Chinese language page has an Edit button for punctuation" width="1248" height="254" loading="lazy"></a></p>
+<p>Set <strong>Full width</strong> separately. To alternate opening and closing quotation marks, enter <code>「 」</code> with one space between the two marks. In the <strong>In pinyin</strong> column, choose whether the key <strong>Commits first</strong> or <strong>Joins the code</strong>. Right-click a cell to restore its default.</p>
+<p><a class="shot" href="../img/en/input-methods/punct.webp"><img src="../img/en/input-methods/punct.webp" alt="The punctuation editor has one row per key, with separate Half width, Full width and In pinyin columns" width="1080" height="1410" loading="lazy"></a></p>
+<p><a id="ime-full"></a></p>
+<h3 id="s5">01. Full pinyin</h3>
+<p>Start here if you know how to spell Mandarin syllables. Check <strong>Full pinyin</strong>, select its circle and click <strong>Apply</strong>. Switch to Simplified Chinese and type <code>nihao</code> for 你好 (“hello”). You can also type just the initials. Try <code>bj</code> for 北京 (“Beijing”). This works without an extra switch.</p>
+<p><a class="shot" href="../img/en/input-methods/hans-full-top.webp"><img src="../img/en/input-methods/hans-full-top.webp" alt="The Full pinyin page explains initials and shows fuzzy pinyin enabled with no pairs checked" width="1248" height="758" loading="lazy"></a></p>
+<p><a id="ime-pinyin-settings"></a></p>
+<h4>Options shared by pinyin and Shuangpin</h4>
+<p>These settings are stored separately for Simplified Chinese Full pinyin, Simplified Chinese Shuangpin, Traditional Chinese Pinyin and Traditional Chinese Shuangpin. To start with the same choices in two methods, <a href="#ime-copy">copy the settings</a>.</p>
+<p><strong>Fuzzy pinyin</strong> is on by default, with no sound pairs selected. Pick just the ones you often mix up. For example, check <code>z = zh</code> to find 中国 (“China”) even when you type <code>zongguo</code>.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Preset</strong></td>
+<td>Start with Sichuan / Chongqing, Hunan / Hubei, Jiangsu / Zhejiang / Shanghai, Fujian / Taiwan or Guangdong. Adjust individual pairs, then click <strong>Save as preset</strong> to reuse your choices.</td>
+</tr>
+<tr>
+<td><strong>Initials</strong></td>
+<td><code>z/zh</code>, <code>c/ch</code>, <code>s/sh</code>, <code>n/l</code>, <code>l/r</code>, <code>f/h</code></td>
+</tr>
+<tr>
+<td><strong>Finals</strong></td>
+<td><code>an/ang</code>, <code>en/eng</code>, <code>in/ing</code>, <code>wang/huang</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><a class="shot" href="../img/en/04-fuzzy-aux-2.webp"><img src="../img/en/04-fuzzy-aux-2.webp" alt="With z = zh checked, zongguo suggests 中国 and shows the reading zhong guo" width="1103" height="181" loading="lazy"></a></p>
+<p><strong>Pick characters by auxiliary code</strong> is off by default. To narrow down characters that sound alike, turn it on, use the settings below and click <strong>Apply</strong>. Type <code>shijian</code>, press the backtick key <code>`</code>, then type <code>mr</code>. The last character of 时间 (“time”) is 间. Its parts, 门 (<code>men</code>) and 日 (<code>ri</code>), give the initials <code>m</code> and <code>r</code>.</p>
+<p><a class="shot" href="../img/en/input-methods/auxiliary-codes.webp"><img src="../img/en/input-methods/auxiliary-codes.webp" alt="Auxiliary code settings include the shape scheme, lead key, character to match and code display" width="1209" height="725" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>How to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shape code</strong></td>
+<td>The default uses the initials of character parts. You can also choose <strong>Wubi 86</strong> (the first two keys are enough), <strong>Strokes (hspnz)</strong> or <strong>My code table</strong>, or click <strong>Import…</strong> for your own scheme.</td>
+</tr>
+<tr>
+<td><strong>Lead key</strong></td>
+<td>The default is the backtick. You can switch to <code>/</code>. Press this key after the pinyin, then enter the shape code.</td>
+</tr>
+<tr>
+<td><strong>Which character</strong></td>
+<td>The default is <strong>The last character</strong>. Choose <strong>Any character of the word</strong> if another character is easier to describe.</td>
+</tr>
+<tr>
+<td><strong>Show the code after single-character candidates</strong></td>
+<td>Off by default. Turn it on to learn the codes as you pick characters.</td>
+</tr>
+<tr>
+<td><strong>My code table</strong></td>
+<td>Click <strong>Open folder</strong>. Use the filename shown on the page and add one character per line, for example <code>张=gc</code>. A standalone personal table and additions to a built-in scheme use different files.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a class="shot" href="../img/en/04-fuzzy-aux-4.webp"><img src="../img/en/04-fuzzy-aux-4.webp" alt="After shijian and the lead key, mr brings up 时间" width="1212" height="181" loading="lazy"></a></p>
+<p>Use <strong>Choosing</strong> and <strong>Mixed Chinese and English</strong> to control how you select candidates and insert English words while typing Chinese.</p>
+<p><a class="shot" href="../img/en/input-methods/hans-full-keys.webp"><img src="../img/en/input-methods/hans-full-keys.webp" alt="Tab and Shift+letter choices above the three switches for mixing English and Chinese" width="1248" height="735" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default and behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tab key</strong></td>
+<td>The default is <strong>Next candidate</strong>. Choose <strong>Lock the characters so far</strong> to keep the highlighted text in place without inserting it yet. Before typing more, press <code>Tab</code> again to release one character at a time from the end.</td>
+</tr>
+<tr>
+<td><strong>Shift+letter</strong></td>
+<td>Before starting any pinyin, the default <strong>Start English</strong> offers English candidates. Choose <strong>Type the capital letter</strong> to insert a single capital letter.</td>
+</tr>
+<tr>
+<td><strong>English words among the candidates</strong></td>
+<td>On by default. An English word can appear when your letters resemble one.</td>
+</tr>
+<tr>
+<td><strong>English words inside pinyin sentences</strong></td>
+<td>Off by default. Turn it on to type lowercase English words within a continuous line of pinyin. This works independently of the advanced model’s mixed typing mode.</td>
+</tr>
+<tr>
+<td><strong>Space between Chinese and English</strong></td>
+<td>On by default. Adds a space between an English word and adjacent Chinese characters. Turn it off to keep them together.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a id="ime-wubi"></a></p>
+<h3 id="s6">02. Wubi 86</h3>
+<p>Under <strong>Simplified Chinese</strong>, check <strong>Wubi 86</strong>, select its circle and click <strong>Apply</strong>. Leave <strong>Sentence input</strong> off to choose one character at a time. <strong>Longest code</strong> is fixed at four keys and <strong>Short codes first</strong> is always on. <strong>Commit a lone full-code candidate</strong> and <strong>Commit on the next key after a full code</strong> are on by default.</p>
+<p><a class="shot" href="../img/en/input-methods/hans-wubi-top.webp"><img src="../img/en/input-methods/hans-wubi-top.webp" alt="Simplified Chinese Wubi 86 with Sentence input off and the code length fixed at 4" width="1248" height="1133" loading="lazy"></a></p>
+<p><strong>Confirm several words at once</strong></p>
+<ol>
+<li>Under <strong>Code length and commit</strong>, turn on <strong>Sentence input</strong> and click <strong>Apply</strong>. Automatic insertion, both next-key commit options and the action for codes without matches pause until you turn this off.</li>
+<li>In your document, type <code>yijgfhruwget</code>. Enter four keys per group without spaces between groups.</li>
+<li>When you see 就是直接使用 (“just use it directly”), press <code>Space</code> once to insert the sentence. Each group before the final one needs all four keys. The last group can use a short code listed in the table.</li>
+</ol>
+<p><a class="shot" href="../img/en/input-methods/wubi-sentence.webp"><img src="../img/en/input-methods/wubi-sentence.webp" alt="With Sentence input on, the controls below cannot be changed and keep their positions" width="1248" height="651" loading="lazy"></a></p>
+<p><a class="shot" href="../img/en/03-input-methods-4.webp"><img src="../img/en/03-input-methods-4.webp" alt="Zhiyi groups the letters as yijg, fhru and wget and offers 就是直接使用 first" width="690" height="181" loading="lazy"></a></p>
+<p>If you don’t know how to break down a character, see <a href="#ime-lookup">Pinyin lookup and adding words</a>. For selection keys, codes with no matches or character-only practice, see <a href="#ime-tables">Code table settings</a>.</p>
+<p><a id="ime-shuangpin"></a></p>
+<h3 id="s7">03. Shuangpin</h3>
+<p>Under <strong>Simplified Chinese</strong>, check <strong>Shuangpin</strong>, then click its name. Choose the keyboard mapping you learned under <strong>Shuangpin scheme</strong>. <strong>Xiaohe</strong> is the default. The other built-in schemes are Microsoft, Ziranma, Sogou, Smart ABC and Shoudao.</p>
+<p><a class="shot" href="../img/en/input-methods/schemes.webp"><img src="../img/en/input-methods/schemes.webp" alt="The scheme menu lists six built-in mappings and shows a check beside Xiaohe" width="1245" height="530" loading="lazy"></a></p>
+<p>Shuangpin typically uses two keys per syllable. To type 你好 (“hello”) with Xiaohe, find <code>C</code> on the diagram. Type <code>ni</code> for 你. For 好, type <code>h</code> for the initial and <code>c</code> for the final <code>ao</code>. Together, the keys are <code>nihc</code>.</p>
+<p><a class="shot" href="../img/en/input-methods/hans-shuangpin-top.webp"><img src="../img/en/input-methods/hans-shuangpin-top.webp" alt="The Xiaohe keyboard is followed by zero initials, ü, a worked example and links for managing schemes" width="1248" height="1265" loading="lazy"></a></p>
+<p>For syllables without an initial consonant, see <strong>Zero initials</strong> below the keyboard. In Xiaohe, type <code>aa</code> for 啊. To add a scheme, click <strong>Import…</strong> beside <strong>Shuangpin scheme</strong>. Use <strong>All schemes…</strong> to manage the list and <strong>View all codes</strong> to check key combinations. Click <strong>Apply</strong> when done.</p>
+<p><strong>Add one or two shape-code letters</strong></p>
+<p>Shuangpin also has the <a href="#ime-pinyin-settings">fuzzy pinyin, auxiliary code, Tab and English options</a>. The four options below are specific to Shuangpin. Enable <strong>Pick characters by auxiliary code</strong>, choose your shape scheme and turn on <strong>Direct aux codes</strong> if needed. In the screenshot, only the first of the three switches is on.</p>
+<p><a class="shot" href="../img/en/input-methods/direct.webp"><img src="../img/en/input-methods/direct.webp" alt="Direct aux codes is on, revealing priority, in-sentence codes and the Gather key" width="1209" height="569" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>When to use it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Direct aux codes</strong></td>
+<td>Off by default. Turn it on to add a shape-code letter immediately after a Shuangpin syllable, without a lead key.</td>
+</tr>
+<tr>
+<td><strong>Words with an aux code first</strong></td>
+<td>Off by default. Turn it on to give priority to matches with auxiliary codes. This includes codes within sentences, so the next switch disappears.</td>
+</tr>
+<tr>
+<td><strong>Direct aux codes in sentences</strong></td>
+<td>Off by default. Use a shape clue for a character inside a sentence while keeping the usual first choice.</td>
+</tr>
+<tr>
+<td><strong>Gather key</strong></td>
+<td>After two shape-code letters, press this key to show only characters matching both. The default is <code>/</code>. Use a key different from the <strong>Lead key</strong>. If you choose a comma, then after four or more Shuangpin keys a comma filters the matches instead of typing the mark.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="#ime-guide">Back to the input method index</a></p>
+<p><a id="ime-en"></a></p>
+<h2 id="s8">English</h2>
+<p>Choose <strong>Words</strong> for word suggestions and completion. Choose <strong>Letters only</strong> for direct typing, for example when writing code or working in a terminal. With both checked, switch to English and press <code>Ctrl + Space</code> to alternate between them.</p>
+<p>Click the <strong>English</strong> row to change its punctuation. Each symbol key types its own symbol by default. Click <strong>Edit…</strong>, confirm your changes and click <strong>Apply</strong>. Both English methods use the same punctuation table.</p>
+<p><a class="shot" href="../img/en/input-methods/en-lang.webp"><img src="../img/en/input-methods/en-lang.webp" alt="The English language page has one setting for punctuation" width="1248" height="254" loading="lazy"></a></p>
+<p><a id="ime-words"></a></p>
+<h3 id="s9">04. Words</h3>
+<p>Type the first few letters and look for the word in the candidate list. Press its number or click it. Both switches are on by default.</p>
+<p><a class="shot" href="../img/en/input-methods/en-words.webp"><img src="../img/en/input-methods/en-words.webp" alt="Words offers Spelling correction and Add a space automatically" width="1248" height="428" loading="lazy"></a></p>
+<ul>
+<li><strong>Spelling correction</strong> offers a suggestion. You decide whether to accept it. The letters you typed stay unchanged until you make a choice.</li>
+<li><strong>Add a space automatically</strong> adds a trailing space when you select a word by number, mouse click or <code>Enter</code>. Turn this off if you often type filenames, web addresses or identifiers.</li>
+</ul>
+<p><a id="ime-letters"></a></p>
+<h3 id="s10">05. Letters only</h3>
+<p>Ordinary letter keys go directly to the app, with no word suggestions. This page explains how it works and has no switches. If you want spelling suggestions or completion, return to the list and choose <strong>Words</strong>.</p>
+<p><a class="shot" href="../img/en/input-methods/en-letters.webp"><img src="../img/en/input-methods/en-letters.webp" alt="Letters only sends keystrokes directly to the application and has no additional settings" width="1248" height="254" loading="lazy"></a></p>
+<p>If the taskbar shows <strong>中</strong> and <code>Shift + letter</code> still produces English suggestions, open <strong>Mixed Chinese and English</strong> in the current pinyin or Shuangpin method. Set <strong>Shift+letter</strong> to <strong>Type the capital letter</strong>. The English language page controls English mode separately.</p>
+<p><a href="#ime-guide">Back to the input method index</a></p>
+<p><a id="ime-hant"></a></p>
+<h2 id="s11">Traditional Chinese</h2>
+<h3 id="s12">Install the input pack and choose methods</h3>
+<ul>
+<li>If you see <strong>Installed</strong> or all nine methods, check <strong>Traditional Chinese</strong> and the methods you need. Click <strong>Apply</strong>, then tap <code>Shift</code> to switch to <strong>繁</strong>.</li>
+<li>If you see <strong>Not installed</strong>, you can click <strong>Preview Zhuyin keyboard</strong> first. Use <strong>Download and install</strong> online. Offline, choose <strong>Import from file…</strong> and select the matching ZIP for your version. Leave it zipped. Installation requires administrator approval.</li>
+<li>The version shown has a download of about <strong>122 MB</strong> and requires about <strong>393 MB</strong> of free space during installation. Check the sizes on your screen for other versions. If you see <strong>Incomplete files</strong>, choose <strong>Download and repair</strong>.</li>
+</ul>
+<p><a class="shot" href="../img/en/input-methods/hant-install.webp"><img src="../img/en/input-methods/hant-install.webp" alt="Before installation, you can preview the Zhuyin keyboard, download the pack or import an offline ZIP" width="1233" height="267" loading="lazy"></a></p>
+<p>To switch between <strong>Pinyin</strong>, <strong>Zhuyin</strong> and <strong>Jyutping</strong>, check just those methods as shown below. Once you are in Traditional Chinese, <code>Ctrl + Space</code> cycles through those three.</p>
+<p><a class="shot" href="../img/en/input-methods/hant-on.webp"><img src="../img/en/input-methods/hant-on.webp" alt="Traditional Chinese is checked along with Pinyin, Zhuyin and Jyutping" width="1227" height="720" loading="lazy"></a></p>
+<blockquote>
+<p>To stop using Traditional Chinese temporarily, uncheck the language and click <strong>Apply</strong>. <strong>Uninstall</strong> removes the shared pack for every Windows user on this computer. Personal dictionaries, learning history and Traditional Chinese settings are kept.</p>
+</blockquote>
+<h3 id="s13">Choose character forms and quotation marks</h3>
+<p>Click the <strong>Traditional Chinese</strong> name. All nine methods share these settings.</p>
+<p><a class="shot" href="../img/en/input-methods/hant-lang.webp"><img src="../img/en/input-methods/hant-lang.webp" alt="The Traditional Chinese page offers character forms, punctuation presets and a per-key punctuation editor" width="1248" height="470" loading="lazy"></a></p>
+<ul>
+<li><strong>Character forms</strong> offers <strong>Standard</strong>, <strong>Taiwan</strong> and <strong>Hong Kong</strong>. If you’ve never set a preference, Zhuyin uses Taiwan forms and Jyutping uses Hong Kong forms. To use the same forms throughout, select them explicitly and click <strong>Apply</strong>.</li>
+<li><strong>Punctuation preset</strong> offers <strong>「」『』</strong> or <strong>“” ‘’</strong>. It changes the half-width and full-width mappings for quotation marks, square brackets and braces only. After custom edits, neither preset may be highlighted.</li>
+<li><strong>Punctuation</strong> → <strong>Edit…</strong> lets you adjust individual keys. To reuse the Simplified Chinese settings, click <strong>Copy from…</strong> at the bottom of the editor, choose the source, click <strong>OK</strong> and then <strong>Apply</strong>.</li>
+</ul>
+<p><a id="ime-tw-pinyin"></a></p>
+<h3 id="s14">06. Pinyin for Traditional Chinese</h3>
+<p>If you know Mandarin pinyin and want Traditional Chinese text, check <strong>Traditional Chinese</strong> → <strong>Pinyin</strong>. As in Simplified Chinese Full pinyin, you can type complete syllables or just initials. This method uses the Traditional Chinese dictionary. The parent <strong>Traditional Chinese</strong> page controls character forms and punctuation.</p>
+<p><a class="shot" href="../img/en/input-methods/hant-pinyin-brief.webp"><img src="../img/en/input-methods/hant-pinyin-brief.webp" alt="The Traditional Chinese Pinyin page explains how to type initials" width="1248" height="290" loading="lazy"></a></p>
+<p>This method has separate controls for fuzzy pinyin, auxiliary codes, <code>Tab</code>, <code>Shift + letter</code>, English suggestions, English words within pinyin sentences and spacing. To reuse your Simplified Chinese preferences, scroll down to <strong>Copy from…</strong>, select <strong>Simplified Chinese · Full pinyin</strong>, review the changes and click <strong>Apply</strong>.</p>
+<p><a href="../img/en/input-methods/hant-full.webp">View the full Traditional Chinese Pinyin page</a> · <a href="#ime-pinyin-settings">Explore each pinyin option</a></p>
+<p><a id="ime-tw-double"></a></p>
+<h3 id="s15">07. Shuangpin for Traditional Chinese</h3>
+<p>Open <strong>Traditional Chinese</strong> → <strong>Shuangpin</strong>. Choose your preferred <strong>Shuangpin scheme</strong>. For example, you can use Xiaohe for Simplified Chinese and Ziranma for Traditional Chinese. This screenshot shows the keyboard after switching from the default Xiaohe to <strong>Ziranma</strong>.</p>
+<p><a class="shot" href="../img/en/input-methods/hant-zrm.webp"><img src="../img/en/input-methods/hant-zrm.webp" alt="The Traditional Chinese Shuangpin keyboard with Ziranma selected" width="1245" height="635" loading="lazy"></a></p>
+<ul>
+<li>To reuse all your Simplified Chinese Shuangpin preferences, click <strong>Copy from…</strong> and choose <strong>Simplified Chinese · Shuangpin</strong>. This also copies the keyboard scheme and direct auxiliary code settings.</li>
+<li>To keep separate keyboard mappings, select the desired scheme again after copying. You can still adjust fuzzy pinyin, auxiliary codes, selection keys and English options independently.</li>
+</ul>
+<p><a href="../img/en/input-methods/hant-shuangpin.webp">View the full Traditional Chinese Shuangpin page</a> · <a href="#ime-shuangpin">See schemes and direct auxiliary codes</a></p>
+<p><a id="ime-zhuyin"></a></p>
+<h3 id="s16">08. Zhuyin</h3>
+<p>Check <strong>Traditional Chinese</strong> → <strong>Zhuyin</strong> and click <strong>Zhuyin</strong>. Choose a <strong>Keyboard layout</strong> first, then read the diagram below it. The six built-in layouts are <strong>Dachen</strong> (default), <strong>ETen</strong>, <strong>ETen 26-key</strong>, <strong>Hsu</strong>, <strong>IBM</strong> and <strong>Hanyu Pinyin</strong>. With <strong>Hanyu Pinyin</strong>, you type Latin letters, Zhiyi displays Zhuyin symbols and <code>1</code> through <code>5</code> indicate tones.</p>
+<p><a class="shot" href="../img/en/input-methods/hant-zhuyin-keys.webp"><img src="../img/en/input-methods/hant-zhuyin-keys.webp" alt="On the Dachen keyboard, R maps to ㄐ and W to ㄊ. The number row includes Zhuyin and tone keys" width="1248" height="740" loading="lazy"></a></p>
+<p><strong>Type 今天 (“today”) with Dachen</strong></p>
+<ol>
+<li>Set <strong>Composing</strong> to <strong>Whole sentence</strong>, set <strong>Tones</strong> to <strong>Optional</strong>, turn on <strong>Initials only</strong> and click <strong>Apply</strong>.</li>
+<li>Switch to Traditional Chinese Zhuyin. Press the <code>R</code> and <code>W</code> keys in order, without Shift. These keys produce <code>ㄐㄊ</code>. Look for 今天.</li>
+<li>To change a character, move with <code>←</code> or <code>→</code> and press <code>↓</code> to open the list. Choose the character and continue typing. Press <code>Enter</code> to insert the full sentence.</li>
+</ol>
+<p><a class="shot" href="../img/en/input-methods/hant-zhuyin-typing.webp"><img src="../img/en/input-methods/hant-zhuyin-typing.webp" alt="Zhuyin settings for composing, tones, initials, the cursor, Space, Esc and Tab" width="1248" height="1266" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>How it works</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Composing</strong></td>
+<td><strong>Whole sentence</strong> is the default. Type continuously and confirm at the end. With <strong>Character by character</strong>, select and insert one character after each syllable.</td>
+</tr>
+<tr>
+<td><strong>Tones</strong></td>
+<td><strong>Optional</strong> is the default. Choose <strong>Required</strong> to supply a tone for every syllable. On Dachen, <code>Space</code> marks first tone.</td>
+</tr>
+<tr>
+<td><strong>Initials only</strong></td>
+<td>On by default. Keep it on for abbreviations like <code>ㄐㄊ</code>. Initials alone won’t work when tones are <strong>Required</strong>.</td>
+</tr>
+<tr>
+<td><strong>Choose from</strong></td>
+<td>By default, <code>↓</code> starts with the character <strong>Before the cursor</strong>. Choose <strong>After the cursor</strong> if you put the cursor just to the left of the character you want to replace.</td>
+</tr>
+<tr>
+<td><strong>Space</strong></td>
+<td>After a syllable is complete, the default <strong>Choose</strong> opens the list. Select <strong>Commit</strong> to insert the sentence instead. While a syllable is still in progress, <code>Space</code> can mark first tone.</td>
+</tr>
+<tr>
+<td><strong>Esc</strong></td>
+<td>When the list is open, the first press closes it. Pressing again defaults to <strong>Clear everything</strong>. To keep the sentence, choose <strong>Close the list only</strong>.</td>
+</tr>
+<tr>
+<td><strong>Tab breaks words</strong></td>
+<td>Off by default. Normally <code>Tab</code> moves through candidates on the current page. Turn it on to place a word boundary at the cursor. Press <code>Tab</code> again at the same position to remove it.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Keys <code>1–9</code> select candidates only while the list is open. When it is closed, the number row follows the keyboard diagram. Before you start typing, <code>Shift + letter</code> inserts a capital letter. Zhuyin and Traditional Chinese Pinyin share a dictionary and learned words.</p>
+<p><a href="../img/en/input-methods/zhuyin-layout.webp">View the list of six keyboard layouts</a> · <a href="#ime-guide">Back to the input method index</a></p>
+<p><a id="ime-jyutping"></a></p>
+<h3 id="s17">09. Jyutping</h3>
+<p>Check <strong>Traditional Chinese</strong> → <strong>Jyutping</strong>, click its circle and then <strong>Apply</strong>. Type Cantonese without tone numbers. The number keys select candidates. Try <code>neihou</code> for 你好 (“hello”) and <code>ngodei</code> for 我哋 (“we”). With <strong>Initials and abbreviations</strong> enabled, you can also type <code>ngd</code> for 我哋. The letters <code>ng</code> form a single initial.</p>
+<p><a class="shot" href="../img/en/input-methods/hant-jyutping.webp"><img src="../img/en/input-methods/hant-jyutping.webp" alt="Jyutping options include abbreviations, Shift+letter, Tab, seven pairs of sounds and a preference for colloquial Cantonese" width="1248" height="1202" loading="lazy"></a></p>
+<ul>
+<li><strong>Initials and abbreviations</strong> is on by default. Turn it off if you prefer to spell out every syllable.</li>
+<li><strong>Shift+letter</strong> defaults to <strong>Start English</strong>. You can choose <strong>Type the capital letter</strong>. <strong>Tab key</strong> defaults to <strong>Next candidate</strong> and can be changed to <strong>Lock the characters so far</strong>.</li>
+<li><strong>Accept lazy sounds</strong> is on by default with all seven pairs checked. If the list gets crowded, keep only the pronunciation variants you use.</li>
+<li><strong>Colloquial Cantonese first</strong> is off by default. Turn it on for dialogue to favor colloquial forms like 佢, 哋, 嘢, 喺 and 咗 over alternatives with the same reading.</li>
+</ul>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Matching pair</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>n ↔ l</code></td>
+<td><code>lei</code> can find 你, normally <code>nei</code>.</td>
+</tr>
+<tr>
+<td><code>ng</code> ↔ no initial</td>
+<td><code>o</code> can find 我, normally <code>ngo</code>.</td>
+</tr>
+<tr>
+<td><code>gw ↔ g</code> before <code>o</code></td>
+<td><code>gok</code> can find 國, normally <code>gwok</code>.</td>
+</tr>
+<tr>
+<td><code>kw ↔ k</code> before <code>o</code></td>
+<td><code>kong</code> can find 狂, normally <code>kwong</code>.</td>
+</tr>
+<tr>
+<td>Final <code>ng ↔ n</code></td>
+<td><code>pan</code> can find 朋, normally <code>pang</code>.</td>
+</tr>
+<tr>
+<td>Final <code>k ↔ t</code></td>
+<td><code>bat</code> can find 北, normally <code>bak</code>.</td>
+</tr>
+<tr>
+<td><code>ng ↔ m</code></td>
+<td><code>m</code> can find 五, normally <code>ng</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Jyutping has its own dictionary and learning history. For regional character forms, return to <strong>Traditional Chinese</strong> → <strong>Character forms</strong>.</p>
+<p><a href="#ime-guide">Back to the input method index</a></p>
+<p><a id="ime-tw-wubi"></a></p>
+<h3 id="s18">10. Wubi 86 (Traditional)</h3>
+<p>Choose this method to type Traditional Chinese with Wubi. <strong>Longest code</strong> is fixed at four keys and <strong>Short codes first</strong> is always on. To review candidates before selecting, turn off <strong>Commit a lone full-code candidate</strong> and <strong>Commit on the next key after a full code</strong>. <strong>Sentence input</strong> is available only in Simplified Chinese Wubi.</p>
+<p><a class="shot" href="../img/en/input-methods/tw-wubi.webp"><img src="../img/en/input-methods/tw-wubi.webp" alt="The Traditional Wubi settings start with Longest code and have no Sentence input switch" width="1248" height="1010" loading="lazy"></a></p>
+<p>Under <a href="#ime-tables">Code table settings</a>, you can adjust selection keys, codes without matches, the types of candidates and code hints. Pinyin lookup finds Traditional Chinese characters. Click <strong>Add a word…</strong> to calculate a word code using Wubi rules.</p>
+<p><a href="../img/en/input-methods/tw-wubi-full.webp">View all Traditional Wubi settings</a></p>
+<p><a id="ime-cj5"></a></p>
+<h3 id="s19">11. Cangjie 5</h3>
+<p>Use <strong>Cangjie 5</strong> if you learned the fifth-generation system. Type <code>ab</code> to see the corresponding components 日月 in the code area. For practice, set <strong>Longest code</strong> to <code>5</code>, turn off all three automatic commit switches and turn on <strong>Code hints</strong> to see which keys are still needed.</p>
+<p><a class="shot" href="../img/en/input-methods/cj5.webp"><img src="../img/en/input-methods/cj5.webp" alt="Cangjie 5 set to five keys, with the three automatic commit switches off for manual selection" width="1248" height="1010" loading="lazy"></a></p>
+<p>This table includes a rule for building word codes. Click <strong>Add a word…</strong>, enter a word and check the suggested code. You can also supply your own. Use <a href="#ime-lookup">Pinyin lookup</a> to check a character’s components.</p>
+<p><a href="../img/en/input-methods/cj5-full.webp">View all Cangjie 5 settings</a> · <a href="../img/en/input-methods/cj5-terms.webp">View its word-building rule</a></p>
+<p><a id="ime-cj3"></a></p>
+<h3 id="s20">12. Cangjie 3</h3>
+<p>If you know third-generation codes, select <strong>Cangjie 3</strong>. You can set <strong>Longest code</strong> to <code>5</code>. Cangjie 3 and Cangjie 5 are separate tables. Changing the code length leaves the generation unchanged. If you check both, use <code>Ctrl + Space</code> in Traditional Chinese to switch between them.</p>
+<p><a class="shot" href="../img/en/input-methods/hant-cangjie3-intro.webp"><img src="../img/en/input-methods/hant-cangjie3-intro.webp" alt="Cangjie 3 has its own settings, a fixed table name and a fixed language" width="1248" height="479" loading="lazy"></a></p>
+<p>For single-character practice, set <strong>Candidates show</strong> to <strong>Characters only</strong>. Change back to <strong>Words too</strong> when you want words included. This version of the Cangjie 3 table has no automatic word-building rule. When you click <strong>Add a word…</strong>, enter both the word and the code.</p>
+<p><a class="shot" href="../img/en/input-methods/cj3-choose.webp"><img src="../img/en/input-methods/cj3-choose.webp" alt="Cangjie 3 set to Characters only, with the number keys still used for selection" width="1248" height="530" loading="lazy"></a></p>
+<p><a href="../img/en/input-methods/cj3-full.webp">View all Cangjie 3 settings</a> · <a href="../img/en/input-methods/cj3-terms.webp">View the instructions for adding codes by hand</a></p>
+<p><a id="ime-quick"></a></p>
+<h3 id="s21">13. Quick</h3>
+<p><strong>Quick</strong> uses third-generation simplified Cangjie codes, usually the first and last components. Many characters can share a code. To give yourself time to review the list, try these settings.</p>
+<ol>
+<li>Click <strong>Quick</strong> and set <strong>Longest code</strong> to <code>2</code>. Turn off <strong>Commit a lone full-code candidate</strong>, <strong>Commit on the next key after a full code</strong> and <strong>Commit before a code with nothing</strong>.</li>
+<li>Under <strong>Candidates</strong> → <strong>Selection keys</strong>, choose <strong>Space for the first, 2–9 for the others</strong>. Click <strong>Apply</strong>.</li>
+<li>Type the code and review the choices. Press <code>Space</code> for the first or a number for another. To add a word, click <strong>Add a word…</strong> and enter the word and its code.</li>
+</ol>
+<p><a class="shot" href="../img/en/input-methods/quick.webp"><img src="../img/en/input-methods/quick.webp" alt="Quick is set to two keys with all three automatic insertion options off" width="1248" height="1010" loading="lazy"></a></p>
+<p><a class="shot" href="../img/en/input-methods/quick-choose.webp"><img src="../img/en/input-methods/quick-choose.webp" alt="The Quick selection menu shows Space for the first candidate and 2–9 for the rest" width="1248" height="530" loading="lazy"></a></p>
+<p><a href="../img/en/input-methods/quick-full.webp">View all Quick settings</a></p>
+<p><a id="ime-array"></a></p>
+<h3 id="s22">14. Array 30</h3>
+<p>Array uses 30 keys in all. These include the letters <code>a–z</code> plus <code>;</code>, <code>,</code>, <code>.</code> and <code>/</code>. While you enter a code, these four symbols count as code keys. To type punctuation, finish the code first. If necessary, switch to English before pressing the symbol key.</p>
+<p><a class="shot" href="../img/en/input-methods/array.webp"><img src="../img/en/input-methods/array.webp" alt="An Array 30 setup using four-key codes and manual selection" width="1248" height="1010" loading="lazy"></a></p>
+<p>Start with <strong>four keys</strong> and numeric selection. If you use <strong>My selection keys</strong>, avoid the 30 code keys above. Enable <strong>Code hints</strong> to learn complete codes. Supply a code when adding a word to this table.</p>
+<p><a href="../img/en/input-methods/array-full.webp">View all Array 30 settings</a> · <a href="#ime-guide">Back to the input method index</a></p>
+<p><a id="ime-tables"></a></p>
+<h2 id="s23">Code table settings for Wubi, Cangjie, Quick, Array and imported tables</h2>
+<p>Click a table’s name to open its settings. A <strong>full code</strong> has reached the length set for that table. A <strong>code with no matches</strong> has no candidates. Two options let you keep typing by inserting the previous candidate and using the new key to start the next character.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Keys</th>
+<th>Adding words</th>
+<th>Tip</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wubi 86</td>
+<td>Fixed at 4</td>
+<td>Wubi rules</td>
+<td>Supports sentence input</td>
+</tr>
+<tr>
+<td>Wubi 86 (Traditional)</td>
+<td>Fixed at 4</td>
+<td>Wubi rules</td>
+<td>Pinyin lookup finds Traditional characters</td>
+</tr>
+<tr>
+<td>Cangjie 5</td>
+<td>5</td>
+<td>Table rule or manual code</td>
+<td>Use hints for the remaining keys</td>
+</tr>
+<tr>
+<td>Cangjie 3</td>
+<td>5</td>
+<td>Manual code</td>
+<td>Select separately from Cangjie 5</td>
+</tr>
+<tr>
+<td>Quick</td>
+<td>2</td>
+<td>Manual code</td>
+<td>Select manually when many characters share a code</td>
+</tr>
+<tr>
+<td>Array 30</td>
+<td>4</td>
+<td>Manual code</td>
+<td>Four punctuation keys also enter codes</td>
+</tr>
+<tr>
+<td>Imported</td>
+<td>See the file preview</td>
+<td>Depends on the table’s rules</td>
+<td>Each table belongs to one language</td>
+</tr>
+</tbody>
+</table></div>
+<p>These lengths reflect the built-in tables in this version. Apart from Wubi’s fixed four keys, <strong>Longest code</strong> is an adjustable threshold. The Cangjie, Quick and Array screenshots show examples for manual selection. Adjust them to suit your typing.</p>
+<h3 id="s24">Table, code length and commit</h3>
+<p>The <strong>Table</strong> section shows <strong>Name</strong>, <strong>Used for</strong> and the source. Built-in tables keep their names. Click <strong>Export…</strong> to save one as text. You can also rename, reimport or delete an imported table.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What happens as you type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Longest code</strong></td>
+<td>Choose 2 to 6 keys. Wubi 86 is fixed at 4.</td>
+</tr>
+<tr>
+<td><strong>Commit a lone full-code candidate</strong></td>
+<td>When you complete a code with just one match, Zhiyi inserts it immediately.</td>
+</tr>
+<tr>
+<td><strong>Commit on the next key after a full code</strong></td>
+<td>Type another key after a full code to insert the first candidate and use the new key to start the next character.</td>
+</tr>
+<tr>
+<td><strong>Commit before a code with nothing</strong></td>
+<td>If the next key would leave no matches, Zhiyi inserts the previous first candidate and starts a new code with that key.</td>
+</tr>
+<tr>
+<td><strong>When a code has nothing</strong></td>
+<td><strong>Clear</strong> removes it immediately. <strong>Mark</strong> flags the code and starts over on the next key. <strong>Keep</strong> leaves the code in place so you can edit it with <code>Backspace</code>.</td>
+</tr>
+</tbody>
+</table></div>
+<p>For full manual control, turn off the three <strong>Commit</strong> switches. For faster typing, try enabling just <strong>Commit a lone full-code candidate</strong> first. In Simplified Chinese Wubi, turn off <strong>Sentence input</strong> before changing these settings.</p>
+<h3 id="s25">Candidates</h3>
+<p><a class="shot" href="../img/en/input-methods/table-options.webp"><img src="../img/en/input-methods/table-options.webp" alt="The Candidates section includes selection keys, custom keys, short codes, words or characters, and hints" width="1248" height="530" loading="lazy"></a></p>
+<ul>
+<li><strong>Selection keys</strong> can be <code>1234567890</code> or <strong>Space for the first, 2–9 for the others</strong>. For <strong>My own keys</strong>, enter 1 to 10 distinct keys in selection order under <strong>My selection keys</strong>. Keys that belong to the table’s code alphabet are used for codes first.</li>
+<li><strong>Short codes first</strong> puts characters with short codes ahead of full-code matches. This is always on for Wubi 86.</li>
+<li><strong>Candidates show</strong> offers <strong>Words too</strong> for both characters and words, or <strong>Characters only</strong> for practice.</li>
+<li><strong>Code hints</strong> displays the keys still needed beside each candidate. Turn it off to save space.</li>
+</ul>
+<p><a id="ime-lookup"></a></p>
+<h3 id="s26">Pinyin lookup and adding words</h3>
+<p><a class="shot" href="../img/en/input-methods/table-words.webp"><img src="../img/en/input-methods/table-words.webp" alt="Wubi shows Pinyin lookup, its lead key, the word-building rule and Add a word" width="1248" height="606" loading="lazy"></a></p>
+<p><strong>Look up a character’s code.</strong> Turn on <strong>Pinyin lookup</strong>, check the <strong>Lead key</strong> and click <strong>Apply</strong>. Before starting a code, press the lead key (the backtick <code>`</code> by default), then type pinyin. Each candidate shows its code for this table. A dash (—) means the table lacks that character. Select a character to return to the table, or press <code>Esc</code> to leave without inserting anything. If lookup seems unavailable after an upgrade, check the switch and the assigned lead key.</p>
+<p><strong>Add a word.</strong> Click <strong>Add a word…</strong> beside <strong>My words</strong>. In the Wubi 86 example, entering 春风 (“spring breeze”) produces the suggested code <code>dwmq</code>. Leave the code field empty to accept it or fill in your preferred code. Review the entry and click <strong>Add</strong>. If the table has no word-building rule, supply a code yourself.</p>
+<p><a class="shot" href="../img/en/input-methods/add-word.webp"><img src="../img/en/input-methods/add-word.webp" alt="The Wubi 86 dialog shows 春风 and the suggested code dwmq before the word is added" width="720" height="615" loading="lazy"></a></p>
+<p><strong>Words made as you type</strong> explains the current table’s rule. If a rule is available and learning is enabled, type two to four characters individually in succession, then enter punctuation, a word or <code>Enter</code>. Zhiyi can remember the group as a new word. Each table lists its own entries under <strong>My words</strong>. Manual additions and deletions take effect immediately.</p>
+<p><a id="ime-import"></a></p>
+<h2 id="s27">Import a code table</h2>
+<p>Choose the import button that matches your goal. The file will appear in the corresponding language or scheme list.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Where to import</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use a complete code table to type</td>
+<td><strong>Import a table…</strong> below <strong>Simplified Chinese</strong> or <strong>Traditional Chinese</strong></td>
+</tr>
+<tr>
+<td>Change the initial and final keys in Shuangpin</td>
+<td><strong>Shuangpin</strong> → <strong>Shuangpin scheme</strong> → <strong>Import…</strong></td>
+</tr>
+<tr>
+<td>Use character parts or strokes after pinyin</td>
+<td><strong>Full pinyin</strong>, <strong>Pinyin</strong> or <strong>Shuangpin</strong> → <strong>Pick characters by auxiliary code</strong> → <strong>Shape code</strong> → <strong>Import…</strong></td>
+</tr>
+<tr>
+<td>Install the entire Traditional Chinese pack offline</td>
+<td><strong>Traditional Chinese</strong> → <strong>Import from file…</strong>. Choose the ZIP for your version.</td>
+</tr>
+</tbody>
+</table></div>
+<p>To import a shape-based table for Simplified Chinese, follow these steps.</p>
+<ol>
+<li>Click <strong>Import a table…</strong> under <strong>Simplified Chinese</strong>. Check that the title reads <strong>Import a table into Simplified Chinese</strong>.</li>
+<li>Click <strong>Choose a file…</strong>. Supported formats include Rime <code>.dict.yaml</code>, <code>.cin</code> and plain text. In plain text, put one code and its character or word on each line, separated by a <code>Tab</code>.</li>
+<li>Under <strong>What it holds</strong>, check the code keys, longest code, entry count, word-building rules and first few rows. If the words and codes don’t line up or many lines were skipped, click <strong>Cancel</strong> and inspect the file.</li>
+<li>Enter a <strong>Name</strong>, make sure you have permission to use the table and click <strong>Import</strong>. The new table appears checked under that language. In your document, switch to the language and press <code>Ctrl + Space</code> to cycle to the table.</li>
+</ol>
+<p><a class="shot" href="../img/en/input-methods/import.webp"><img src="../img/en/input-methods/import.webp" alt="The Simplified Chinese import preview shows nine entries, a longest code of four and no automatic word-building rule. The import is still pending" width="1080" height="1410" loading="lazy"></a></p>
+<p>To use the same table for Traditional Chinese, import it again under <strong>Traditional Chinese</strong>. Use <strong>Import again…</strong> to update the file. To keep a copy, click <strong>Export…</strong> first and choose text or the original file. <strong>Delete…</strong> moves the table file and its user words to the Recycle Bin. To leave it out of the switching cycle, simply uncheck it.</p>
+<p><a id="ime-copy"></a></p>
+<h2 id="s28">Copy settings or restore defaults</h2>
+<p><strong>Open the method that will receive the settings first.</strong> For example, to reuse Simplified Chinese Full pinyin preferences in Traditional Chinese Pinyin, open <strong>Traditional Chinese</strong> → <strong>Pinyin</strong>. At the bottom, click <strong>Copy from…</strong> and choose <strong>Simplified Chinese · Full pinyin</strong>. Review your changes and click <strong>Apply</strong>. Later changes to either method stay separate.</p>
+<p><a class="shot" href="../img/en/input-methods/copy-menu.webp"><img src="../img/en/input-methods/copy-menu.webp" alt="In Traditional Chinese Pinyin, Copy from lists Simplified Chinese Full pinyin, Simplified Chinese Shuangpin and Traditional Chinese Shuangpin" width="426" height="267" loading="lazy"></a></p>
+<ul>
+<li>Pinyin and Shuangpin can copy their shared options. Between two Shuangpin methods, the keyboard scheme and direct auxiliary code settings also transfer.</li>
+<li>Wubi and other code tables can copy settings for candidates and automatic insertion. The destination keeps its table name, language, longest code and sentence input setting. Entries stay with their original table.</li>
+<li><strong>Restore defaults</strong> applies only to the current method. Confirm and click <strong>Apply</strong> to save. Shuangpin keeps the selected keyboard scheme. <strong>Letters only</strong> has no independent settings or reset button.</li>
+</ul>
+<blockquote>
+<p>Installing a pack, importing or deleting a table, renaming a table, adding or removing words and clearing saved app states take effect on their own. They cannot be undone by clicking <strong>Cancel</strong> in Settings.</p>
+</blockquote>
+<p><a id="ime-help"></a></p>
+<h2 id="s29">Troubleshooting</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Ctrl + Space</code> does nothing</td>
+<td>Check the current language on the taskbar. Enable at least two methods for that language and click <strong>Apply</strong>. Check the shortcut at the top of the page.</td>
+</tr>
+<tr>
+<td>Clicking Shuangpin just opens a page</td>
+<td>The name opens settings. Return to the list, check <strong>Shuangpin</strong>, click its circle and click <strong>Apply</strong>.</td>
+</tr>
+<tr>
+<td>English words keep popping up</td>
+<td>Under <strong>English</strong>, choose <strong>Letters only</strong>. If the icon shows <strong>中</strong>, change <strong>Shift+letter</strong> for the current pinyin method.</td>
+</tr>
+<tr>
+<td>Traditional Chinese is installed but <code>Shift</code> skips it</td>
+<td>Check <strong>Traditional Chinese</strong> itself as well as the methods under it.</td>
+</tr>
+<tr>
+<td>Another app switches back to an earlier method</td>
+<td>Check <strong>Input state memory</strong>. <strong>Per app</strong> restores each app’s last choice. Select <strong>Shared</strong> to use one choice everywhere.</td>
+</tr>
+<tr>
+<td>Direct auxiliary codes in sentences disappeared</td>
+<td>Check <strong>Words with an aux code first</strong>. It already includes in-sentence use.</td>
+</tr>
+<tr>
+<td>Wubi commit options do not respond</td>
+<td>Turn off <strong>Sentence input</strong> in Simplified Chinese Wubi to edit these options.</td>
+</tr>
+<tr>
+<td>Array treats punctuation as part of a code</td>
+<td>Finish the current code first. Array uses <code>;</code>, <code>,</code>, <code>.</code> and <code>/</code> as code keys.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="#ime-guide">Back to the input method index</a></p>
+</article>
+<nav class="guide-turns"><a class="prev" href="input-methods.html"><span>Previous</span>Choose an input method</a><a class="next" href="fuzzy-aux.html"><span>Next</span>Fuzzy pinyin, typos and auxiliary codes</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

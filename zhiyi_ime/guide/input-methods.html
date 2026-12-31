@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>选择输入方式 · 知意输入法</title>
+<meta name="description" content="全拼按读音打字，双拼通常用两个键打一个音节，五笔按字形打。可以同时启用几种，随时切换。">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/input-methods.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/input-methods.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/guide.css">
+<script src="../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../"><img src="../img/logo-64.png" alt="" width="28" height="28"><span>知意输入法</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../">主页</a>
+    <a class="navlink active" href="./">使用教程</a>
+    <a class="navlink" href="../skins/">皮肤画廊</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="input-methods.html" aria-pressed="true">中</button>
+      <button type="button" data-lang="en" data-href="en/input-methods.html" aria-pressed="false">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../#download">下载输入法</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="搜索教程：设置名、功能、按键" aria-label="搜索教程：设置名、功能、按键" data-none="没有找到" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>目录</summary>
+    <nav aria-label="教程目录"><ul>
+      <li><a href="install.html"><span class="n">1</span>安装、更新和卸载</a></li>
+      <li><a href="typing.html"><span class="n">2</span>基本打字</a></li>
+      <li><a href="input-methods.html" aria-current="page"><span class="n">3</span>选择输入方式</a><ul><li><a href="#s1">先选常用的几种</a></li><li><a href="#s2">用小鹤双拼打“你好”</a></li><li><a href="#s3">用简体五笔打整句</a></li><li><a href="#s4">导入码表</a></li><li><a href="#s5">启用繁体</a></li></ul></li>
+      <li class="toc-sub"><a href="input-methods-details.html">语言和输入方式详解</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>模糊音、纠错和辅助码</a></li>
+      <li><a href="context.html"><span class="n">5</span>按上文选词和联想</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>自己的词和快捷短语</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>符号、表情和标点</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>按键和外观</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>语音输入和候选翻译</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>高级模型</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>插件和让 AI 调设置</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>换电脑、隐私和常见问题</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">本教程按 Windows 版 1.9.6 编写。1.9.6 发布前，部分功能和界面与现在能下载的版本不同。</p>
+<article>
+<h1>选择输入方式</h1>
+
+<p>全拼按读音打字，双拼通常用两个键打一个音节，五笔按字形打。可以同时启用几种，随时切换。</p>
+<p>想查某一种方式的选项，打开<a href="input-methods-details.html">语言和输入方式详解</a>，可按名字跳到 14 种方式各自的设置页。</p>
+<h2 id="s1">先选常用的几种</h2>
+<p>右键任务栏的“中/英”图标，点“设置…”，打开<strong>语言与输入</strong>。在<strong>简体中文</strong>下勾选要用的方式，用圆点选定当前方式。拖动行首的小点可以调整顺序。改完点<strong>应用</strong>。默认按 <code>Ctrl + 空格</code> 轮换。只有一种时，这个键不会切换。</p>
+<p><a class="shot" href="img/zh/03-input-methods-1.webp"><img src="img/zh/03-input-methods-1.webp" alt="方框决定哪些方式参与切换，圆点标出当前的全拼" width="1046" height="326" loading="lazy"></a></p>
+<p>用<strong>全拼</strong>可以直接打 <code>nihao</code> 选“你好”。切到<strong>英文</strong>后，想要拼写纠错和单词补全就选<strong>打单词</strong>，只想原样输入就选<strong>只打字母</strong>。</p>
+<h2 id="s2">用小鹤双拼打“你好”</h2>
+<p>点<strong>双拼</strong>这一行，默认的<strong>双拼方案</strong>是<strong>小鹤双拼</strong>。有自己的方案包可以点旁边的<strong>导入…</strong>，选好后点<strong>应用</strong>。键位图上，<code>C</code> 键对应韵母 <code>ao</code>。所以“你”打 <code>ni</code>，“好”打 <code>hc</code>，连起来打 <code>nihc</code> 就能选“你好”。</p>
+<p><a class="shot" href="img/zh/03-input-methods-2.webp"><img src="img/zh/03-input-methods-2.webp" alt="小鹤双拼键位图，C 键下方标有 ao" width="1046" height="582" loading="lazy"></a></p>
+<h2 id="s3">用简体五笔打整句</h2>
+<p>平时用<strong>五笔 86</strong>，满四码且只有一个候选时，默认会自动上屏。想把几个词一起选，点<strong>五笔 86</strong>，打开默认关闭的<strong>整句输入</strong>，点<strong>应用</strong>。这时<strong>满码唯一自动上屏</strong>等选项会暂时停用，关掉整句输入就会恢复。</p>
+<p><a class="shot" href="img/zh/03-input-methods-3.webp"><img src="img/zh/03-input-methods-3.webp" alt="在码长与上屏中开启整句输入" width="1046" height="122" loading="lazy"></a></p>
+<p>切到五笔，连续打 <code>yijgfhruwget</code>，中间不用按空格。知意按四码分组，看到“就是直接使用”后按 <code>空格</code>。不会拆字时，可先按反引号键 <code>`</code>，临时用拼音查字。</p>
+<p><a class="shot" href="img/zh/03-input-methods-4.webp"><img src="img/zh/03-input-methods-4.webp" alt="五笔把十二个字母分成三组，首选为“就是直接使用”" width="690" height="181" loading="lazy"></a></p>
+<h2 id="s4">导入码表</h2>
+<p>在输入方式列表下方点<strong>导入码表…</strong>，选文件，核对预览和名称后点<strong>导入</strong>。简体码表导入后，用 <code>Ctrl + 空格</code> 切到它。</p>
+<h2 id="s5">启用繁体</h2>
+<p>在<strong>语言与输入</strong>里安装繁体输入包。需要下载时，核对页面上的大小，点<strong>下载并安装</strong>。离线时点<strong>从文件导入…</strong>，选与版本匹配的 ZIP。勾选<strong>繁体中文</strong>和需要的拼音、双拼、注音、粤拼、仓颉、速成或行列等方式，点<strong>应用</strong>。点<strong>繁体中文</strong>这一行还能换台湾或香港字形。</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="typing.html"><span>上一篇</span>基本打字</a><a class="next" href="input-methods-details.html"><span>下一篇</span>语言和输入方式详解</a></nav>
+</main>
+</div>
+<script src="../js/guide.js"></script>
+</body>
+</html>

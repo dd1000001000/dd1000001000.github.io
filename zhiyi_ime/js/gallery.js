@@ -16,6 +16,7 @@
     pictures.forEach(function (el, i) { el.alt = en ? el.dataset.enAlt : zhAlt[i]; });
     labelled.forEach(function (el, i) { el.setAttribute('aria-label', en ? el.dataset.enLabel : zhLabel[i]); });
     reels.forEach(function (r) { r.nameThumbs(); });
+    document.querySelector('[data-guide]').setAttribute('href', en ? '../guide/en/' : '../guide/');
     document.querySelectorAll('.lang button').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
     });

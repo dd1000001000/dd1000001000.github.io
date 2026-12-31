@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice input and candidate translations · Zhiyi IME</title>
+<meta name="description" content="Voice input turns speech into text. Candidate translations show meanings as you type and let you insert the translation itself. Both features are off ">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/voice-translation.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/voice-translation.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../voice-translation.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="voice-translation.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html" aria-current="page"><span class="n">9</span>Voice input and candidate translations</a><ul><li><a href="#s1">Choose a voice model</a></li><li><a href="#s2">Set a shortcut and dictate a sentence</a></li><li><a href="#s3">Show English translations for Chinese candidates</a></li></ul></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Voice input and candidate translations</h1>
+
+<p>Voice input turns speech into text. Candidate translations show meanings as you type and let you insert the translation itself. Both features are off by default.</p>
+<h2 id="s1">Choose a voice model</h2>
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar, choose <strong>Settings…</strong> and open <strong>Voice input</strong>. Under <strong>Built-in voice models</strong>, download one of the following.</p>
+<ul>
+<li><strong>SenseVoice-Small</strong> is about 240 MB. Text appears after you finish speaking.</li>
+<li><strong>Qwen3-ASR-0.6B</strong> is about 680 MB and runs on the CPU. It supports <strong>Show the text in the input box while you speak</strong>.</li>
+</ul>
+<p><a class="shot" href="../img/en/09-voice-translation-1.webp"><img src="../img/en/09-voice-translation-1.webp" alt="The two built-in voice models and their Download buttons before installation" width="1248" height="578" loading="lazy"></a></p>
+<p>Downloading a model does not automatically switch to it. If you have both installed, click <strong>Use this</strong> beside the one you want.</p>
+<h2 id="s2">Set a shortcut and dictate a sentence</h2>
+<ol>
+<li>Enable the switch labeled <strong>Turn on voice input</strong>. Click the box beside <strong>Shortcut</strong> and press an unused key such as <code>F9</code>. No key is assigned initially.</li>
+<li>Choose <strong>Press twice</strong> and click <strong>Apply</strong>. In a text field, press <code>F9</code> once to start speaking and again to finish. If you choose <strong>Hold</strong>, keep the key down while speaking and release it to stop.</li>
+</ol>
+<p><a class="shot" href="../img/en/09-voice-translation-2.webp"><img src="../img/en/09-voice-translation-2.webp" alt="The voice input switch and shortcut are on the same card. This example shows the initial state before downloading a model or assigning a key" width="1239" height="398" loading="lazy"></a></p>
+<p>When the text is underlined, press <code>Enter</code> to accept it. To discard it, press <code>Esc</code> or <code>Backspace</code>. If dictation ends automatically after about two seconds of silence, the text goes straight into the document.</p>
+<p>The built-in models recognize speech on your computer. To filter out other voices, find <strong>Only my own voice</strong>, download the speaker model (about 115 MB), record a sample of your voice and turn on <strong>Type only what I say</strong>. If the shortcut does nothing, check your microphone permissions.</p>
+<h2 id="s3">Show English translations for Chinese candidates</h2>
+<p>Open <strong>Learning</strong>. Under <strong>Candidate translations</strong>, set <strong>Chinese candidates</strong> to <strong>English</strong> and click <strong>Apply</strong>. Zhiyi includes the Chinese-to-English and English-to-Chinese packs. Download any grayed-out language you need under <strong>Language packs</strong>.</p>
+<p><a class="shot" href="../img/en/09-voice-translation-3.webp"><img src="../img/en/09-voice-translation-3.webp" alt="English is selected for Chinese candidates and the preview shows English meanings below the words" width="1248" height="783" loading="lazy"></a></p>
+<p>In Full pinyin, type <code>shouji</code>. Translations appear below each word in a horizontal list and to its right in a vertical list. Here, 手机 shows <code>n. mobile phone</code> and 收集 shows <code>v. collect</code>.</p>
+<p><a class="shot" href="../img/en/09-voice-translation-4.webp"><img src="../img/en/09-voice-translation-4.webp" alt="Candidate 5 is 收集, translated as collect" width="910" height="210" loading="lazy"></a></p>
+<p>In this example, <code>5</code> inserts 收集 and <code>Ctrl + 5</code> inserts <code>collect</code>. To reverse the two shortcuts, turn on <strong>Number keys type the translation (Ctrl+number types the candidate)</strong> and click <strong>Apply</strong>.</p>
+<p>For words missing from the language packs, download the <strong>Built-in translation model</strong> (about 360 MB), turn on <strong>Translation</strong> and click <strong>Apply</strong>.</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="keys-skins.html"><span>Previous</span>Shortcuts and appearance</a><a class="next" href="advanced-model.html"><span>Next</span>The advanced model</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

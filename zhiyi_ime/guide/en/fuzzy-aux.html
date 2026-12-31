@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuzzy pinyin, typos and auxiliary codes · Zhiyi IME</title>
+<meta name="description" content="If you often mix up sounds like z and zh , you can ask Zhiyi to look for both. If you mistype a letter, check the suggestions before starting over. Wh">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/fuzzy-aux.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/fuzzy-aux.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../fuzzy-aux.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="fuzzy-aux.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html" aria-current="page"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a><ul><li><a href="#s1">Look up z and zh together</a></li><li><a href="#s2">Recover from a typo</a></li><li><a href="#s3">Narrow the list using parts of a character</a></li></ul></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Fuzzy pinyin, typos and auxiliary codes</h1>
+
+<p>If you often mix up sounds like <code>z</code> and <code>zh</code>, you can ask Zhiyi to look for both. If you mistype a letter, check the suggestions before starting over. When many characters sound alike, add a clue about the character’s shape.</p>
+<h2 id="s1">Look up z and zh together</h2>
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar and choose <strong>Settings…</strong>. Open <strong>Languages &amp; input</strong> and click <strong>Full pinyin</strong> under <strong>Simplified Chinese</strong>. Shuangpin has its own copy of these settings.</p>
+<ol>
+<li>Find <strong>Fuzzy pinyin</strong>. <strong>Enable fuzzy pinyin</strong> is on by default, with no pairs selected.</li>
+<li>Under <strong>Initials</strong>, check <code>z = zh</code> and click <strong>Apply</strong>. Start with just the pair you mix up most often. Other sounds will stay distinct.</li>
+</ol>
+<p><a class="shot" href="../img/en/04-fuzzy-aux-1.webp"><img src="../img/en/04-fuzzy-aux-1.webp" alt="The z = zh pair is checked under Initials" width="1221" height="415" loading="lazy"></a></p>
+<p>Now type <code>zongguo</code>. Look for 中国 (“China”) among the candidates. The spelling beside it, <code>zhong guo</code>, shows the standard pronunciation. To distinguish the two initials again, uncheck that pair and click <strong>Apply</strong>. If you use several pairs together, click <strong>Save as preset</strong> to reuse them later.</p>
+<p><a class="shot" href="../img/en/04-fuzzy-aux-2.webp"><img src="../img/en/04-fuzzy-aux-2.webp" alt="Typing zongguo brings up 中国 with its standard spelling" width="1103" height="181" loading="lazy"></a></p>
+<h2 id="s2">Recover from a typo</h2>
+<p>Full pinyin automatically tries to correct typos. It needs no extra model and has no separate switch. For instance, if you type <code>yinweo</code> instead of <code>yinwei</code>, you may still see 因为 (“because”). Correction starts at three letters. If the word is missing, use <code>Backspace</code> to fix the spelling.</p>
+<p><a class="shot" href="../img/en/04-fuzzy-aux-3.webp"><img src="../img/en/04-fuzzy-aux-3.webp" alt="Even with o as the last letter, 因为 is the first candidate" width="976" height="181" loading="lazy"></a></p>
+<h2 id="s3">Narrow the list using parts of a character</h2>
+<p>On the same page, turn on <strong>Pick characters by auxiliary code</strong>. It is off by default. Under <strong>Shape code</strong>, keep the default <strong>Part initials (Sogou style)</strong> and leave the <strong>Lead key</strong> set to the backtick. Click <strong>Apply</strong>.</p>
+<p>Type <code>shijian</code>, press the backtick key <code>`</code> and type <code>mr</code>. The complete sequence is <code>shijian`mr</code>. By default, Zhiyi checks the last character. In 时间 (“time”), 间 contains 门 (<code>men</code>, “gate”) and 日 (<code>ri</code>, “sun”). Their initials give you <code>m</code> and <code>r</code>.</p>
+<p><a class="shot" href="../img/en/04-fuzzy-aux-4.webp"><img src="../img/en/04-fuzzy-aux-4.webp" alt="The mr hint beside 时间 comes from 门 and 日 in the last character" width="1212" height="181" loading="lazy"></a></p>
+<p>The same trick works for a single character. Try <code>zhang`gc</code> for 张 (弓 and 长) or <code>zhang`lz</code> for 章 (立 and 早). If every candidate turns gray, nothing matches the code. Press <code>Backspace</code> to remove the extra letters and choose again.</p>
+<p>To learn the codes as you type, turn on <strong>Show the code after single-character candidates</strong>. To filter by another character, set <strong>Which character</strong> to <strong>Any character of the word</strong>. With Shuangpin, <strong>Direct aux codes</strong> lets you add a code without pressing the lead key first. Click <strong>Apply</strong> when you finish.</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="input-methods-details.html"><span>Previous</span>Languages and input methods in detail</a><a class="next" href="context.html"><span>Next</span>Use context and next-word suggestions</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

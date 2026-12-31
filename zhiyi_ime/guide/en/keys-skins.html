@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortcuts and appearance · Zhiyi IME</title>
+<meta name="description" content="Right-click the 中 or 英 icon on the taskbar and choose Settings… . Use Keys for shortcuts and Skins for the look and layout of the candidate box.">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/keys-skins.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/keys-skins.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../keys-skins.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="keys-skins.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html" aria-current="page"><span class="n">8</span>Shortcuts and appearance</a><ul><li><a href="#s1">Set a shortcut for punctuation</a></li><li><a href="#s2">Change the candidate skin</a></li><li><a href="#s3">Adjust text size and layout</a></li></ul></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Shortcuts and appearance</h1>
+
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar and choose <strong>Settings…</strong>. Use <strong>Keys</strong> for shortcuts and <strong>Skins</strong> for the look and layout of the candidate box.</p>
+<h2 id="s1">Set a shortcut for punctuation</h2>
+<ol>
+<li>Open <strong>Keys</strong> and find <strong>Switch keys</strong>. On a new installation, <strong>Punctuation</strong> and <strong>Full/half width</strong> both show <strong>None</strong>.</li>
+<li>Click the box beside <strong>Punctuation</strong> and press the shortcut you want, such as <code>Ctrl + .</code>. If another action already uses that shortcut, choose a different one.</li>
+<li>Click <strong>Apply</strong>. Return to your document and try switching between Chinese and English punctuation. To remove the shortcut, right-click its box and click <strong>Apply</strong>.</li>
+</ol>
+<p><a class="shot" href="../img/en/08-keys-skins-1.webp"><img src="../img/en/08-keys-skins-1.webp" alt="The two shortcut boxes for punctuation and character width are unassigned" width="1239" height="198" loading="lazy"></a></p>
+<p>Use <strong>Candidate pages</strong> to change the previous and next page keys. To pick the second or third candidate quickly, set <strong>2nd and 3rd candidate</strong> to <strong>Left and right Shift</strong> and click <strong>Apply</strong>. While the list is open, tap left <code>Shift</code> for the second item or right <code>Shift</code> for the third. This option is off by default.</p>
+<p>Set your dictation shortcut in <strong>Voice input</strong>. For mixed typing and text correction, go to <strong>Playground</strong> and open <strong>Advanced model</strong>.</p>
+<h2 id="s2">Change the candidate skin</h2>
+<p>Open <strong>Skins</strong> and double-click <strong>Zhiyi Light</strong> or <strong>Zhiyi Dark</strong>. You can also select one and click <strong>Use</strong>. The change is immediate and lasts even if you click <strong>Cancel</strong>. To switch back, select your previous skin again.</p>
+<p><a class="shot" href="../img/en/08-keys-skins-2.webp"><img src="../img/en/08-keys-skins-2.webp" alt="The In use label marks Zhiyi Light as the active skin" width="1239" height="231" loading="lazy"></a></p>
+<p>To use a skin ZIP, click <strong>Import…</strong>, select the file and click <strong>Use</strong>. To switch skins with Windows, enable <strong>Follow Windows' light / dark mode</strong> and choose one skin for each mode. The settings window has its own theme under <strong>General</strong> → <strong>Settings window theme</strong>.</p>
+<h2 id="s3">Adjust text size and layout</h2>
+<p>Under <strong>Candidate box</strong>, choose a <strong>Font size</strong>. The default is <strong>Medium</strong>. The default <strong>Layout</strong> is <strong>Vertical</strong>. Choose <strong>Horizontal</strong> to put candidates side by side.</p>
+<p><a class="shot" href="../img/en/08-keys-skins-3.webp"><img src="../img/en/08-keys-skins-3.webp" alt="Horizontal is selected in the Layout row" width="1236" height="123" loading="lazy"></a></p>
+<p><strong>Candidates per page</strong> defaults to 7. You can choose from 3 to 10. Leave <strong>Down opens more candidates (horizontal layout)</strong> on and click <strong>Apply</strong>. Type <code>shi</code> and press <code>↓</code> to see more rows.</p>
+<p><a class="shot" href="../img/en/08-keys-skins-4.webp"><img src="../img/en/08-keys-skins-4.webp" alt="Down opens more candidates is on and Candidates per page is 7" width="1230" height="276" loading="lazy"></a></p>
+<p>To see which language you just switched to, go to <strong>General</strong>, turn on <strong>Show the current language below the caret after switching languages</strong> and click <strong>Apply</strong>. It is off by default. The label appears briefly when you switch languages. Clicking in a text field does not trigger it.</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="symbols.html"><span>Previous</span>Symbols, emoji and punctuation</a><a class="next" href="voice-translation.html"><span>Next</span>Voice input and candidate translations</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install, update or uninstall Zhiyi IME · Zhiyi IME</title>
+<meta name="description" content="Zhiyi IME 1.9.6 runs on 64-bit Windows 10 and 11. Installation requires administrator approval. You can start typing Simplified Chinese with pinyin as">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/install.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/install.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../install.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="install.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html" aria-current="page"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a><ul><li><a href="#s1">Install for the first time</a></li><li><a href="#s2">Check for updates</a></li><li><a href="#s3">Install a package offline</a></li><li><a href="#s4">Keep your words when you uninstall</a></li></ul></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Install, update or uninstall Zhiyi IME</h1>
+
+<p>Zhiyi IME 1.9.6 runs on 64-bit Windows 10 and 11. Installation requires administrator approval. You can start typing Simplified Chinese with pinyin as soon as setup finishes. The installer includes everything you need for that.</p>
+<h2 id="s1">Install for the first time</h2>
+<ol>
+<li>Find the Windows installer for 1.9.6 on <a rel="noopener" href="https://github.com/dd1000001000/zhiyi_ime/releases">GitHub Releases</a>. Its name ends in <code>-setup.exe</code>. You can also find it under <code>installers/windows/</code> on <a rel="noopener" href="https://www.modelscope.cn/models/dd1000001000/zhiyi_packages/files">ModelScope</a>.</li>
+<li>Run the installer, choose the interface language and read the license agreement. The default folder is <code>C:\Program Files\ZhiyiIME</code>.</li>
+<li>On <strong>Choose languages and input methods</strong>, select at least one language and one input method. For example, select <strong>Full pinyin</strong> under <strong>Simplified Chinese</strong>. You can keep the defaults on <strong>Quick setup</strong>.</li>
+<li>Review the <strong>User experience improvement program</strong>. Participation and input collection are both off by default. <strong>Keep Profile statistics</strong> is on by default and records counts only.</li>
+<li>Reopen the app you want to type in. Press <code>Win + Space</code>, choose <strong>Zhiyi IME</strong> and try <a href="typing.html">Typing basics</a>.</li>
+</ol>
+<h2 id="s2">Check for updates</h2>
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar and choose <strong>Settings…</strong>. Open <strong>Updates</strong> and click <strong>Check now</strong>. Update notifications are on by default. If a newer version is available, save your work and click <strong>Update now</strong>. Reopen the apps you were using after the update.</p>
+<p><a class="shot" href="../img/en/01-install-1.webp"><img src="../img/en/01-install-1.webp" alt="The Updates page shows the installed preview version and the Check now button on the right" width="1248" height="378" loading="lazy"></a></p>
+<h2 id="s3">Install a package offline</h2>
+<p>On a computer with internet access, download the ZIP you need from <a rel="noopener" href="https://www.modelscope.cn/models/dd1000001000/zhiyi_packages/files">ModelScope</a>. Copy the ZIP to the offline computer and leave it zipped.</p>
+<p>For a voice model, open <strong>Voice input</strong> and click <strong>Import from file…</strong> under <strong>Built-in voice models</strong>. Import translation language packs and the translation model on the <strong>Learning</strong> page. Import the advanced model in <strong>Playground</strong>.</p>
+<p><a class="shot" href="../img/en/01-install-2.webp"><img src="../img/en/01-install-2.webp" alt="The offline packages link and the Import from file button" width="1239" height="90" loading="lazy"></a></p>
+<h2 id="s4">Keep your words when you uninstall</h2>
+<p><a href="backup-faq.html">Export a backup</a> first. In Windows Settings, find Zhiyi IME in the list of installed apps and choose <strong>Uninstall</strong>. To keep your preferences and dictionaries, leave <strong>Delete my settings and dictionary data</strong> unchecked. Uninstalling still removes the translation and advanced models. Sign out of Windows and back in, or restart the computer.</p>
+</article>
+<nav class="guide-turns"><a class="next" href="typing.html"><span>Next</span>Typing basics</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

@@ -16,6 +16,12 @@ python -m http.server 8765 --bind 127.0.0.1
 
 然后打开 http://127.0.0.1:8765/zhiyi_ime/ 。加 `?lang=en` 或 `?lang=zh` 可以指定语言。
 
+## 使用教程
+
+`zhiyi_ime/guide/`（中文）和 `guide/en/`（英文）是生成的，不要手改。稿子和截图在主仓库本地的 `dev/tutorial/`，改完后跑
+`python dev\tutorial\tools\build_site.py`（需要 markdown-it-py 和 Pillow）。样式在 `css/guide.css`，搜索和语言切换在 `js/guide.js`。
+文章顶部的“按 Windows 版 1.9.6 编写”提示由脚本里的 `UNRELEASED` 控制，1.9.6 发布后改为 `None` 再生成一次。
+
 ## 发新版本时
 
 下载按钮直接指向安装包，文件名带版本号。发版后把 `zhiyi_ime/index.html` 和 `zhiyi_ime/js/site.js` 里的旧版本号（例如 `1.8.3`）

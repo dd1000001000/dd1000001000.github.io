@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The advanced model · Zhiyi IME</title>
+<meta name="description" content="Mixed typing turns a line of pinyin, English and numbers into a sentence. Correct text checks text you’ve already written. The built-in advanced model">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/advanced-model.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/advanced-model.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../advanced-model.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="advanced-model.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html"><span class="n">2</span>Typing basics</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html" aria-current="page"><span class="n">10</span>The advanced model</a><ul><li><a href="#s1">Check the download size first</a></li><li><a href="#s2">Turn a line of pinyin and English into a sentence</a></li><li><a href="#s3">Check for wrong characters</a></li><li><a href="#s4">Use the other three features</a></li></ul></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>The advanced model</h1>
+
+<p><strong>Mixed typing</strong> turns a line of pinyin, English and numbers into a sentence. <strong>Correct text</strong> checks text you’ve already written. The built-in advanced model runs on your computer and is off by default.</p>
+<h2 id="s1">Check the download size first</h2>
+<p>Right-click the <strong>中</strong> or <strong>英</strong> icon on the taskbar and choose <strong>Settings…</strong>. Open <strong>Playground</strong>, turn on <strong>Advanced model</strong> and click the arrow on the right to open its settings. Turning on the main switch alone starts no download.</p>
+<p><a class="shot" href="../img/en/10-advanced-model-1.webp"><img src="../img/en/10-advanced-model-1.webp" alt="The Advanced model card in Playground, showing its arrow and main switch in the initial off position" width="1248" height="141" loading="lazy"></a></p>
+<p>The default 0.5B model requires a download of about 710 MB plus about 37 MB per feature. The 1.7B model takes about 1.5 GB plus about 71 MB per feature. You can select the CPU if you don’t have a suitable dedicated graphics card.</p>
+<p>All five features are off by default. <strong>Turning on an individual feature starts any required downloads immediately</strong>, even before you click <strong>Apply</strong>.</p>
+<h2 id="s2">Turn a line of pinyin and English into a sentence</h2>
+<ol>
+<li>
+<p>Enable <strong>Mixed typing</strong>, wait for the model to be ready and click <strong>Apply</strong>. In a text field, press <code>Ctrl + Alt + M</code> to enter mixed typing.</p>
+</li>
+<li>
+<p>Type <code>3dian kaihui, ba PPT fagei wo</code>. Keep the spaces and the capital letters.</p>
+<p><a class="shot" href="../img/en/10-advanced-model-2.webp"><img src="../img/en/10-advanced-model-2.webp" alt="The original line contains the number 3, pinyin, spaces and PPT" width="581" height="259" loading="lazy"></a></p>
+<p>The hint bar in this screenshot is in Chinese. With the English interface it reads <strong>Convert</strong>.</p>
+</li>
+<li>
+<p>Press <code>Tab</code> to convert. The example reads 3点开会，把PPT发给我 (“Meeting at 3. Send me the slides.”). <strong>Space between Chinese and English</strong> was off for this screenshot. With the default setting, Zhiyi adds spaces around PPT.</p>
+<p><a class="shot" href="../img/en/10-advanced-model-3.webp"><img src="../img/en/10-advanced-model-3.webp" alt="The converted sentence reads 3点开会，把PPT发给我" width="581" height="280" loading="lazy"></a></p>
+<p>The hint bar in this screenshot is in Chinese. With the English interface it reads <strong>Insert</strong>, <strong>Change word</strong> and <strong>Fix letters</strong>.</p>
+</li>
+<li>
+<p>To replace a word, move to it with <code>←</code> and press <code>↓</code> to choose an alternative. To change the spelling, press <code>↑</code>, edit the letters and press <code>Tab</code> again.</p>
+</li>
+<li>
+<p>Review the sentence and press <code>Space</code> or <code>Enter</code> to insert it. Press <code>Ctrl + Alt + M</code> again to leave mixed typing. Tapping <code>Shift</code> cannot enter or leave this mode.</p>
+</li>
+</ol>
+<h2 id="s3">Check for wrong characters</h2>
+<p>Turn on <strong>Correct text</strong> and click <strong>Apply</strong>. Select some text and press <code>Ctrl + Alt + G</code>. In the example, Zhiyi suggests changing 我门 to 我们 (“we”). It leaves 在 unchanged. If you mean “meet again tomorrow,” you still need to change 在 to 再 in 明天再开会.</p>
+<p><a class="shot" href="../img/en/10-advanced-model-4.webp"><img src="../img/en/10-advanced-model-4.webp" alt="The correction marks 门 for replacement by 们 and leaves 在 unchanged" width="502" height="226" loading="lazy"></a></p>
+<p>The hint bar in this screenshot is in Chinese. With the English interface it reads <strong>Replace</strong>, <strong>Skip</strong> and <strong>Close</strong>.</p>
+<p>Press the number beside a change to skip it or include it again. Press <code>Enter</code> to replace the selection or <code>Esc</code> to cancel. Replacing rich text in a browser may remove its formatting.</p>
+<h2 id="s4">Use the other three features</h2>
+<ul>
+<li><strong>Memory</strong> lets the model refer to information you add. <strong>Automatic notes</strong> defaults to read-only. Manual additions and deletions take effect immediately. Memories are stored without encryption.</li>
+<li>For <strong>Advanced word choice</strong>, first enable <strong>Pick words by context</strong> in <strong>General</strong>.</li>
+<li>For <strong>Advanced next words</strong>, first enable <strong>Show next words after a word</strong>. Advanced next-word suggestions work only in Chinese.</li>
+</ul>
+</article>
+<nav class="guide-turns"><a class="prev" href="voice-translation.html"><span>Previous</span>Voice input and candidate translations</a><a class="next" href="plugins-mcp.html"><span>Next</span>Model plugins and AI settings with MCP</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>换电脑、隐私和常见问题 · 知意输入法</title>
+<meta name="description" content="换电脑时，用 词库 里的完整备份带走设置、学到的词、自定义词表、跟词、快捷短语和皮肤。只导出一份词表会漏掉跟词和位置。">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/backup-faq.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/backup-faq.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/guide.css">
+<script src="../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../"><img src="../img/logo-64.png" alt="" width="28" height="28"><span>知意输入法</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../">主页</a>
+    <a class="navlink active" href="./">使用教程</a>
+    <a class="navlink" href="../skins/">皮肤画廊</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="backup-faq.html" aria-pressed="true">中</button>
+      <button type="button" data-lang="en" data-href="en/backup-faq.html" aria-pressed="false">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../#download">下载输入法</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="搜索教程：设置名、功能、按键" aria-label="搜索教程：设置名、功能、按键" data-none="没有找到" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>目录</summary>
+    <nav aria-label="教程目录"><ul>
+      <li><a href="install.html"><span class="n">1</span>安装、更新和卸载</a></li>
+      <li><a href="typing.html"><span class="n">2</span>基本打字</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>选择输入方式</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">语言和输入方式详解</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>模糊音、纠错和辅助码</a></li>
+      <li><a href="context.html"><span class="n">5</span>按上文选词和联想</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>自己的词和快捷短语</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>符号、表情和标点</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>按键和外观</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>语音输入和候选翻译</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>高级模型</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>插件和让 AI 调设置</a></li>
+      <li><a href="backup-faq.html" aria-current="page"><span class="n">12</span>换电脑、隐私和常见问题</a><ul><li><a href="#s1">在旧电脑导出</a></li><li><a href="#s2">在新电脑导入</a></li><li><a href="#s3">看看记录了什么</a></li><li><a href="#s4">常见问题</a></li></ul></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">本教程按 Windows 版 1.9.6 编写。1.9.6 发布前，部分功能和界面与现在能下载的版本不同。</p>
+<article>
+<h1>换电脑、隐私和常见问题</h1>
+
+<p>换电脑时，用<strong>词库</strong>里的完整备份带走设置、学到的词、自定义词表、跟词、快捷短语和皮肤。只导出一份词表会漏掉跟词和位置。</p>
+<h2 id="s1">在旧电脑导出</h2>
+<p>右键任务栏的“中/英”图标，点“设置…”。打开<strong>词库</strong>，找到“换电脑”这一栏，点<strong>导出…</strong>，选一个文件夹。把生成的 <code>.zhiyi-backup</code> 文件复制到新电脑。</p>
+<p><a class="shot" href="img/zh/12-backup-faq-1.webp"><img src="img/zh/12-backup-faq-1.webp" alt="换电脑一栏右侧，左边导出，右边导入" width="1046" height="209" loading="lazy"></a></p>
+<p>备份没有加密，里面可能有记忆、声音样本和用过的词。请放在自己能控制的地方，别当作问题附件发出去。</p>
+<h2 id="s2">在新电脑导入</h2>
+<p>导入会覆盖新电脑的设置，无法撤销。词库和跟词会合并。同一原词已有跟词时，保留本机那组。</p>
+<ol>
+<li>在新电脑装好同版或更新的知意。打开<strong>词库</strong>，点<strong>导入…</strong>，选旧电脑的备份。</li>
+<li>确认要继续时再点<strong>先备份</strong>。选好文件夹后，知意会先备份本机，接着就会导入。只想保存本机数据，请用<strong>导出…</strong>。</li>
+<li>导入后试试常用词和短语。需要的模型、插件、语言包和繁体输入包要另装。各个软件记住的中英文状态不会一起搬过来。</li>
+</ol>
+<h2 id="s3">看看记录了什么</h2>
+<p><strong>隐私</strong>里的<strong>加入用户体验改进计划</strong>和<strong>允许收集您的输入信息</strong>默认都关闭。<strong>记录个人主页统计</strong>默认开启，只记数字。可到<strong>个人主页</strong>按时间看打字量。这些隐私开关不会随备份迁移。</p>
+<p><a class="shot" href="img/zh/12-backup-faq-2.webp"><img src="img/zh/12-backup-faq-2.webp" alt="体验改进的两个开关与个人主页统计可以分开控制" width="1046" height="451" loading="lazy"></a></p>
+<p><strong>诊断日志</strong>默认关闭，打开后会记录部分按键和编码。发日志前先检查内容。内置模型在本机运行，使用插件或连接 AI 前请先看<a href="plugins-mcp.html">插件说明</a>。</p>
+<h2 id="s4">常见问题</h2>
+<ul>
+<li>找不到知意？注销后重新登录，仍没有就到 Windows 的语言选项里添加键盘。</li>
+<li>只有一个程序打不了字，或更新后界面没变？把那个程序完全退出再打开。</li>
+<li>设置窗口打不开？按提示安装 Microsoft Edge WebView2 运行时。</li>
+<li>按 <code>Shift</code> 没反应？看看是否只勾选了一种语言。处于混输时，先按 <code>Ctrl + Alt + M</code> 退出。</li>
+<li>看不到译文？先<a href="voice-translation.html">选择目标语言</a>，再点<strong>应用</strong>。</li>
+</ul>
+</article>
+<nav class="guide-turns"><a class="prev" href="plugins-mcp.html"><span>上一篇</span>插件和让 AI 调设置</a></nav>
+</main>
+</div>
+<script src="../js/guide.js"></script>
+</body>
+</html>

@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>语言和输入方式详解 · 知意输入法</title>
+<meta name="description" content="右键任务栏的知意图标（ 中 、 英 或 繁 ），点 设置… → 语言与输入 。想参加切换，勾方框。想指定用哪一种，点圆点。想改打字习惯，点名字或行尾的 › 。">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/input-methods-details.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/input-methods-details.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/guide.css">
+<script src="../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../"><img src="../img/logo-64.png" alt="" width="28" height="28"><span>知意输入法</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../">主页</a>
+    <a class="navlink active" href="./">使用教程</a>
+    <a class="navlink" href="../skins/">皮肤画廊</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="input-methods-details.html" aria-pressed="true">中</button>
+      <button type="button" data-lang="en" data-href="en/input-methods-details.html" aria-pressed="false">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../#download">下载输入法</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="搜索教程：设置名、功能、按键" aria-label="搜索教程：设置名、功能、按键" data-none="没有找到" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>目录</summary>
+    <nav aria-label="教程目录"><ul>
+      <li><a href="install.html"><span class="n">1</span>安装、更新和卸载</a></li>
+      <li><a href="typing.html"><span class="n">2</span>基本打字</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>选择输入方式</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html" aria-current="page">语言和输入方式详解</a><ul><li><a href="#s1">先看懂方框、圆点和橙色提示</a></li><li><a href="#s4">简体中文</a></li><li><a href="#s8">英文</a></li><li><a href="#s11">繁体中文</a></li><li><a href="#s23">五笔、仓颉、速成、行列和导入码表的共同设置</a></li><li><a href="#s27">导入自己的码表</a></li><li><a href="#s28">复制设置和恢复默认</a></li><li><a href="#s29">常见问题</a></li></ul></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>模糊音、纠错和辅助码</a></li>
+      <li><a href="context.html"><span class="n">5</span>按上文选词和联想</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>自己的词和快捷短语</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>符号、表情和标点</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>按键和外观</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>语音输入和候选翻译</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>高级模型</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>插件和让 AI 调设置</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>换电脑、隐私和常见问题</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">本教程按 Windows 版 1.9.6 编写。1.9.6 发布前，部分功能和界面与现在能下载的版本不同。</p>
+<article>
+<h1>语言和输入方式详解</h1>
+<p><a id="ime-guide"></a></p>
+
+<p>右键任务栏的知意图标（<strong>中</strong>、<strong>英</strong>或<strong>繁</strong>），点<strong>设置… → 语言与输入</strong>。想参加切换，勾方框。想指定用哪一种，点圆点。想改打字习惯，点名字或行尾的 <strong>›</strong>。</p>
+<p><strong>点下表里的名字，直接查看对应设置。</strong></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>语言</th>
+<th>输入方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#ime-hans">简体</a></td>
+<td><a href="#ime-full">全拼</a> · <a href="#ime-wubi">五笔 86</a> · <a href="#ime-shuangpin">双拼</a></td>
+</tr>
+<tr>
+<td><a href="#ime-en">英文</a></td>
+<td><a href="#ime-words">打单词</a> · <a href="#ime-letters">只打字母</a></td>
+</tr>
+<tr>
+<td><a href="#ime-hant">繁体</a></td>
+<td><a href="#ime-tw-pinyin">拼音</a> · <a href="#ime-tw-double">双拼</a> · <a href="#ime-zhuyin">注音</a> · <a href="#ime-jyutping">粤拼</a></td>
+</tr>
+<tr>
+<td><a href="#ime-hant">繁体</a></td>
+<td><a href="#ime-tw-wubi">五笔 86（繁體）</a> · <a href="#ime-cj5">倉頡五代</a> · <a href="#ime-cj3">倉頡三代</a><br><a href="#ime-quick">速成</a> · <a href="#ime-array">行列 30</a></td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="#ime-switch">切换和记忆</a> · <a href="#ime-pinyin-settings">拼音选项</a> · <a href="#ime-tables">码表选项</a><br />
+<a href="#ime-import">导入码表</a> · <a href="#ime-copy">复制与恢复</a> · <a href="#ime-help">常见问题</a></p>
+<blockquote>
+<p>适用于 Windows 版知意输入法 1.9.6。图中有些选项为演示而打开，实际状态以你的设置为准。</p>
+</blockquote>
+<p><a id="ime-switch"></a></p>
+<h2 id="s1">先看懂方框、圆点和橙色提示</h2>
+<p>下图里，轻按 <code>Shift</code> 可以在简体和英文间切换。简体只用全拼，英文只打字母。繁体包已经装好，但<strong>繁体中文</strong>左边没打勾，所以切不到繁体。</p>
+<p><a class="shot" href="img/zh/input-methods/overview.webp"><img src="img/zh/input-methods/overview.webp" alt="语言和输入方式列表。简体只勾全拼，英文只勾只打字母，繁体已安装但不参与切换" width="1248" height="1526" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>点哪里</th>
+<th>会发生什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>语言前的方框</td>
+<td>决定 <code>Shift</code> 能切到哪些语言。至少保留一种。</td>
+</tr>
+<tr>
+<td>方式前的方框</td>
+<td>决定 <code>Ctrl + 空格</code> 在这个语言里轮换哪些方式。每种语言至少保留一种方式。</td>
+</tr>
+<tr>
+<td>方式名前的圆点</td>
+<td>指定这种语言要用的方式。<strong>正在用</strong>标出当前状态。按软件记忆时，圆点表示<strong>全局默认</strong>。</td>
+</tr>
+<tr>
+<td>名字或右侧的 <strong>›</strong></td>
+<td>进入设置。点语言名改标点和字形，点具体方式改它的打法。只打开页面不会切换。</td>
+</tr>
+<tr>
+<td>行首的小点</td>
+<td>按住拖动，改变轮换顺序。也可以把焦点移到把手上，按 <code>Alt + ↑</code> 或 <code>Alt + ↓</code>。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>为什么会有橙色提示？</strong> 只勾一种方式时，没有下一种可切换。知意会把切换键交给当前软件，软件可以照常处理这个快捷键。最后一个勾不能取消，想换掉它，先勾另一种。</p>
+<h3 id="s2">只在全拼和双拼之间切换</h3>
+<ol>
+<li>在<strong>简体中文</strong>下保留<strong>全拼</strong>，再勾选<strong>双拼</strong>。如果<strong>五笔 86</strong>也勾着，取消它。</li>
+<li>点<strong>双拼</strong>左边的圆点，点窗口底部的<strong>应用</strong>。</li>
+<li>回到文档，切到<strong>中</strong>。按 <code>Ctrl + 空格</code> 可在两种拼音方式间轮换。想换回全拼，也能在任务栏图标的右键菜单中直接选。</li>
+</ol>
+<p><a class="shot" href="img/zh/input-methods/choose-double.webp"><img src="img/zh/input-methods/choose-double.webp" alt="全拼和双拼参与轮换，双拼左边亮起圆点，五笔未勾选" width="1233" height="357" loading="lazy"></a></p>
+<p>在子页点左上角 <strong>‹</strong> 或按 <code>Alt + ←</code> 返回。光标不在文本框里时，也可以按 <code>Esc</code> 返回列表。<strong>应用</strong>保存并留在设置窗口，<strong>确定</strong>保存并关闭。普通设置未应用前可以点<strong>取消</strong>放弃。</p>
+<h3 id="s3">切换键和输入状态记忆</h3>
+<p>页面上方的<strong>切换</strong>显示实际绑定。默认轻按 <code>Shift</code> 换语言，<code>Ctrl + 空格</code> 换当前语言的输入方式。点<strong>改按键</strong>可以重新指定。进入或退出高级模型的混输模式，默认用 <code>Ctrl + Alt + M</code>。</p>
+<p><a class="shot" href="img/zh/input-methods/switch.webp"><img src="img/zh/input-methods/switch.webp" alt="切换卡片显示语言键、输入方式键、语言顺序和输入状态记忆" width="1248" height="365" loading="lazy"></a></p>
+<ul>
+<li><strong>全局共用</strong>是默认选项。在浏览器切到英文，回到编辑器也用英文。</li>
+<li><strong>按软件记忆</strong>适合在浏览器写中文、在编辑器打英文。选它并点<strong>应用</strong>，再分别到两个软件里切好一次。下次切回会恢复语言、输入方式、英文模式、混输语种、标点和全半角。同一软件的窗口和标签页共用记录。</li>
+<li>第一次使用某个软件时，从列表里<strong>第一个勾选且可用的语言</strong>开始，再用它的默认方式。要让新软件默认打开英文，把<strong>英文</strong>拖到第一位。已有记录的软件仍按原记录使用。</li>
+</ul>
+<p><a class="shot" href="img/zh/input-methods/per-app.webp"><img src="img/zh/input-methods/per-app.webp" alt="按软件记忆开启后，圆点旁的标签变成全局默认" width="1248" height="809" loading="lazy"></a></p>
+<p>切回<strong>全局共用</strong>会保留以前的记录。<strong>清除软件输入状态记录</strong>经确认就会清掉本机所有软件的选择。只想暂停记忆时，切回全局即可。</p>
+<p><a href="#ime-guide">回到方式索引</a></p>
+<p><a id="ime-hans"></a></p>
+<h2 id="s4">简体中文</h2>
+<p>点<strong>简体中文</strong>这个名字，可以改三种方式共用的中文标点。比如想让句号键打出英文句点，点<strong>标点 → 编辑…</strong>，找到 <code>.</code> 那一行，点<strong>中文半角</strong>一格，填入 <code>.</code>，按 <code>Enter</code>。在标点表里点<strong>确定</strong>，再点窗口底部的<strong>应用</strong>。</p>
+<p><a class="shot" href="img/zh/input-methods/hans-lang.webp"><img src="img/zh/input-methods/hans-lang.webp" alt="简体中文的语言设置只有标点，右侧是编辑按钮" width="1248" height="254" loading="lazy"></a></p>
+<p><strong>中文全角</strong>单独改。要让引号左右交替，填 <code>「 」</code>，中间留一个空格。点<strong>输入中途</strong>可以选先上屏候选，或把符号接在编码后。右键点格子可恢复这一格的默认值。</p>
+<p><a class="shot" href="img/zh/input-methods/punct.webp"><img src="img/zh/input-methods/punct.webp" alt="自定义标点表按按键排列，每行可以分开改半角、全角和输入中途的行为" width="1080" height="1320" loading="lazy"></a></p>
+<p><a id="ime-full"></a></p>
+<h3 id="s5">01　全拼</h3>
+<p>能按拼音打字就从这里开始。勾选<strong>全拼</strong>，点圆点并<strong>应用</strong>，切到简体中文，打 <code>nihao</code> 选“你好”。<strong>简拼</strong>已经包含在全拼里，想找“北京”可以试 <code>bj</code>，不用另开开关。</p>
+<p><a class="shot" href="img/zh/input-methods/hans-full-top.webp"><img src="img/zh/input-methods/hans-full-top.webp" alt="全拼页显示简拼说明和模糊音分组，总开关已开，但还没有勾选读音" width="1248" height="758" loading="lazy"></a></p>
+<p><a id="ime-pinyin-settings"></a></p>
+<h4>全拼、双拼和繁体拼音都有哪些选项</h4>
+<p>这几组设置在<strong>简体全拼、简体双拼、繁体拼音、繁体双拼</strong>里各有一份。要让两种方式用同样的设置，可以<a href="#ime-copy">从另一种方式复制</a>。</p>
+<p><strong>模糊音</strong>默认开着，最初没有勾选任何一组。先选自己常混淆的读音。例如勾 <code>z = zh</code> 后，打 <code>zongguo</code> 也可以找“中国”。只想改这一对就不用动其他组。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>位置</th>
+<th>可以怎么选</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>方案</strong></td>
+<td>选川渝、两湖、江浙沪、闽台或广东，再逐项调整。点<strong>保存为方案</strong>可留作下次使用。</td>
+</tr>
+<tr>
+<td><strong>声母</strong></td>
+<td><code>z/zh</code>、<code>c/ch</code>、<code>s/sh</code>、<code>n/l</code>、<code>l/r</code>、<code>f/h</code></td>
+</tr>
+<tr>
+<td><strong>韵母</strong></td>
+<td><code>an/ang</code>、<code>en/eng</code>、<code>in/ing</code>、<code>wang/huang</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><a class="shot" href="img/zh/04-fuzzy-aux-2.webp"><img src="img/zh/04-fuzzy-aux-2.webp" alt="勾选 z 和 zh 后，输入 zongguo，候选中有中国和正确读音" width="1103" height="181" loading="lazy"></a></p>
+<p><strong>辅助码选字</strong>默认关闭。想缩小同音字范围，打开后按下图设置，点<strong>应用</strong>。输入 <code>shijian</code>，按反引号键 <code>`</code>，再打 <code>mr</code>。“间”的部件是门和日，取首字母 <code>m</code>、<code>r</code>，就能找“时间”。</p>
+<p><a class="shot" href="img/zh/input-methods/auxiliary-codes.webp"><img src="img/zh/input-methods/auxiliary-codes.webp" alt="开启辅助码后可选形码方案、引导键、看哪个字和是否显示辅助码" width="1209" height="725" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>选项</th>
+<th>怎么用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>形码方案</strong></td>
+<td>默认用部件首字母。还可选五笔 86、笔画、我的码表，或点<strong>导入…</strong>，装一套自己的辅助码。</td>
+</tr>
+<tr>
+<td><strong>引导键</strong></td>
+<td>默认是反引号键，可以改用 <code>/</code>。在拼音后按这个键，接着打形码。</td>
+</tr>
+<tr>
+<td><strong>看哪个字</strong></td>
+<td>默认看<strong>最后一个字</strong>。不知道词里哪个字的码最方便时，选<strong>词里任意一个字</strong>。</td>
+</tr>
+<tr>
+<td><strong>单字候选后显示辅助码</strong></td>
+<td>默认关。打开后能边选字边看编码。</td>
+</tr>
+<tr>
+<td><strong>我的码表</strong></td>
+<td>点<strong>打开文件夹</strong>，按本页提示的文件名补码。每行一个字，例如 <code>张=gc</code>。单独使用“我的码表”方案时读的文件，和给内置方案补码用的文件不是同一个。</td>
+</tr>
+</tbody>
+</table></div>
+<p><a class="shot" href="img/zh/04-fuzzy-aux-4.webp"><img src="img/zh/04-fuzzy-aux-4.webp" alt="输入 shijian 并补上 mr 后，候选出现时间" width="1212" height="181" loading="lazy"></a></p>
+<p><strong>选字</strong>和<strong>中英混输</strong>两组控制候选操作，以及在拼音里夹英文的方式。</p>
+<p><a class="shot" href="img/zh/input-methods/hans-full-keys.webp"><img src="img/zh/input-methods/hans-full-keys.webp" alt="Tab 可以切换候选或锁定，Shift 加字母以及三个中英混输开关在下方" width="1248" height="681" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>选项</th>
+<th>默认和用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tab 键</strong></td>
+<td>默认<strong>切换候选</strong>。选<strong>锁定前面的字</strong>后，按 <code>Tab</code> 先定下高亮部分，暂不上屏。还没继续打字时再按，可从末尾逐字放开。</td>
+</tr>
+<tr>
+<td><strong>Shift+字母</strong></td>
+<td>默认<strong>开始打英文</strong>，会出英文候选。只想输入一个大写字母时，选<strong>直接打出大写字母</strong>。在还没开始打拼音时使用。</td>
+</tr>
+<tr>
+<td><strong>候选里出英文单词</strong></td>
+<td>默认开。输入像英文单词的字母时，英文也会出现在候选里。</td>
+</tr>
+<tr>
+<td><strong>中英混输（整句）</strong></td>
+<td>默认关。打开后，可以把英文单词的小写字母夹在连续拼音里打。无须另开高级模型的混输模式。</td>
+</tr>
+<tr>
+<td><strong>中英之间加空格</strong></td>
+<td>默认开。在英文单词和相邻汉字之间补空格。想紧挨着写就关掉。</td>
+</tr>
+</tbody>
+</table></div>
+<p><a id="ime-wubi"></a></p>
+<h3 id="s6">02　五笔 86</h3>
+<p>勾选<strong>简体中文 → 五笔 86</strong>，点圆点并<strong>应用</strong>。想一个字一个字地选，保持<strong>整句输入</strong>关闭。五笔 86 的<strong>最长码长</strong>固定为 4，<strong>简码优先</strong>固定开启。默认开着<strong>满码唯一自动上屏</strong>和<strong>满码后顶屏</strong>。</p>
+<p><a class="shot" href="img/zh/input-methods/hans-wubi-top.webp"><img src="img/zh/input-methods/hans-wubi-top.webp" alt="简体五笔 86 的整句输入默认关闭，最长码长固定为 4" width="1248" height="1104" loading="lazy"></a></p>
+<p><strong>连打几个词再一起确认</strong></p>
+<ol>
+<li>在<strong>码长与上屏</strong>中打开<strong>整句输入</strong>，点<strong>应用</strong>。自动上屏、两种顶屏和空码处理会暂时停用，关掉整句后恢复。</li>
+<li>回到文档，连续打 <code>yijgfhruwget</code>。每四码一组，组间不按空格。</li>
+<li>看到“就是直接使用”后，按 <code>空格</code> 一次上屏整句。中间各组要打满四码，末组可以是码表里已有的简码。</li>
+</ol>
+<p><a class="shot" href="img/zh/input-methods/wubi-sentence.webp"><img src="img/zh/input-methods/wubi-sentence.webp" alt="五笔开启整句输入后，下面几项暂时不能操作，原有的开关位置保留" width="1248" height="624" loading="lazy"></a></p>
+<p><a class="shot" href="img/zh/03-input-methods-4.webp"><img src="img/zh/03-input-methods-4.webp" alt="五笔打出 yijg fhru wget，首选是“就是直接使用”" width="690" height="181" loading="lazy"></a></p>
+<p>遇到不会拆的字，先看<a href="#ime-lookup">临时拼音和造词</a>。要改选字键、空码处理或只出单字，见<a href="#ime-tables">码表选项</a>。</p>
+<p><a id="ime-shuangpin"></a></p>
+<h3 id="s7">03　双拼</h3>
+<p>勾选<strong>简体中文 → 双拼</strong>后，点<strong>双拼</strong>这个名字。先看<strong>双拼方案</strong>，按自己学的键位选。默认是<strong>小鹤双拼</strong>，还可选微软、自然码、搜狗、智能ABC、首道。</p>
+<p><a class="shot" href="img/zh/input-methods/schemes.webp"><img src="img/zh/input-methods/schemes.webp" alt="展开双拼方案菜单，六套内置方案中小鹤双拼带勾" width="1245" height="530" loading="lazy"></a></p>
+<p>用小鹤双拼打“你好”时，先找键位图上的 <code>C</code> 键。小鹤双拼通常用两个键打一个音节。“你”打 <code>ni</code>，“好”的声母按 <code>h</code>，韵母 <code>ao</code> 在 <code>C</code> 键，所以“好”打 <code>hc</code>。连打 <code>nihc</code> 就能选“你好”。</p>
+<p><a class="shot" href="img/zh/input-methods/hans-shuangpin-top.webp"><img src="img/zh/input-methods/hans-shuangpin-top.webp" alt="小鹤双拼键盘下方还列出零声母、ü、例子和方案管理入口" width="1248" height="1235" loading="lazy"></a></p>
+<p>没有声母时看图下的<strong>零声母</strong>，例如小鹤的“啊”打 <code>aa</code>。要使用自己的方案，点<strong>双拼方案</strong>旁的<strong>导入…</strong>。<strong>全部方案…<strong>可以管理方案，<strong>查看所有码</strong>可查按键组合。改完点</strong>应用</strong>。</p>
+<p><strong>给双拼再加一两个形码字母</strong></p>
+<p>双拼也有<a href="#ime-pinyin-settings">模糊音、辅助码、Tab 键和中英混输</a>。下面四项是双拼特有的。先打开<strong>辅助码选字</strong>，选好相应的形码方案，再按需要打开<strong>直接辅助码</strong>。下图只打开了直接辅助码。</p>
+<p><a class="shot" href="img/zh/input-methods/direct.webp"><img src="img/zh/input-methods/direct.webp" alt="打开直接辅助码后，出现带辅码的词排第一、句中直接辅助码和聚拢键" width="1209" height="461" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>选项</th>
+<th>什么时候用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>直接辅助码</strong></td>
+<td>默认关。打开后，打完一个双拼音节，直接多打一个形码字母就能辅助选字，省去引导键。</td>
+</tr>
+<tr>
+<td><strong>带辅码的词排第一</strong></td>
+<td>默认关。希望优先看到按辅助码匹配的词时打开。它也包括句中用法，开启后下一个开关会隐藏。</td>
+</tr>
+<tr>
+<td><strong>句中直接辅助码</strong></td>
+<td>默认关。想给句子中间某个字加形码，又想保留通常的首选时，打开这一项。</td>
+</tr>
+<tr>
+<td><strong>聚拢键</strong></td>
+<td>两个形码字母打完后按它，缩小到同时匹配两码的字。默认 <code>/</code>，不能和<strong>引导键</strong>相同。选逗号时要注意：打满两个音节（四键）后按逗号是聚拢，不会打出标点。</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="#ime-guide">回到方式索引</a></p>
+<p><a id="ime-en"></a></p>
+<h2 id="s8">英文</h2>
+<p>想要单词候选和补全，选<strong>打单词</strong>。写代码、用终端，想直接输入字母，选<strong>只打字母</strong>。两种都勾上时，切到<strong>英</strong>以后按 <code>Ctrl + 空格</code> 轮换。</p>
+<p>点<strong>英文</strong>这一行可以单独改英文标点。默认符号键打出按键本身。点<strong>编辑…<strong>修改，确认后再点</strong>应用</strong>。两种英文方式共用这张表。</p>
+<p><a class="shot" href="img/zh/input-methods/en-lang.webp"><img src="img/zh/input-methods/en-lang.webp" alt="英文语言页只有标点设置，默认按键原样输入" width="1248" height="254" loading="lazy"></a></p>
+<p><a id="ime-words"></a></p>
+<h3 id="s9">04　打单词</h3>
+<p>输入开头几个字母，看候选里有没有想写的单词，按对应数字或用鼠标选。两个开关默认都开着。</p>
+<p><a class="shot" href="img/zh/input-methods/en-words.webp"><img src="img/zh/input-methods/en-words.webp" alt="打单词的两个开关是拼写纠错和自动添加空格" width="1248" height="428" loading="lazy"></a></p>
+<ul>
+<li><strong>拼写纠错</strong>把建议放进候选，由你决定是否采用。原来打的字母不会被自动改掉。</li>
+<li><strong>自动添加空格</strong>在用数字、鼠标或回车确认单词时，给词尾补一个空格。常打文件名、网址或连续标识符时，可以关掉。</li>
+</ul>
+<p><a id="ime-letters"></a></p>
+<h3 id="s10">05　只打字母</h3>
+<p>选它后，普通字母按键直接交给软件处理，不弹单词候选。点进去只会看到使用说明，没有独立开关。想要纠错或补全，返回列表选<strong>打单词</strong>。</p>
+<p><a class="shot" href="img/zh/input-methods/en-letters.webp"><img src="img/zh/input-methods/en-letters.webp" alt="只打字母页说明按键直接交给程序，没有额外设置" width="1248" height="254" loading="lazy"></a></p>
+<p>如果任务栏显示<strong>中</strong>，按 <code>Shift + 字母</code> 仍有英文候选，请到当前拼音或双拼的<strong>中英混输</strong>里，把 <strong>Shift+字母</strong>改成<strong>直接打出大写字母</strong>。英文页的选择不会替你改这一项。</p>
+<p><a href="#ime-guide">回到方式索引</a></p>
+<p><a id="ime-hant"></a></p>
+<h2 id="s11">繁体中文</h2>
+<h3 id="s12">装好输入包，再勾选要用的方式</h3>
+<ul>
+<li><strong>已安装</strong>或已经能看到九种方式时，直接勾选<strong>繁体中文</strong>，再勾需要的方式，点<strong>应用</strong>。轻按 <code>Shift</code> 切到<strong>繁</strong>。</li>
+<li>看到<strong>尚未安装</strong>时可以先点<strong>预览注音键位</strong>。联网用<strong>下载并安装</strong>，离线用<strong>从文件导入…</strong>，选择与当前版本相配的 ZIP，不必解压。安装时需要管理员确认。</li>
+<li>下图版本下载约 <strong>122 MB</strong>，安装时需约 <strong>393 MB</strong> 可用空间。其他版本请看自己页面的数字。显示<strong>文件不完整</strong>时，可用<strong>下载并修复</strong>。</li>
+</ul>
+<p><a class="shot" href="img/zh/input-methods/hant-install.webp"><img src="img/zh/input-methods/hant-install.webp" alt="尚未安装繁体输入包时，可预览注音键位，在线安装或导入离线 ZIP" width="1233" height="239" loading="lazy"></a></p>
+<p>想在<strong>拼音、注音、粤拼</strong>之间切换，就像下图一样勾选。到了繁体模式再按 <code>Ctrl + 空格</code>，只会在勾选的三种方式间轮换。</p>
+<p><a class="shot" href="img/zh/input-methods/hant-on.webp"><img src="img/zh/input-methods/hant-on.webp" alt="勾选繁体中文，并勾选拼音、注音、粤拼，其余方式暂不参与轮换" width="1227" height="720" loading="lazy"></a></p>
+<blockquote>
+<p>暂时不用繁体，取消语言前的勾选并点<strong>应用</strong>即可。<strong>卸载</strong>会移除整台电脑共用的输入包，影响其他 Windows 用户。个人词库、学习记录和繁体设置会保留。</p>
+</blockquote>
+<h3 id="s13">换字形和引号</h3>
+<p>点<strong>繁体中文</strong>这个名字。所有繁体输入方式共用这里的设置。</p>
+<p><a class="shot" href="img/zh/input-methods/hant-lang.webp"><img src="img/zh/input-methods/hant-lang.webp" alt="繁体中文设置里可选择字形、标点预设或逐键编辑标点" width="1248" height="443" loading="lazy"></a></p>
+<ul>
+<li><strong>字形</strong>可选<strong>通用、台湾、香港</strong>。从未手动指定字形时，注音用台湾写法，粤拼用香港写法。想固定一种，就明确选中它再点<strong>应用</strong>。</li>
+<li><strong>标点预设</strong>可选 <strong>「」『』</strong> 或 <strong>“” ‘’</strong>。预设只改引号和方括号、花括号对应的半角与全角符号。手动改成别的组合后，两项都可能不亮。</li>
+<li><strong>标点 → 编辑…<strong>可逐键改。要沿用简体的标点，在编辑窗口底部选</strong>从…复制</strong>，选来源后点<strong>确定</strong>，最后点<strong>应用</strong>。</li>
+</ul>
+<p><a id="ime-tw-pinyin"></a></p>
+<h3 id="s14">06　繁体拼音</h3>
+<p>习惯用普通话拼音写繁体，勾选<strong>繁体中文 → 拼音</strong>。它和简体的<strong>全拼</strong>一样可以打完整读音或只打声母，使用繁体词库。字形和标点由上一级的<strong>繁体中文</strong>控制。</p>
+<p><a class="shot" href="img/zh/input-methods/hant-pinyin-brief.webp"><img src="img/zh/input-methods/hant-pinyin-brief.webp" alt="繁体中文下的拼音页，标题下方是简拼说明" width="1248" height="290" loading="lazy"></a></p>
+<p>这里可以分别设<strong>模糊音</strong>、<strong>辅助码选字</strong>、<strong>Tab 键</strong>、<strong>Shift+字母</strong>、<strong>候选里出英文单词</strong>、<strong>中英混输（整句）<strong>和</strong>中英之间加空格</strong>。想沿用简体习惯，滑到底部点<strong>从…复制 → 简体中文 · 全拼</strong>，检查后点<strong>应用</strong>。</p>
+<p><a href="img/zh/input-methods/hant-full.webp">查看繁体拼音完整设置图</a> · <a href="#ime-pinyin-settings">逐项了解拼音选项</a></p>
+<p><a id="ime-tw-double"></a></p>
+<h3 id="s15">07　繁体双拼</h3>
+<p>点<strong>繁体中文 → 双拼</strong>。先在<strong>双拼方案</strong>里选熟悉的键位。简体用小鹤，繁体也可以单独选自然码。下图演示换成<strong>自然码双拼</strong>后的键位，初始方案是小鹤。</p>
+<p><a class="shot" href="img/zh/input-methods/hant-zrm.webp"><img src="img/zh/input-methods/hant-zrm.webp" alt="繁体双拼单独选用自然码，键位图跟着方案变化" width="1245" height="635" loading="lazy"></a></p>
+<ul>
+<li>想整套沿用简体双拼，在底部点<strong>从…复制 → 简体中文 · 双拼</strong>。这会连双拼方案和直接辅助码设置一起复制。</li>
+<li>想保留不同键位，复制后再选回需要的方案。模糊音、辅助码、选字和夹英文的开关仍能单独改。</li>
+</ul>
+<p><a href="img/zh/input-methods/hant-shuangpin.webp">查看繁体双拼完整设置图</a> · <a href="#ime-shuangpin">看双拼方案与专属辅助码</a></p>
+<p><a id="ime-zhuyin"></a></p>
+<h3 id="s16">08　注音</h3>
+<p>勾选<strong>繁体中文 → 注音</strong>，点<strong>注音</strong>这个名字。先选<strong>键盘布局</strong>，再看下方键位图。内置<strong>大千</strong>（默认）、<strong>倚天、倚天 26 键、许氏、IBM、汉语拼音</strong>。选汉语拼音布局时，输入拼音字母，显示成注音，数字 <code>1</code> 到 <code>5</code> 表声调。</p>
+<p><a class="shot" href="img/zh/input-methods/hant-zhuyin-keys.webp"><img src="img/zh/input-methods/hant-zhuyin-keys.webp" alt="大千布局键位图。R 键标有 ㄐ，W 键标有 ㄊ，数字行里也有注音和声调" width="1248" height="713" loading="lazy"></a></p>
+<p><strong>用大千布局打“今天”</strong></p>
+<ol>
+<li><strong>组字</strong>选<strong>整句式</strong>，<strong>声调</strong>选<strong>可以不打</strong>，打开<strong>只打声母</strong>，点<strong>应用</strong>。</li>
+<li>切到繁体注音，依次按 <code>R</code>、<code>W</code>，对应 <code>ㄐㄊ</code>，看组出的词是否为“今天”。</li>
+<li>想改字，用 <code>←</code>、<code>→</code> 定位，按 <code>↓</code> 展开候选。选好后继续输入，整句确认时按 <code>Enter</code>。</li>
+</ol>
+<p><a class="shot" href="img/zh/input-methods/hant-zhuyin-typing.webp"><img src="img/zh/input-methods/hant-zhuyin-typing.webp" alt="注音的组字、声调、只打声母、选字起点、空格、Esc 和 Tab 断词" width="1248" height="1239" loading="lazy"></a></p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>设置</th>
+<th>用法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>组字</strong></td>
+<td>默认<strong>整句式</strong>，连续输入，最后确认整句。<strong>逐字式</strong>每打完一个音节就选字上屏。</td>
+</tr>
+<tr>
+<td><strong>声调</strong></td>
+<td>默认<strong>可以不打</strong>。选<strong>一定要打</strong>时，要为每个音节补上声调。大千布局用空格表示一声。</td>
+</tr>
+<tr>
+<td><strong>只打声母</strong></td>
+<td>默认开。想用 <code>ㄐㄊ</code> 这样的简写就保留。设为<strong>一定要打</strong>声调时，声母简写不起作用。</td>
+</tr>
+<tr>
+<td><strong>选字从</strong></td>
+<td>按 <code>↓</code> 改字时，默认看<strong>光标前</strong>的字。习惯把光标放在错字左边就选<strong>光标后</strong>。</td>
+</tr>
+<tr>
+<td><strong>空格</strong></td>
+<td>音节已结束时再按，默认<strong>选字</strong>，也可以改成整句<strong>上屏</strong>。这与音节还在输入时用空格标一声是两个时机。</td>
+</tr>
+<tr>
+<td><strong>Esc</strong></td>
+<td>候选窗打开时先关窗。再按默认<strong>清空整段</strong>，想保留句子可以选<strong>只关候选窗</strong>。</td>
+</tr>
+<tr>
+<td><strong>Tab 断词</strong></td>
+<td>默认关，<code>Tab</code> 在本页轮换候选。打开后，在光标处按 <code>Tab</code> 把前后分开组词，同一位置再按可取消。</td>
+</tr>
+</tbody>
+</table></div>
+<p>候选窗打开时，<code>1–9</code> 才用来选字。窗口关闭时，数字行照键位图输入。没在打字时按 <code>Shift + 字母</code> 会直接打出大写字母。注音与繁体拼音共用词库和学过的词。</p>
+<p><a href="img/zh/input-methods/zhuyin-layout.webp">查看六种布局的下拉菜单</a> · <a href="#ime-guide">回到方式索引</a></p>
+<p><a id="ime-jyutping"></a></p>
+<h3 id="s17">09　粤拼</h3>
+<p>勾选<strong>繁体中文 → 粤拼</strong>，点圆点并<strong>应用</strong>。粤拼不打声调，数字用来选字。打 <code>neihou</code> 找“你好”，打 <code>ngodei</code> 找“我哋”。打开<strong>只打声母 / 简拼</strong>后，也可以打 <code>ngd</code>。这里的 <code>ng</code> 是一个声母。</p>
+<p><a class="shot" href="img/zh/input-methods/hant-jyutping.webp"><img src="img/zh/input-methods/hant-jyutping.webp" alt="粤拼设置页，列有简拼、Shift 加字母、Tab 键、七组懒音和粤语口语优先" width="1248" height="1146" loading="lazy"></a></p>
+<ul>
+<li><strong>只打声母 / 简拼</strong>默认开。希望每个音节都写完整时关掉。</li>
+<li><strong>Shift+字母</strong>默认开始打英文，可以改为直接打出大写字母。<strong>Tab 键</strong>默认切换候选，可以改为锁定前面的字。</li>
+<li><strong>启用懒音容错</strong>默认开，七组都勾上。觉得候选太多，可以只留自己用得上的组。</li>
+<li><strong>粤语口语优先</strong>默认关。常写对话可以打开，让“佢、哋、嘢、喺、咗”等口语字词在同读音下靠前。</li>
+</ul>
+<div class="table"><table>
+<thead>
+<tr>
+<th>容错的对</th>
+<th>例如</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>n ↔ l</code></td>
+<td><code>lei</code> 也能找读 <code>nei</code> 的“你”</td>
+</tr>
+<tr>
+<td><code>ng ↔ 零声母</code></td>
+<td><code>o</code> 也能找读 <code>ngo</code> 的“我”</td>
+</tr>
+<tr>
+<td><code>gw ↔ g</code>，限 <code>o</code> 前</td>
+<td><code>gok</code> 也能找读 <code>gwok</code> 的“國”</td>
+</tr>
+<tr>
+<td><code>kw ↔ k</code>，限 <code>o</code> 前</td>
+<td><code>kong</code> 也能找读 <code>kwong</code> 的“狂”</td>
+</tr>
+<tr>
+<td>韵尾 <code>ng ↔ n</code></td>
+<td><code>pan</code> 也能找读 <code>pang</code> 的“朋”</td>
+</tr>
+<tr>
+<td>韵尾 <code>k ↔ t</code></td>
+<td><code>bat</code> 也能找读 <code>bak</code> 的“北”</td>
+</tr>
+<tr>
+<td><code>ng ↔ m</code></td>
+<td><code>m</code> 也能找读 <code>ng</code> 的“五”</td>
+</tr>
+</tbody>
+</table></div>
+<p>粤拼有自己的词库和学习记录。要改繁体字的地区写法，回到上一级的<strong>繁体中文 → 字形</strong>。</p>
+<p><a href="#ime-guide">回到方式索引</a></p>
+<p><a id="ime-tw-wubi"></a></p>
+<h3 id="s18">10　五笔 86（繁體）</h3>
+<p>只想换成繁体字，保留五笔打法，选这一行。<strong>最长码长</strong>固定 4 码，<strong>简码优先</strong>固定开。想看清候选再选，关掉<strong>满码唯一自动上屏</strong>和<strong>满码后顶屏</strong>。这里没有简体五笔的<strong>整句输入</strong>。</p>
+<p><a class="shot" href="img/zh/input-methods/tw-wubi.webp"><img src="img/zh/input-methods/tw-wubi.webp" alt="繁体五笔的码长与上屏直接从最长码长开始，不显示整句输入" width="1248" height="1010" loading="lazy"></a></p>
+<p>可在<a href="#ime-tables">码表选项</a>中改选字键、空码、出字和编码提示。临时拼音查的是繁体字。想自己加词，点<strong>添加词…</strong>，可以按五笔规则计算词码。</p>
+<p><a href="img/zh/input-methods/tw-wubi-full.webp">查看繁体五笔完整设置图</a></p>
+<p><a id="ime-cj5"></a></p>
+<h3 id="s19">11　倉頡五代</h3>
+<p>按五代拆字习惯输入时，选<strong>倉頡五代</strong>。输入 <code>ab</code> 时，编码区显示对应的字根“日月”。刚开始练习，建议将<strong>最长码长</strong>设为 <code>5</code>，关掉自动上屏和两种顶屏，再开<strong>编码提示</strong>，先看还有哪些码要补。</p>
+<p><a class="shot" href="img/zh/input-methods/cj5.webp"><img src="img/zh/input-methods/cj5.webp" alt="倉頡五代的手动选字示例，最长码长设成 5，自动上屏和两个顶屏开关都关闭" width="1248" height="1010" loading="lazy"></a></p>
+<p>这张表带造词规则。需要新词时，点<strong>添加词…</strong>，输入词后看自动给出的编码，也可以自己填。想先查字根，可以用<a href="#ime-lookup">临时拼音</a>。</p>
+<p><a href="img/zh/input-methods/cj5-full.webp">查看倉頡五代完整设置图</a> · <a href="img/zh/input-methods/cj5-terms.webp">查看造词规则提示</a></p>
+<p><a id="ime-cj3"></a></p>
+<h3 id="s20">12　倉頡三代</h3>
+<p>熟悉三代编码就选<strong>倉頡三代</strong>，可把<strong>最长码长</strong>设为 <code>5</code>。三代和五代是两张不同的表，改码长不会切换代别。两种都勾选时，可以在繁体下用 <code>Ctrl + 空格</code> 切换。</p>
+<p><a class="shot" href="img/zh/input-methods/hant-cangjie3-intro.webp"><img src="img/zh/input-methods/hant-cangjie3-intro.webp" alt="倉頡三代的名字和适用语言固定，设置与五代分开保存" width="1248" height="479" loading="lazy"></a></p>
+<p>只练单字时，把<strong>出字</strong>切到<strong>只出单字</strong>。想让词也回来，改回<strong>出词</strong>。本版的倉頡三代码表没有自动造词规则，点<strong>添加词…</strong>，词和编码都要填。</p>
+<p><a class="shot" href="img/zh/input-methods/cj3-choose.webp"><img src="img/zh/input-methods/cj3-choose.webp" alt="倉頡三代练字示例，出字已改成只出单字，选字键仍用数字" width="1248" height="530" loading="lazy"></a></p>
+<p><a href="img/zh/input-methods/cj3-full.webp">查看倉頡三代完整设置图</a> · <a href="img/zh/input-methods/cj3-terms.webp">查看手动造词提示</a></p>
+<p><a id="ime-quick"></a></p>
+<h3 id="s21">13　速成</h3>
+<p><strong>速成</strong>用三代速成码，通常取首尾两码。同一组码经常对应多个字，想自己看完再选，可以这样设。</p>
+<ol>
+<li>点<strong>速成</strong>，把<strong>最长码长</strong>设为 <code>2</code>。关闭<strong>满码唯一自动上屏、满码后顶屏、空码前顶屏</strong>。</li>
+<li>在<strong>候选 → 选字键</strong>中选<strong>空格选第一个，2–9 选其余</strong>。点<strong>应用</strong>。</li>
+<li>打完编码，看候选。第一个按 <code>空格</code>，其他按对应数字。要加入自己的词，点<strong>添加词…</strong>，填写词和编码。</li>
+</ol>
+<p><a class="shot" href="img/zh/input-methods/quick.webp"><img src="img/zh/input-methods/quick.webp" alt="速成的两码示例，关闭自动上屏和两种顶屏，便于停下来选字" width="1248" height="1010" loading="lazy"></a></p>
+<p><a class="shot" href="img/zh/input-methods/quick-choose.webp"><img src="img/zh/input-methods/quick-choose.webp" alt="速成的选字键改为空格选第一个，2 到 9 选其余" width="1248" height="530" loading="lazy"></a></p>
+<p><a href="img/zh/input-methods/quick-full.webp">查看速成完整设置图</a></p>
+<p><a id="ime-array"></a></p>
+<h3 id="s22">14　行列 30</h3>
+<p>行列使用 <code>a–z</code> 和 <code>;</code>、<code>,</code>、<code>.</code>、<code>/</code> 共 30 个键。输入中，这四个符号优先当编码。想输入标点，先结束当前编码，必要时切到英文再按符号键。</p>
+<p><a class="shot" href="img/zh/input-methods/array.webp"><img src="img/zh/input-methods/array.webp" alt="行列 30 的示例设置，按四码处理，留出手动选择候选的时间" width="1248" height="1010" loading="lazy"></a></p>
+<p>建议先用 <strong>4 码</strong>和数字选字。换成<strong>自定义选字键</strong>时，避开上面的编码键。想学完整编码可以开<strong>编码提示</strong>。这张表手动造词时需要填写编码。</p>
+<p><a href="img/zh/input-methods/array-full.webp">查看行列 30 完整设置图</a> · <a href="#ime-guide">回到方式索引</a></p>
+<p><a id="ime-tables"></a></p>
+<h2 id="s23">五笔、仓颉、速成、行列和导入码表的共同设置</h2>
+<p>点一张码表的名字，按下面几组依次设置。<strong>满码</strong>指打到了指定的码长，<strong>空码</strong>指当前编码没有候选。<strong>顶屏</strong>是继续打时先把前一个候选写进文档，再用新的一码开始下一个字。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>方式</th>
+<th>参考码长</th>
+<th>造词</th>
+<th>特别留意</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>简体五笔 86</td>
+<td>固定 4</td>
+<td>按五笔规则</td>
+<td>有整句输入</td>
+</tr>
+<tr>
+<td>五笔 86（繁體）</td>
+<td>固定 4</td>
+<td>按五笔规则</td>
+<td>临时拼音查繁体字</td>
+</tr>
+<tr>
+<td>倉頡五代</td>
+<td>5</td>
+<td>用表内规则，也可手填</td>
+<td>开编码提示看余码</td>
+</tr>
+<tr>
+<td>倉頡三代</td>
+<td>5</td>
+<td>手填编码</td>
+<td>和五代分别选用</td>
+</tr>
+<tr>
+<td>速成</td>
+<td>2</td>
+<td>手填编码</td>
+<td>同码字多，适合手动选</td>
+</tr>
+<tr>
+<td>行列 30</td>
+<td>4</td>
+<td>手填编码</td>
+<td>四个标点键也用来打字</td>
+</tr>
+<tr>
+<td>自行导入</td>
+<td>看文件预览</td>
+<td>看有没有造词规则</td>
+<td>每张表只属于一种语言</td>
+</tr>
+</tbody>
+</table></div>
+<p>表内是本版内置码表的编码特点。除了固定四码的五笔，<strong>最长码长</strong>是可以调整的满码门槛。上面的仓颉、速成和行列图演示手动选字的设置，读者可以按自己的习惯调整。</p>
+<h3 id="s24">码表、码长与上屏</h3>
+<p><strong>码表</strong>一组列出<strong>名字、用于</strong>和来源。内置表不能改名，点<strong>导出…</strong>，可保存成文本。导入的表还可以改名、重新导入或删除。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>选项</th>
+<th>按下一个键时会怎样</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>最长码长</strong></td>
+<td>可以选 2–6。五笔 86 固定 4 码。</td>
+</tr>
+<tr>
+<td><strong>满码唯一自动上屏</strong></td>
+<td>打满码且只剩一个候选，直接写进文档，省一次确认。</td>
+</tr>
+<tr>
+<td><strong>满码后顶屏</strong></td>
+<td>已满码又打一码，先写入上一组的第一个候选，新按的键留给下一个字。</td>
+</tr>
+<tr>
+<td><strong>空码前顶屏</strong></td>
+<td>原本有候选，再打一码就会没有候选。打开后先写入原来的第一项，新按的键开始下一组。</td>
+</tr>
+<tr>
+<td><strong>空码时</strong></td>
+<td><strong>清空</strong>立即清掉。<strong>提示</strong>标出空码，再打一键重新开始。<strong>保留</strong>留下原编码，可退格修改。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>想完全手动选字</strong>，关掉上表中的三个开关。想连续快速打字，先试只开<strong>满码唯一自动上屏</strong>。简体五笔开了<strong>整句输入</strong>时，要先关掉它才能改这几项。</p>
+<h3 id="s25">候选</h3>
+<p><a class="shot" href="img/zh/input-methods/table-options.webp"><img src="img/zh/input-methods/table-options.webp" alt="码表的候选设置，包括选字键、自定义选字键、简码优先、出字和编码提示" width="1248" height="530" loading="lazy"></a></p>
+<ul>
+<li><strong>选字键</strong>可用 <code>1234567890</code>，也可用<strong>空格选第一个，2–9 选其余</strong>。选<strong>自定义</strong>时，按希望的顺序填 1–10 个不重复的键。码表用来打字的键优先当编码。</li>
+<li><strong>简码优先</strong>把有短编码的字排在全码字前面。五笔 86 固定开启。</li>
+<li><strong>出字</strong>选<strong>出词</strong>可看字和词，选<strong>只出单字</strong>适合逐字练习。</li>
+<li><strong>编码提示</strong>会在候选后显示还要补的编码。嫌提示占地方就关掉。</li>
+</ul>
+<p><a id="ime-lookup"></a></p>
+<h3 id="s26">临时拼音和造词</h3>
+<p><a class="shot" href="img/zh/input-methods/table-words.webp"><img src="img/zh/input-methods/table-words.webp" alt="五笔的临时拼音、引导键、自动造词说明和添加词按钮" width="1248" height="606" loading="lazy"></a></p>
+<p><strong>想查一个字怎么拆</strong>，打开<strong>临时拼音</strong>，记下<strong>引导键</strong>，点<strong>应用</strong>。在还没打编码时按引导键，默认是反引号键 <code>`</code>，然后打拼音。候选旁能看到这张表里的编码，显示“—”表示表里没有这个字。选字后回到码表。只查不输入，可以按 <code>Esc</code> 返回。老版本升级后如果没反应，先看开关和实际的引导键。</p>
+<p><strong>想自己加一个词</strong>，在<strong>我造的词</strong>旁点<strong>添加词…</strong>。下图在五笔 86 里填“春风”，页面算出 <code>dwmq</code>。接受这个编码就留空，想换一个就手填，确认无误后点<strong>添加</strong>。没有造词规则的表需要自己填编码。</p>
+<p><a class="shot" href="img/zh/input-methods/add-word.webp"><img src="img/zh/input-methods/add-word.webp" alt="五笔添加词窗口已填春风，下方提示按规则算出的编码 dwmq，还未点击添加" width="720" height="753" loading="lazy"></a></p>
+<p><strong>自动造词</strong>这一行说明当前表的规则。有规则且允许学习时，连续用单字打出 2–4 个字，再打标点、词或回车，知意可以记成新词。每张表的用户词都可以在各自的<strong>我造的词</strong>里查看。手动添加和删除词会立即生效。</p>
+<p><a id="ime-import"></a></p>
+<h2 id="s27">导入自己的码表</h2>
+<p>先想好要把它当成哪一种工具。选错入口，导入后就不会出现在预期的位置。</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>想做什么</th>
+<th>从哪里导入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>用一整套编码直接打字</td>
+<td><strong>简体中文</strong>或<strong>繁体中文</strong>列表下方的<strong>导入码表…</strong></td>
+</tr>
+<tr>
+<td>改双拼的声母、韵母键位</td>
+<td><strong>双拼 → 双拼方案 → 导入…</strong></td>
+</tr>
+<tr>
+<td>打完拼音，再用部件或笔画选字</td>
+<td><strong>全拼、拼音或双拼 → 辅助码选字 → 形码方案 → 导入…</strong></td>
+</tr>
+<tr>
+<td>离线安装整个繁体输入包</td>
+<td><strong>繁体中文 → 从文件导入…</strong>，选择对应版本的 ZIP</td>
+</tr>
+</tbody>
+</table></div>
+<p>以导入简体形码为例。</p>
+<ol>
+<li>点<strong>简体中文</strong>下方的<strong>导入码表…</strong>，确认窗口标题写着<strong>导入码表到简体中文</strong>。</li>
+<li>点<strong>选择文件…</strong>。支持 Rime 的 <code>.dict.yaml</code>、<code>.cin</code> 和纯文本等。纯文本可以每行写一组编码和字词，两列间用 <code>Tab</code> 分开。</li>
+<li>看<strong>读到的内容</strong>。核对码元、最长码长、条数、造词规则和前几行。如果字词和编码对不上，或跳过了很多行，先点<strong>取消</strong>检查文件。</li>
+<li>填<strong>名字</strong>，确认有权使用这份表，再点<strong>导入</strong>。表会出现在刚才的语言下面并自动勾选。回到文档后切到对应语言，按 <code>Ctrl + 空格</code> 轮换到它。</li>
+</ol>
+<p><a class="shot" href="img/zh/input-methods/import.webp"><img src="img/zh/input-methods/import.webp" alt="导入到简体中文的预览。演示表有九条记录，最长四码，没有自动造词规则，尚未导入" width="1080" height="1320" loading="lazy"></a></p>
+<p>同一份表也想用于繁体，要在<strong>繁体中文</strong>下再导入一次。更新文件用<strong>重新导入…</strong>。要留副本，先点<strong>导出…</strong>，选择文本或原文件。点<strong>删除…</strong>，该表文件和用户词会移到回收站。只想让它不参与轮换，取消勾选即可。</p>
+<p><a id="ime-copy"></a></p>
+<h2 id="s28">复制设置和恢复默认</h2>
+<p><strong>先打开要接收设置的那一种</strong>。例如想让繁体拼音沿用简体全拼，在<strong>繁体中文 → 拼音</strong>的底部点<strong>从…复制</strong>，选<strong>简体中文 · 全拼</strong>。核对改动，再点<strong>应用</strong>。以后改其中一边，另一边仍保持原样。</p>
+<p><a class="shot" href="img/zh/input-methods/copy-menu.webp"><img src="img/zh/input-methods/copy-menu.webp" alt="在繁体拼音页打开从…复制，来源包括简体全拼、简体双拼和繁体双拼" width="396" height="267" loading="lazy"></a></p>
+<ul>
+<li>拼音和双拼之间可复制共同选项。两端都是双拼时，还会复制双拼方案和直接辅助码设置。</li>
+<li>五笔及其他码表之间可复制候选、上屏等选项。原来的表名、所属语言、最长码长和整句输入状态保留。复制设置不会把一张码表的字词搬到另一张表。</li>
+<li><strong>恢复默认</strong>只针对正在看的输入方式，确认后点<strong>应用</strong>才保存。双拼会保留选中的键位方案。<strong>只打字母</strong>没有单独的设置，也没有恢复按钮。</li>
+</ul>
+<blockquote>
+<p>安装输入包、导入或删除码表、改码表名字、增删用户词、清除软件记录等操作单独生效，设置窗口的<strong>取消</strong>不能撤销这些操作。</p>
+</blockquote>
+<p><a id="ime-help"></a></p>
+<h2 id="s29">常见问题</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>遇到的情况</th>
+<th>先看这里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>按 <code>Ctrl + 空格</code> 没变化</td>
+<td>看任务栏现在是<strong>中、英</strong>还是<strong>繁</strong>。在当前语言下至少勾两种方式，点<strong>应用</strong>。再看页面顶部绑定的切换键。</td>
+</tr>
+<tr>
+<td>点双拼只打开了一个页面</td>
+<td>点名字是改设置。返回列表，勾<strong>双拼</strong>，点它旁边的圆点，再点<strong>应用</strong>。</td>
+</tr>
+<tr>
+<td>英文总出现候选</td>
+<td>在<strong>英文</strong>下选<strong>只打字母</strong>。如果图标是<strong>中</strong>，改当前拼音方式的 <strong>Shift+字母</strong>。</td>
+</tr>
+<tr>
+<td>装好了繁体，<code>Shift</code> 还是切不到</td>
+<td>看<strong>繁体中文</strong>左侧是否打勾。只有方式前的勾还不够。</td>
+</tr>
+<tr>
+<td>换个软件又回到原来的方式</td>
+<td>看<strong>输入状态记忆</strong>。按软件记忆时，已用过的软件会恢复上次选择。想处处同步，改成<strong>全局共用</strong>。</td>
+</tr>
+<tr>
+<td>双拼的句中直接辅助码不见了</td>
+<td>看<strong>带辅码的词排第一</strong>是否已开。开着时已包括句中用法。</td>
+</tr>
+<tr>
+<td>五笔的上屏选项点不动</td>
+<td>简体五笔的<strong>整句输入</strong>开启时会暂停这些选项。关掉后再调。</td>
+</tr>
+<tr>
+<td>行列想打标点却进了编码</td>
+<td>先结束正在输入的编码。行列还会用到 <code>;</code>、<code>,</code>、<code>.</code>、<code>/</code> 四个符号键。</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="#ime-guide">回到方式索引</a></p>
+</article>
+<nav class="guide-turns"><a class="prev" href="input-methods.html"><span>上一篇</span>选择输入方式</a><a class="next" href="fuzzy-aux.html"><span>下一篇</span>模糊音、纠错和辅助码</a></nav>
+</main>
+</div>
+<script src="../js/guide.js"></script>
+</body>
+</html>

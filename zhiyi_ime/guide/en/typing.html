@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typing basics · Zhiyi IME</title>
+<meta name="description" content="Open a blank document. As you type pinyin, Zhiyi shows a numbered list of possible characters and words. Each choice is a candidate . When you insert ">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/typing.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/typing.html">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="stylesheet" href="../../css/guide.css">
+<script src="../../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../../"><img src="../../img/logo-64.png" alt="" width="28" height="28"><span>Zhiyi IME</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../../">Home</a>
+    <a class="navlink active" href="./">User guide</a>
+    <a class="navlink" href="../../skins/">Skins</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="../typing.html" aria-pressed="false">中</button>
+      <button type="button" data-lang="en" data-href="typing.html" aria-pressed="true">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../../#download">Get the IME</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="Search: a setting, a feature, a key" aria-label="Search: a setting, a feature, a key" data-none="Nothing found" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>Contents</summary>
+    <nav aria-label="Guide contents"><ul>
+      <li><a href="install.html"><span class="n">1</span>Install, update or uninstall Zhiyi IME</a></li>
+      <li><a href="typing.html" aria-current="page"><span class="n">2</span>Typing basics</a><ul><li><a href="#s1">Switch to Full pinyin</a></li><li><a href="#s2">Choose a character</a></li><li><a href="#s3">Turn the page or see more rows</a></li><li><a href="#s4">Change one character in a sentence</a></li></ul></li>
+      <li><a href="input-methods.html"><span class="n">3</span>Choose an input method</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">Languages and input methods in detail</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>Fuzzy pinyin, typos and auxiliary codes</a></li>
+      <li><a href="context.html"><span class="n">5</span>Use context and next-word suggestions</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>Personal words and quick phrases</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>Symbols, emoji and punctuation</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>Shortcuts and appearance</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>Voice input and candidate translations</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>The advanced model</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>Model plugins and AI settings with MCP</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>Backups, privacy and troubleshooting</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">This guide is written for Windows 1.9.6. Until 1.9.6 is released, some features and screens differ from the version you can download.</p>
+<article>
+<h1>Typing basics</h1>
+
+<p>Open a blank document. As you type pinyin, Zhiyi shows a numbered list of possible characters and words. Each choice is a <strong>candidate</strong>. When you insert a choice into your document, you <strong>commit</strong> it.</p>
+<h2 id="s1">Switch to Full pinyin</h2>
+<ol>
+<li>Press <code>Win + Space</code> and choose <strong>Zhiyi IME</strong>. Tap <code>Shift</code> to switch languages until you see <strong>中</strong> (Chinese) on the taskbar.</li>
+<li>By default, <code>Ctrl + Space</code> cycles through the input methods for the current language. To select one directly, right-click the <strong>中</strong> or <strong>英</strong> icon and choose <strong>Settings…</strong>. Open <strong>Languages &amp; input</strong>, check <strong>Full pinyin</strong> under <strong>Simplified Chinese</strong>, click the circle next to it and click <strong>Apply</strong>.</li>
+<li>If only one language is checked, tapping <code>Shift</code> has no effect. To remember the language separately in each app, change <strong>Input state memory</strong> from <strong>Shared</strong> to <strong>Per app</strong> and click <strong>Apply</strong>.</li>
+</ol>
+<h2 id="s2">Choose a character</h2>
+<p>Type <code>shi</code>. Press <code>Space</code> for the highlighted character or use a number key to pick a different one. In this horizontal list, <code>Space</code> gives you 是 (“to be”) and <code>2</code> gives you 时 (“time”). The order on your screen may differ.</p>
+<p><a class="shot" href="../img/en/02-typing-1.webp"><img src="../img/en/02-typing-1.webp" alt="In the horizontal list for shi, 是 is highlighted and 时 is number 2" width="728" height="181" loading="lazy"></a></p>
+<p>To insert the letters <code>shi</code> as typed, press <code>Enter</code>. The letters may also appear in the list. Press <code>Esc</code> to cancel. If you want to switch to English without leaving the pinyin in your document, press <code>Esc</code> first, then tap <code>Shift</code>.</p>
+<h2 id="s3">Turn the page or see more rows</h2>
+<p>Press <code>=</code> for the next page and <code>-</code> for the previous page. <code>Page Down</code> and <code>Page Up</code> also work. By default, <code>Tab</code> moves forward on the current page and <code>Shift + Tab</code> moves back. To keep the highlighted word in place while typing the rest of a sentence, set <strong>Tab key</strong> to <strong>Lock the characters so far</strong> in <strong>Full pinyin</strong>.</p>
+<p>Candidates appear vertically by default. <a href="keys-skins.html">Switch to a horizontal layout</a>, type <code>shi</code> again and press <code>↓</code> to expand the list. Use the arrow keys to change rows. Number keys apply only to the row with numbers. Here, <code>2</code> selects 十 (“ten”). Press <code>Esc</code> to collapse the list.</p>
+<p><a class="shot" href="../img/en/02-typing-2.webp"><img src="../img/en/02-typing-2.webp" alt="After expanding the list and moving to the second row, number 2 selects 十" width="984" height="376" loading="lazy"></a></p>
+<h2 id="s4">Change one character in a sentence</h2>
+<ol>
+<li>
+<p>Type <code>tabumianzaixiang</code> and pause before pressing <code>Space</code>. If the first choice is 他不眠在想, leave it highlighted and press <code>↑</code>.</p>
+</li>
+<li>
+<p>Use <code>←</code> and <code>→</code> to move to 眠. In this example, move left twice from the end. Press <code>↓</code> to see other characters with the same sound.</p>
+<p><a class="shot" href="../img/en/02-typing-3.webp"><img src="../img/en/02-typing-3.webp" alt="With 眠 selected, the second alternative is 免" width="728" height="289" loading="lazy"></a></p>
+</li>
+<li>
+<p>Press the number beside 免, here <code>2</code>. Check that the sentence now reads 他不免在想 (“He couldn’t help thinking”). Press <code>Space</code> or <code>Enter</code> to insert it.</p>
+<p><a class="shot" href="../img/en/02-typing-4.webp"><img src="../img/en/02-typing-4.webp" alt="The corrected sentence is ready to review before you press Enter" width="728" height="289" loading="lazy"></a></p>
+<p>The hint bar in this screenshot is in Chinese. With the English interface it reads <strong>Insert</strong>, <strong>Change word</strong>, <strong>Fix letters</strong> and <strong>Back to letters</strong>.</p>
+</li>
+</ol>
+</article>
+<nav class="guide-turns"><a class="prev" href="install.html"><span>Previous</span>Install, update or uninstall Zhiyi IME</a><a class="next" href="input-methods.html"><span>Next</span>Choose an input method</a></nav>
+</main>
+</div>
+<script src="../../js/guide.js"></script>
+</body>
+</html>

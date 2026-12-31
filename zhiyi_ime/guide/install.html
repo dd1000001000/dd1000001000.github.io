@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>安装、更新和卸载 · 知意输入法</title>
+<meta name="description" content="知意输入法 1.9.6 适用于 64 位 Windows 10 和 11。安装时需要管理员确认。简体拼音装好就能用，无需另下模型。">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/install.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/install.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/guide.css">
+<script src="../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../"><img src="../img/logo-64.png" alt="" width="28" height="28"><span>知意输入法</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../">主页</a>
+    <a class="navlink active" href="./">使用教程</a>
+    <a class="navlink" href="../skins/">皮肤画廊</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="install.html" aria-pressed="true">中</button>
+      <button type="button" data-lang="en" data-href="en/install.html" aria-pressed="false">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../#download">下载输入法</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="搜索教程：设置名、功能、按键" aria-label="搜索教程：设置名、功能、按键" data-none="没有找到" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>目录</summary>
+    <nav aria-label="教程目录"><ul>
+      <li><a href="install.html" aria-current="page"><span class="n">1</span>安装、更新和卸载</a><ul><li><a href="#s1">第一次安装</a></li><li><a href="#s2">查看和安装更新</a></li><li><a href="#s3">电脑不能联网怎么办</a></li><li><a href="#s4">卸载时保留自己的词</a></li></ul></li>
+      <li><a href="typing.html"><span class="n">2</span>基本打字</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>选择输入方式</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">语言和输入方式详解</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>模糊音、纠错和辅助码</a></li>
+      <li><a href="context.html"><span class="n">5</span>按上文选词和联想</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>自己的词和快捷短语</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>符号、表情和标点</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>按键和外观</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>语音输入和候选翻译</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>高级模型</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>插件和让 AI 调设置</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>换电脑、隐私和常见问题</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">本教程按 Windows 版 1.9.6 编写。1.9.6 发布前，部分功能和界面与现在能下载的版本不同。</p>
+<article>
+<h1>安装、更新和卸载</h1>
+
+<p>知意输入法 1.9.6 适用于 64 位 Windows 10 和 11。安装时需要管理员确认。简体拼音装好就能用，无需另下模型。</p>
+<h2 id="s1">第一次安装</h2>
+<ol>
+<li>到 <a rel="noopener" href="https://github.com/dd1000001000/zhiyi_ime/releases">GitHub 发布页</a> 找 1.9.6 对应的 Windows 安装包，文件名以 <code>-setup.exe</code> 结尾。也可以到<a rel="noopener" href="https://www.modelscope.cn/models/dd1000001000/zhiyi_packages/files">魔搭下载页</a> 的 <code>installers/windows/</code> 目录找安装包。</li>
+<li>运行安装包，选择界面语言，阅读许可协议。默认安装位置是 <code>C:\Program Files\ZhiyiIME</code>。</li>
+<li>在<strong>选择语言和输入方式</strong>这一步，至少勾选一种语言和一种输入方式。比如勾选<strong>简体中文</strong>下的<strong>全拼</strong>。出现<strong>简单设置</strong>时，可以先保留默认值。</li>
+<li>阅读<strong>用户体验改进计划</strong>。参与计划和收集输入信息默认都不勾选。<strong>记录个人主页统计</strong>默认勾选，只统计数字。</li>
+<li>装好后，重新打开要打字的程序。按 <code>Win + 空格</code> 选<strong>知意输入法</strong>，再试试<a href="typing.html">基本打字</a>。</li>
+</ol>
+<h2 id="s2">查看和安装更新</h2>
+<p>右键任务栏的“中/英”图标，点“设置…”。打开<strong>更新</strong>，点<strong>检查更新</strong>。新版提醒默认开启。发现新版时，先保存工作，再点<strong>立即更新</strong>。更新后重新打开原来的程序。图中为 1.9.6 预览版。</p>
+<p><a class="shot" href="img/zh/01-install-1.webp"><img src="img/zh/01-install-1.webp" alt="更新页右侧的检查更新按钮" width="1046" height="305" loading="lazy"></a></p>
+<h2 id="s3">电脑不能联网怎么办</h2>
+<p>在能联网的电脑上打开<a rel="noopener" href="https://www.modelscope.cn/models/dd1000001000/zhiyi_packages/files">离线包下载页</a>，把需要的 ZIP 复制过来，不用解压。例如装语音模型，打开<strong>语音输入</strong>，在<strong>内置语音模型</strong>下点<strong>从文件导入…</strong>。语言包和翻译模型到<strong>学习</strong>里导入，高级模型到<strong>实验室</strong>里导入。</p>
+<p><a class="shot" href="img/zh/01-install-2.webp"><img src="img/zh/01-install-2.webp" alt="语音模型下方的离线包下载页和从文件导入按钮" width="1046" height="94" loading="lazy"></a></p>
+<h2 id="s4">卸载时保留自己的词</h2>
+<p>建议先<a href="backup-faq.html">导出备份</a>。在 Windows 设置的应用列表里找到知意输入法，选择卸载。想保留设置和词库，就让<strong>删除用户配置和词库数据</strong>保持未勾选。翻译模型和高级模型仍会删除。完成后注销并重新登录，或重启电脑。</p>
+</article>
+<nav class="guide-turns"><a class="next" href="typing.html"><span>下一篇</span>基本打字</a></nav>
+</main>
+</div>
+<script src="../js/guide.js"></script>
+</body>
+</html>

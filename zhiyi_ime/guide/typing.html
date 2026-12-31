@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>基本打字 · 知意输入法</title>
+<meta name="description" content="先在空白文档里试试。输入拼音后，带编号的字词叫候选。选中后，文字写进文档，这一步叫上屏。">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/typing.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/typing.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/guide.css">
+<script src="../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../"><img src="../img/logo-64.png" alt="" width="28" height="28"><span>知意输入法</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../">主页</a>
+    <a class="navlink active" href="./">使用教程</a>
+    <a class="navlink" href="../skins/">皮肤画廊</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="typing.html" aria-pressed="true">中</button>
+      <button type="button" data-lang="en" data-href="en/typing.html" aria-pressed="false">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../#download">下载输入法</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="搜索教程：设置名、功能、按键" aria-label="搜索教程：设置名、功能、按键" data-none="没有找到" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>目录</summary>
+    <nav aria-label="教程目录"><ul>
+      <li><a href="install.html"><span class="n">1</span>安装、更新和卸载</a></li>
+      <li><a href="typing.html" aria-current="page"><span class="n">2</span>基本打字</a><ul><li><a href="#s1">切到中文全拼</a></li><li><a href="#s2">选一个字</a></li><li><a href="#s3">翻页或展开</a></li><li><a href="#s4">只改句子里的一个字</a></li></ul></li>
+      <li><a href="input-methods.html"><span class="n">3</span>选择输入方式</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">语言和输入方式详解</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>模糊音、纠错和辅助码</a></li>
+      <li><a href="context.html"><span class="n">5</span>按上文选词和联想</a></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>自己的词和快捷短语</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>符号、表情和标点</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>按键和外观</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>语音输入和候选翻译</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>高级模型</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>插件和让 AI 调设置</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>换电脑、隐私和常见问题</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">本教程按 Windows 版 1.9.6 编写。1.9.6 发布前，部分功能和界面与现在能下载的版本不同。</p>
+<article>
+<h1>基本打字</h1>
+
+<p>先在空白文档里试试。输入拼音后，带编号的字词叫候选。选中后，文字写进文档，这一步叫上屏。</p>
+<h2 id="s1">切到中文全拼</h2>
+<ol>
+<li>按 <code>Win + 空格</code> 选<strong>知意输入法</strong>。轻按 <code>Shift</code> 切换语言，直到任务栏图标显示“中”。</li>
+<li>默认按 <code>Ctrl + 空格</code> 在当前语言的几种输入方式间切换。想直接选全拼，右键“中/英”图标，点“设置…”，在<strong>语言与输入</strong>里勾选<strong>简体中文</strong>下的<strong>全拼</strong>，点它旁边的圆点，再点<strong>应用</strong>。</li>
+<li>只启用一种语言时，<code>Shift</code> 不切换语言。想让各个程序分别记住中英文状态，把<strong>输入状态记忆</strong>从<strong>全局共用</strong>改为<strong>按软件记忆</strong>，点<strong>应用</strong>。</li>
+</ol>
+<h2 id="s2">选一个字</h2>
+<p>输入 <code>shi</code>。按 <code>空格</code> 选高亮的字，按数字选对应项。下图是横排，按 <code>空格</code> 得到“是”，按 <code>2</code> 得到“时”。你的顺序可能不同。</p>
+<p><a class="shot" href="img/zh/02-typing-1.webp"><img src="img/zh/02-typing-1.webp" alt="横排候选中第二项是“时”" width="728" height="181" loading="lazy"></a></p>
+<p>想原样输入 <code>shi</code>，按 <code>Enter</code>。候选里出现原字母也很正常。按 <code>Esc</code> 可以取消输入。切到英文前如果不想留下拼音，先按 <code>Esc</code>，再轻按 <code>Shift</code>。</p>
+<h2 id="s3">翻页或展开</h2>
+<p>默认按 <code>=</code> 下一页，<code>-</code> 上一页，也可以用 <code>Page Down</code> 和 <code>Page Up</code>。<code>Tab</code> 默认在本页往后选，<code>Shift + Tab</code> 往前选。在全拼设置里把 <strong>Tab 键</strong>改为<strong>锁定前面的字</strong>，就能先定下高亮的词，接着打后面的拼音。</p>
+<p>候选默认竖排。按<a href="keys-skins.html">外观设置</a>改成横排后，再打 <code>shi</code>，按 <code>↓</code> 展开。用方向键换行，数字只选带编号的那一行。图中按 <code>2</code> 就是“十”。按 <code>Esc</code> 收起。</p>
+<p><a class="shot" href="img/zh/02-typing-2.webp"><img src="img/zh/02-typing-2.webp" alt="展开后，编号移到第二行，第二项变成“十”" width="984" height="376" loading="lazy"></a></p>
+<h2 id="s4">只改句子里的一个字</h2>
+<ol>
+<li>输入 <code>tabumianzaixiang</code>，先别按 <code>空格</code>。如果首选是“他不眠在想”，让高亮停在首选，按 <code>↑</code>。</li>
+<li>用 <code>←</code>、<code>→</code> 移到“眠”（图中从末尾向左两次），按 <code>↓</code> 看同音字。</li>
+</ol>
+<p><a class="shot" href="img/zh/02-typing-3.webp"><img src="img/zh/02-typing-3.webp" alt="选中“眠”后，第二项可以换成“免”" width="728" height="289" loading="lazy"></a></p>
+<ol start="3">
+<li>按“免”前的数字，图中是 <code>2</code>。检查整句，确认是“他不免在想”后，再按 <code>空格</code> 或 <code>Enter</code> 上屏。</li>
+</ol>
+<p><a class="shot" href="img/zh/02-typing-4.webp"><img src="img/zh/02-typing-4.webp" alt="改好后的句子仍可检查，按回车确认" width="728" height="289" loading="lazy"></a></p>
+</article>
+<nav class="guide-turns"><a class="prev" href="install.html"><span>上一篇</span>安装、更新和卸载</a><a class="next" href="input-methods.html"><span>下一篇</span>选择输入方式</a></nav>
+</main>
+</div>
+<script src="../js/guide.js"></script>
+</body>
+</html>

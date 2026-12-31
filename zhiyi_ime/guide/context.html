@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>按上文选词和联想 · 知意输入法</title>
+<meta name="description" content="打 shouji ，你想写的是“手机”还是“收集”？知意会参考光标前的文字调整顺序。选好一个词，还可以接着选下一个。">
+<link rel="alternate" hreflang="zh-CN" href="https://dd1000001000.github.io/zhiyi_ime/guide/context.html">
+<link rel="alternate" hreflang="en" href="https://dd1000001000.github.io/zhiyi_ime/guide/en/context.html">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/guide.css">
+<script src="../js/theme.js"></script>
+</head>
+<body class="guide bg-download">
+<header class="topbar glass">
+  <a class="brand" href="../"><img src="../img/logo-64.png" alt="" width="28" height="28"><span>知意输入法</span></a>
+  <nav class="topnav">
+    <a class="navlink" href="../">主页</a>
+    <a class="navlink active" href="./">使用教程</a>
+    <a class="navlink" href="../skins/">皮肤画廊</a>
+    <a class="navlink" href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>
+    <span class="lang" role="group" aria-label="语言 / Language">
+      <button type="button" data-lang="zh" data-href="context.html" aria-pressed="true">中</button>
+      <button type="button" data-lang="en" data-href="en/context.html" aria-pressed="false">EN</button>
+    </span>
+    <button type="button" class="theme" aria-label="深色模式 / Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.6 8.6 0 0 1 9.4 4a8.6 8.6 0 1 0 10.6 10.6z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></button>
+    <a class="btn btn-primary btn-small" href="../#download">下载输入法</a>
+  </nav>
+</header>
+<div class="guide-layout">
+<aside class="guide-side">
+  <div class="guide-search">
+    <input type="search" id="q" placeholder="搜索教程：设置名、功能、按键" aria-label="搜索教程：设置名、功能、按键" data-none="没有找到" autocomplete="off">
+    <ol id="results" class="glass" hidden></ol>
+  </div>
+  <details class="guide-toc glass" open>
+    <summary>目录</summary>
+    <nav aria-label="教程目录"><ul>
+      <li><a href="install.html"><span class="n">1</span>安装、更新和卸载</a></li>
+      <li><a href="typing.html"><span class="n">2</span>基本打字</a></li>
+      <li><a href="input-methods.html"><span class="n">3</span>选择输入方式</a></li>
+      <li class="toc-sub"><a href="input-methods-details.html">语言和输入方式详解</a></li>
+      <li><a href="fuzzy-aux.html"><span class="n">4</span>模糊音、纠错和辅助码</a></li>
+      <li><a href="context.html" aria-current="page"><span class="n">5</span>按上文选词和联想</a><ul><li><a href="#s1">打开上文推荐</a></li><li><a href="#s2">用同一串拼音试两次</a></li><li><a href="#s3">用 Tab 接着写</a></li></ul></li>
+      <li><a href="words-phrases.html"><span class="n">6</span>自己的词和快捷短语</a></li>
+      <li><a href="symbols.html"><span class="n">7</span>符号、表情和标点</a></li>
+      <li><a href="keys-skins.html"><span class="n">8</span>按键和外观</a></li>
+      <li><a href="voice-translation.html"><span class="n">9</span>语音输入和候选翻译</a></li>
+      <li><a href="advanced-model.html"><span class="n">10</span>高级模型</a></li>
+      <li><a href="plugins-mcp.html"><span class="n">11</span>插件和让 AI 调设置</a></li>
+      <li><a href="backup-faq.html"><span class="n">12</span>换电脑、隐私和常见问题</a></li>
+    </ul></nav>
+  </details>
+</aside>
+<main class="guide-main glass">
+<p class="guide-note">本教程按 Windows 版 1.9.6 编写。1.9.6 发布前，部分功能和界面与现在能下载的版本不同。</p>
+<article>
+<h1>按上文选词和联想</h1>
+
+<p>打 <code>shouji</code>，你想写的是“手机”还是“收集”？知意会参考光标前的文字调整顺序。选好一个词，还可以接着选下一个。</p>
+<h2 id="s1">打开上文推荐</h2>
+<p>右键任务栏的“中/英”图标，点“设置…”，在<strong>常规</strong>里找到<strong>上文推荐</strong>。<strong>按上文选词</strong>、<strong>按上文组长句</strong>和<strong>打完一个词后显示联想</strong>默认都开着。用的是随安装包提供的本机模型，无需另行下载。改动后点<strong>应用</strong>。</p>
+<p><a class="shot" href="img/zh/05-context-1.webp"><img src="img/zh/05-context-1.webp" alt="常规里的上文推荐设置，三个主要开关都已打开" width="1046" height="521" loading="lazy"></a></p>
+<h2 id="s2">用同一串拼音试两次</h2>
+<ol>
+<li>在空白文档里先写好“我新买了一部”，让光标紧跟在“部”后，切到全拼，输入 <code>shouji</code>。这次排在第一位的是“手机”。</li>
+</ol>
+<p><a class="shot" href="img/zh/05-context-2.webp"><img src="img/zh/05-context-2.webp" alt="“我新买了一部”后面优先推荐“手机”" width="1040" height="181" loading="lazy"></a></p>
+<ol start="2">
+<li>按 <code>Esc</code> 取消这次拼音，另起一行写“请大家帮忙”。再输入 <code>shouji</code>。这次排在第一位的是“收集”。</li>
+</ol>
+<p><a class="shot" href="img/zh/05-context-3.webp"><img src="img/zh/05-context-3.webp" alt="换成“请大家帮忙”，首选变成“收集”" width="1040" height="181" loading="lazy"></a></p>
+<p>带小星标的是推荐词。想让原来的首选留在第一位，把<strong>推荐的词放在</strong>改成<strong>第二位</strong>，点<strong>应用</strong>。打长句时可以连续输入拼音，稍停一下再检查整句。只想让拼音打全的词排第一，可以打开<strong>首位只放拼音打全的词</strong>。</p>
+<h2 id="s3">用 <code>Tab</code> 接着写</h2>
+<p>打 <code>jintian</code>，选“今天”上屏。假如接下来出现下图这一排词，想写“今天下午”，直接按主键盘上的 <code>4</code>。</p>
+<p><a class="shot" href="img/zh/05-context-4.webp"><img src="img/zh/05-context-4.webp" alt="“今天”上屏后，联想栏的第 4 项是“下午”" width="793" height="181" loading="lazy"></a></p>
+<ul>
+<li>没有高亮时，按 <code>Tab</code> 选第一个词，按 <code>空格</code> 会插入空格。</li>
+<li>也可以先按方向键，让第一个词高亮，再移动到想要的词，按 <code>空格</code> 或 <code>Tab</code> 确认。</li>
+<li>选完后有新一批联想词，可以继续按 <code>Tab</code>。不想补全就按 <code>Esc</code>。</li>
+</ul>
+<p>还在打拼音时，<code>Tab</code> 默认只移动高亮。选词上屏后出现联想，<code>Tab</code> 才会直接选词。用 <code>Enter</code> 原样输入字母、打出标点或没有合适的推荐时，不会出现联想栏。</p>
+</article>
+<nav class="guide-turns"><a class="prev" href="fuzzy-aux.html"><span>上一篇</span>模糊音、纠错和辅助码</a><a class="next" href="words-phrases.html"><span>下一篇</span>自己的词和快捷短语</a></nav>
+</main>
+</div>
+<script src="../js/guide.js"></script>
+</body>
+</html>

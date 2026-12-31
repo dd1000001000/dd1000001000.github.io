@@ -28,7 +28,7 @@
     navLabel: 'Sections', dotsLabel: 'Pages',
     navHome: 'Home', navContext: 'Context', navLearn: 'Learning mode', navFeatures: 'Features',
     navModels: 'Models', navDownload: 'Download', navThanks: 'Thanks',
-    navSkins: 'Skins',
+    navSkins: 'Skins', navGuide: 'Guide', dlGuide: 'User guide',
     heroPill: 'New in 1.9.3 · Mixed typing · Advanced model',
     heroTitle: 'Typing that<br>reads context',
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
@@ -57,7 +57,7 @@
       'you get <strong>now</strong> instead of “现在”.',
     featEyebrow: 'Features',
     featTitle: 'Everything daily typing needs',
-    featHint: 'Hover over a card (tap on a phone) to see it at work',
+    featHint: 'Hover over a card (tap on a phone) to see it at work · <a href="guide/en/">Full user guide →</a>',
     newTag: 'New in 1.9',
     f0t: 'Traditional Chinese',
     f0d: 'A native Traditional dictionary; type it with pinyin, Zhuyin, Jyutping, Cangjie, Quick or Array. Tap Shift: Chinese → English → Traditional.',
@@ -164,6 +164,7 @@
     document.querySelectorAll('.lang button').forEach(function (b) {
       b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
     });
+    document.querySelectorAll('[data-guide]').forEach(function (a) { a.setAttribute('href', en ? 'guide/en/' : 'guide/'); });
     closePop();
     try { localStorage.setItem('zhiyi-lang', lang); } catch (e) { /* private mode */ }
   }
