@@ -11,30 +11,30 @@
     navAdv: 'Advanced',
     advEyebrow: 'New in 1.9.3 · Playground',
     advTitle: 'Pinyin, English and numbers in one line; Tab makes it a sentence',
-    advSub: 'The advanced model is a 0.5B language model that runs on your computer, so what you type stays there. ' +
-      'Off by default: download it on the Playground page in Settings (about 710 MB); it runs on the CPU or a ' +
-      'discrete GPU. Then switch to “Mixed” with the language key. Windows only for now.',
+    advSub: 'The advanced model is a language model (0.5B or 1.7B) that runs on your computer, so what you type stays there. ' +
+      'Off by default: download it on the Playground page in Settings (about 710 MB or 1.5 GB); it runs on the CPU or a ' +
+      'discrete GPU. <kbd>Ctrl+Alt+M</kbd> then switches mixed typing on and off. Windows only for now.',
     adv1: 'Chinese with English and numbers', adv2: 'Formulas and code too', adv3: 'A long run of pinyin, in one go',
     advFine: 'Real output of the 1.9.4 advanced model on the CPU (<a href="https://huggingface.co/zhiyi-ime/zhiyi-zhen-uni-0.5B-lora-tuned">weights</a>). It also does these, each with its own switch:',
     advF1: 'Correct text', advD1: 'Select text and press <kbd>Ctrl+Alt+G</kbd>: every change is marked, Enter replaces.',
     advF2: 'Advanced word choice', advD2: 'Orders candidates with the built-in model, by the text around the caret.',
     advF3: 'Advanced next words', advD3: 'Suggestions after a word also read the text after the caret.',
     advF4: 'Memory', advD4: 'Write down names, your work and the like for the functions above to use.',
-    advMore: 'Also in 1.9.3: aux codes on any character of a sentence · Tab locks what is already right · ' +
-      'Traditional Quick ranked by context · let an AI app change settings (MCP, off by default). ' +
-      '<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.3">Release notes →</a>',
+    advMore: 'Also in 1.9.6: your own text after a word · Tab types a suggested next word · Chinese or English ' +
+      'remembered per app · Shuangpin aux codes read by the whole sentence · a 40% smaller installer. ' +
+      '<a href="https://github.com/dd1000001000/zhiyi_ime/releases/tag/v1.9.6">Release notes →</a>',
     skip: 'Skip to downloads',
     brand: 'Zhiyi IME',
     navLabel: 'Sections', dotsLabel: 'Pages',
     navHome: 'Home', navContext: 'Context', navLearn: 'Learning mode', navFeatures: 'Features',
     navModels: 'Models', navDownload: 'Download', navThanks: 'Thanks',
     navSkins: 'Skins', navGuide: 'Guide', dlGuide: 'User guide',
-    heroPill: 'New in 1.9.3 · Mixed typing · Advanced model',
+    heroPill: 'New in 1.9.6 · Wubi sentences · follow words · dates',
     heroTitle: 'Typing that<br>reads context',
     heroLead: 'A small model on your computer reads the text before the caret and puts the word you mean first. ' +
       'It works offline: what you type never leaves your computer.',
     heroWin: 'Download for Windows', heroMac: 'Download for macOS',
-    heroFine: 'Windows 1.9.5 · macOS 1.9.2 (updates paused until Jan 1) · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
+    heroFine: 'Windows 1.9.6 · macOS 1.9.2 · Free and open source · <a href="https://github.com/dd1000001000/zhiyi_ime">GitHub</a>' +
       ' · GitHub blocked? <a href="#download">Use the mirror</a>',
     demoLabel: 'Typing demo: pinyin goes in, the candidate window updates, Space commits',
     demoCaption: 'Candidates are the real output of the 1.9.4 model',
@@ -60,7 +60,7 @@
     featHint: 'Hover over a card (tap on a phone) to see it at work · <a href="guide/en/">Full user guide →</a>',
     newTag: 'New in 1.9',
     f0t: 'Traditional Chinese',
-    f0d: 'A native Traditional dictionary; type it with pinyin, Zhuyin, Jyutping, Cangjie, Quick or Array. Tap Shift: Chinese → English → Traditional.',
+    f0d: 'A separate pack with its own dictionary: pinyin, Zhuyin, Jyutping, Cangjie, Quick or Array. Tap Shift: Chinese → English → Traditional.',
     f1t: 'Pinyin · Shuangpin · Shape codes',
     f1d: 'Six shuangpin layouts; Wubi, or import tables such as Huma and Xiaohe Yinxing; Ctrl+Space switches.',
     f2t: 'Fuzzy pinyin by region',
@@ -70,7 +70,7 @@
     f4t: 'Skins',
     f4d: 'Change the colors, spacing and background picture of the candidate window; a bundled tool checks and previews them.',
     f5t: 'Quick phrases',
-    f5d: '“dh” types your phone number; “riqi” and “shijian” give today’s date and time.',
+    f5d: '“dh” types your phone number; “riqi” gives today’s date, “xiazhouer” next Tuesday.',
     f6t: 'U mode · V mode',
     f6d: 'Type unknown characters by strokes; start with v for Chinese numerals, capital amounts and lunar dates.',
     f7t: 'Learns as you type',
@@ -83,7 +83,7 @@
     modTitle: 'Our own models, open weights',
     modSub: 'Word choice, next words and offline translation are trained by Zhiyi; the weights are on Hugging Face ' +
       'under Apache-2.0.',
-    modInUse: 'In the IME', modShips: 'Ships with Windows 1.9.5',
+    modInUse: 'In the IME', modShips: 'Ships with Windows 1.9.6',
     modFeatDesc: 'Chinese–English word choice, next words and sentence composition. It ranks candidates by the ' +
       'text before the caret, on the CPU, offline.',
     modView: 'View on Hugging Face',
@@ -107,9 +107,8 @@
     dlTitle: 'Try it now',
     dlSub: 'The buttons download the installer directly. If GitHub is slow or blocked, the ModelScope mirror has ' +
       'the same files.',
-    dlWinMeta: '1.9.5 · Windows 10 / 11 · 64-bit · about 204 MB',
+    dlWinMeta: '1.9.6 · Windows 10 / 11 · 64-bit · about 126 MB',
     dlMacMeta: '1.9.2 · macOS 14 or later · Apple silicon · about 262 MB',
-    macPause: 'Mac updates paused until Jan 1, 2027: GitHub build machine issues.',
     dlGithub: 'Download from GitHub', dlMirror: 'Mirror (ModelScope)',
     dlReleases: 'All releases and notes', dlOffline: 'Offline packages (ModelScope)',
     qqLabel: 'QQ group (in Chinese): ', qqCopy: 'Copy number', qqHint: 'Scan with QQ, or search for the number',

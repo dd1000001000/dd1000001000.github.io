@@ -20,7 +20,7 @@ python -m http.server 8765 --bind 127.0.0.1
 
 `zhiyi_ime/guide/`（中文）和 `guide/en/`（英文）是生成的，不要手改。稿子和截图在主仓库本地的 `dev/tutorial/`，改完后跑
 `python dev\tutorial\tools\build_site.py`（需要 markdown-it-py 和 Pillow）。样式在 `css/guide.css`，搜索和语言切换在 `js/guide.js`。
-文章顶部的“按 Windows 版 1.9.6 编写”提示由脚本里的 `UNRELEASED` 控制，1.9.6 发布后改为 `None` 再生成一次。
+稿子写的是还没发布的版本时，把脚本里的 `UNRELEASED` 设成那个版本号，每页顶部会有提示；发布后改回 `None` 再生成一次。
 
 ## 发新版本时
 
